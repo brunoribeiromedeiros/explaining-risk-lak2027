@@ -1,0 +1,48 @@
+        anchor trial  worlds  response-t-boost_capture  response-t-logit_capture  white-box_capture  black-box_capture  response-t-boost_share  response-t-logit_share  white-box_share  black-box_share  top1  top1_chance  top3  top3_chance  rho_boost  rho_logit  response-t-boost_wins  response-t-logit_wins
+Cortez & Silva   all    1500                      0.22                      0.25               0.40               0.33                    0.11                    0.11             0.33             0.22  0.10         0.06  0.27         0.17       0.08       0.11                   0.14                   0.17
+         OULAD   357    1500                      0.33                      0.36               0.46               0.47                    0.29                    0.33             0.44             0.45  0.34         0.19  0.89         0.55       0.23       0.28                   0.16                   0.23
+         OULAD  1000    1500                      0.41                      0.46               0.46               0.47                    0.40                    0.45             0.44             0.45  0.41         0.18  1.09         0.54       0.33       0.44                   0.34                   0.47
+         OULAD  3000    1500                      0.51                      0.55               0.46               0.47                    0.51                    0.58             0.44             0.45  0.56         0.19  1.37         0.55       0.44       0.59                   0.59                   0.73
+         OULAD 10000    1500                      0.59                      0.60               0.46               0.47                    0.61                    0.63             0.44             0.45  0.72         0.20  1.58         0.55       0.55       0.68                   0.80                   0.87
+         OULAD   all    1500                      0.62                      0.63               0.46               0.47                    0.66                    0.65             0.44             0.45  0.80         0.21  1.68         0.55       0.61       0.71                   0.87                   0.90
+      E-TRIALS   357    1500                      0.31                      0.33               0.45               0.47                    0.23                    0.23             0.35             0.37  0.18         0.12  0.49         0.35       0.18       0.20                   0.22                   0.24
+      E-TRIALS  1000    1500                      0.36                      0.40               0.45               0.47                    0.28                    0.33             0.35             0.37  0.24         0.13  0.69         0.39       0.24       0.31                   0.28                   0.39
+      E-TRIALS  3000    1500                      0.42                      0.48               0.45               0.47                    0.36                    0.44             0.35             0.37  0.38         0.15  0.98         0.47       0.33       0.46                   0.43                   0.62
+      E-TRIALS 10000    1500                      0.48                      0.55               0.45               0.47                    0.45                    0.55             0.35             0.37  0.58         0.18  1.27         0.55       0.43       0.59                   0.62                   0.81
+      E-TRIALS   all    1500                      0.50                      0.56               0.45               0.47                    0.48                    0.58             0.35             0.37  0.66         0.19  1.36         0.58       0.46       0.62                   0.67                   0.85
+
+By pattern, top feature a true moderator against chance, and boosting share of the perfect list:
+        anchor trial       family  top1  top1_chance  response-t-boost_share  response-t-logit_share  white-box_share
+Cortez & Silva   all    F1 sparse  0.10         0.05                    0.15                    0.15             0.23
+Cortez & Silva   all F2 threshold  0.11         0.05                    0.00                    0.10             0.20
+Cortez & Silva   all  F3 informed  0.09         0.07                    0.21                    0.29             0.50
+         OULAD   357    F1 sparse  0.25         0.17                    0.27                    0.34             0.40
+         OULAD   357 F2 threshold  0.25         0.16                    0.22                    0.26             0.34
+         OULAD   357  F3 informed  0.53         0.23                    0.35                    0.37             0.50
+         OULAD  1000    F1 sparse  0.34         0.16                    0.40                    0.45             0.40
+         OULAD  1000 F2 threshold  0.31         0.15                    0.36                    0.40             0.34
+         OULAD  1000  F3 informed  0.58         0.23                    0.40                    0.48             0.50
+         OULAD  3000    F1 sparse  0.50         0.17                    0.49                    0.57             0.40
+         OULAD  3000 F2 threshold  0.45         0.16                    0.49                    0.54             0.34
+         OULAD  3000  F3 informed  0.73         0.24                    0.54                    0.59             0.50
+         OULAD 10000    F1 sparse  0.68         0.18                    0.60                    0.63             0.40
+         OULAD 10000 F2 threshold  0.63         0.17                    0.61                    0.62             0.34
+         OULAD 10000  F3 informed  0.85         0.26                    0.62                    0.64             0.50
+         OULAD   all    F1 sparse  0.77         0.19                    0.64                    0.65             0.40
+         OULAD   all F2 threshold  0.74         0.18                    0.66                    0.65             0.34
+         OULAD   all  F3 informed  0.90         0.26                    0.66                    0.65             0.50
+      E-TRIALS   357    F1 sparse  0.15         0.10                    0.18                    0.19             0.26
+      E-TRIALS   357 F2 threshold  0.14         0.10                    0.16                    0.19             0.22
+      E-TRIALS   357  F3 informed  0.24         0.15                    0.27                    0.29             0.49
+      E-TRIALS  1000    F1 sparse  0.20         0.11                    0.23                    0.28             0.26
+      E-TRIALS  1000 F2 threshold  0.19         0.10                    0.25                    0.26             0.22
+      E-TRIALS  1000  F3 informed  0.34         0.17                    0.32                    0.39             0.49
+      E-TRIALS  3000    F1 sparse  0.34         0.13                    0.31                    0.38             0.26
+      E-TRIALS  3000 F2 threshold  0.33         0.12                    0.35                    0.39             0.22
+      E-TRIALS  3000  F3 informed  0.48         0.20                    0.43                    0.52             0.49
+      E-TRIALS 10000    F1 sparse  0.53         0.16                    0.41                    0.49             0.26
+      E-TRIALS 10000 F2 threshold  0.52         0.15                    0.43                    0.48             0.22
+      E-TRIALS 10000  F3 informed  0.68         0.24                    0.51                    0.61             0.49
+      E-TRIALS   all    F1 sparse  0.60         0.16                    0.44                    0.52             0.26
+      E-TRIALS   all F2 threshold  0.61         0.16                    0.45                    0.49             0.22
+      E-TRIALS   all  F3 informed  0.76         0.25                    0.52                    0.63             0.49

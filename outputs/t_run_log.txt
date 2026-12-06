@@ -1,0 +1,20 @@
+OULAD: N=26361, trial sizes (357, 1000, 3000, 10000)
+  F1 sparse: 500 worlds at 4 trial sizes done
+  F2 threshold: 500 worlds at 4 trial sizes done
+  F3 informed: 500 worlds at 4 trial sizes done
+E-TRIALS: N=18345, trial sizes (357, 1000, 3000, 10000)
+  F1 sparse: 500 worlds at 4 trial sizes done
+  F2 threshold: 500 worlds at 4 trial sizes done
+  F3 informed: 500 worlds at 4 trial sizes done
+Reproduction check: 120 rows at full trial size against m_worlds.csv, mismatching columns: none
+=== K = 20%: medians over worlds by trial size; the last row of each anchor is study M, every student ===
+OULAD     trial    357  capture boost 0.33 logit 0.36  share of perfect boost 0.29 logit 0.33  rho boost +0.23  top1 moderator 0.44  per student 0.34 (chance 0.19)
+OULAD     trial   1000  capture boost 0.41 logit 0.46  share of perfect boost 0.40 logit 0.45  rho boost +0.33  top1 moderator 0.59  per student 0.41 (chance 0.18)
+OULAD     trial   3000  capture boost 0.51 logit 0.55  share of perfect boost 0.51 logit 0.58  rho boost +0.44  top1 moderator 0.79  per student 0.56 (chance 0.19)
+OULAD     trial  10000  capture boost 0.59 logit 0.60  share of perfect boost 0.61 logit 0.63  rho boost +0.55  top1 moderator 0.92  per student 0.72 (chance 0.20)
+OULAD     trial    all  capture boost 0.62 logit 0.63  share of perfect boost 0.66 logit 0.65  rho boost +0.61  top1 moderator 0.96  per student 0.80 (chance 0.21)
+E-TRIALS  trial    357  capture boost 0.31 logit 0.33  share of perfect boost 0.23 logit 0.23  rho boost +0.18  top1 moderator 0.21  per student 0.18 (chance 0.12)
+E-TRIALS  trial   1000  capture boost 0.36 logit 0.40  share of perfect boost 0.28 logit 0.33  rho boost +0.24  top1 moderator 0.34  per student 0.24 (chance 0.13)
+E-TRIALS  trial   3000  capture boost 0.42 logit 0.48  share of perfect boost 0.36 logit 0.44  rho boost +0.33  top1 moderator 0.58  per student 0.38 (chance 0.15)
+E-TRIALS  trial  10000  capture boost 0.48 logit 0.55  share of perfect boost 0.45 logit 0.55  rho boost +0.43  top1 moderator 0.77  per student 0.58 (chance 0.18)
+E-TRIALS  trial    all  capture boost 0.50 logit 0.56  share of perfect boost 0.48 logit 0.58  rho boost +0.46  top1 moderator 0.82  per student 0.66 (chance 0.19)

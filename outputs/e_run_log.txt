@@ -1,0 +1,12 @@
+Cortez & Silva F1 sparse: 200 worlds at trial sizes ('all',), 62 s
+Cortez & Silva F2 threshold: 200 worlds at trial sizes ('all',), 56 s
+Cortez & Silva F3 informed: 200 worlds at trial sizes ('all',), 56 s
+OULAD F1 sparse: 200 worlds at trial sizes (357, 1000, 3000, 10000, 'all'), 575 s
+OULAD F2 threshold: 200 worlds at trial sizes (357, 1000, 3000, 10000, 'all'), 590 s
+resuming: 5 anchor and pattern blocks already done
+resuming: 5 anchor and pattern blocks already done
+OULAD F3 informed: 200 worlds at trial sizes (357, 1000, 3000, 10000, 'all'), 1712 s
+E-TRIALS F1 sparse: 200 worlds at trial sizes (357, 1000, 3000, 10000, 'all'), 2218 s
+E-TRIALS F2 threshold: 200 worlds at trial sizes (357, 1000, 3000, 10000, 'all'), 1002 s
+E-TRIALS F3 informed: 200 worlds at trial sizes (357, 1000, 3000, 10000, 'all'), 844 s
+Reproduction check: 13200 T-learner rows against t_trial_size.csv and m_worlds.csv, mismatches: none

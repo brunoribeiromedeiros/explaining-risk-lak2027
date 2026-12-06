@@ -1,0 +1,78 @@
+38 distinct arm pairs from 27 experiments, 10 support-type pairs, 27750 distinct students, 11 splits
+split  0: top-20% gain risk +0.002, response +0.040 (120s)
+split  1: top-20% gain risk +0.023, response +0.014 (237s)
+split  2: top-20% gain risk +0.001, response +0.034 (354s)
+split  3: top-20% gain risk -0.006, response +0.029 (471s)
+split  4: top-20% gain risk +0.017, response +0.045 (587s)
+split  5: top-20% gain risk +0.013, response +0.020 (704s)
+split  6: top-20% gain risk +0.012, response +0.017 (821s)
+split  7: top-20% gain risk +0.026, response +0.068 (939s)
+split  8: top-20% gain risk -0.000, response +0.013 (1055s)
+split  9: top-20% gain risk +0.019, response +0.041 (1172s)
+split 10: top-20% gain risk +0.010, response +0.021 (1289s)
+
+== all pairs, averaged over 11 splits ==
+  gain_risk_a_20                                                 +0.007 [-0.016, +0.027]  includes zero, upper bound +0.027; splits -0.006 to +0.026
+  autoc_risk_a                                                   +0.008 [-0.007, +0.019]  includes zero, upper bound +0.019; splits +0.003 to +0.023
+  gain_risk_b_20                                                 -0.003 [-0.025, +0.022]  includes zero, upper bound +0.022; splits -0.015 to +0.024
+  autoc_risk_b                                                   -0.000 [-0.014, +0.013]  includes zero, upper bound +0.013; splits -0.007 to +0.009
+  gain_risk_a_white_20                                           +0.022 [-0.002, +0.046]  includes zero, upper bound +0.046; splits +0.008 to +0.034
+  autoc_risk_a_white                                             +0.018 [+0.004, +0.031]  interval excludes zero; splits +0.008 to +0.024
+  gain_response_20                                               +0.024 [+0.004, +0.043]  interval excludes zero; splits +0.013 to +0.068
+  autoc_response                                                 +0.014 [+0.002, +0.026]  interval excludes zero; splits +0.003 to +0.035
+  gain_response_minus_risk_a_20                                  +0.010 [-0.012, +0.032]  includes zero, upper bound +0.032; splits -0.011 to +0.032
+  gain_risk_b_minus_risk_a_20                                    -0.008 [-0.022, +0.010]  includes zero, upper bound +0.010; splits -0.034 to +0.006
+  gain_risk_a_white_minus_risk_a_20                              +0.015 [-0.006, +0.036]  includes zero, upper bound +0.036; splits -0.009 to +0.035
+  autoc_response_minus_risk_a                                    +0.001 [-0.011, +0.014]  includes zero, upper bound +0.014; splits -0.006 to +0.012
+  autoc_risk_b_minus_risk_a                                      -0.005 [-0.012, +0.002]  includes zero, upper bound +0.002; splits -0.018 to +0.003
+  autoc_risk_a_white_minus_risk_a                                +0.007 [-0.003, +0.018]  includes zero, upper bound +0.018; splits -0.007 to +0.011
+  matrix_boosting_at-risk responsive                             +0.013 [-0.002, +0.028]  includes zero, upper bound +0.028; splits -0.005 to +0.042
+  matrix_boosting_at-risk unresponsive                           +0.002 [-0.019, +0.022]  includes zero, upper bound +0.022; splits -0.019 to +0.028
+  matrix_boosting_secure responsive                              -0.010 [-0.031, +0.013]  includes zero, upper bound +0.013; splits -0.022 to +0.029
+  matrix_boosting_secure unresponsive                            -0.014 [-0.028, +0.001]  includes zero, upper bound +0.001; splits -0.038 to -0.000
+  matrix_boosting_responsive minus unresponsive                  +0.017 [-0.003, +0.037]  includes zero, upper bound +0.037; splits +0.003 to +0.043
+  matrix_boosting_at-risk minus secure                           +0.021 [-0.004, +0.044]  includes zero, upper bound +0.044; splits +0.009 to +0.061
+  matrix_boosting_within at-risk: responsive minus unresponsive  +0.004 [-0.020, +0.029]  includes zero, upper bound +0.029; splits -0.041 to +0.039
+  matrix_boosting_secure responsive minus at-risk unresponsive   -0.012 [-0.049, +0.025]  includes zero, upper bound +0.025; splits -0.039 to +0.034
+  matrix_linear_at-risk responsive                               +0.013 [-0.003, +0.029]  includes zero, upper bound +0.029; splits +0.006 to +0.032
+  matrix_linear_at-risk unresponsive                             +0.002 [-0.017, +0.021]  includes zero, upper bound +0.021; splits -0.020 to +0.019
+  matrix_linear_secure responsive                                -0.005 [-0.023, +0.014]  includes zero, upper bound +0.014; splits -0.025 to +0.028
+  matrix_linear_secure unresponsive                              -0.019 [-0.035, -0.001]  interval excludes zero; splits -0.047 to +0.006
+  matrix_linear_responsive minus unresponsive                    +0.017 [-0.003, +0.037]  includes zero, upper bound +0.037; splits +0.003 to +0.043
+  matrix_linear_at-risk minus secure                             +0.022 [-0.003, +0.046]  includes zero, upper bound +0.046; splits +0.004 to +0.053
+  matrix_linear_within at-risk: responsive minus unresponsive    +0.004 [-0.020, +0.029]  includes zero, upper bound +0.029; splits -0.015 to +0.046
+  matrix_linear_secure responsive minus at-risk unresponsive     -0.007 [-0.041, +0.026]  includes zero, upper bound +0.026; splits -0.042 to +0.032
+
+== support pairs, averaged over 11 splits ==
+  gain_risk_a_20                                                 -0.013 [-0.051, +0.029]  includes zero, upper bound +0.029; splits -0.033 to +0.013
+  autoc_risk_a                                                   -0.002 [-0.025, +0.021]  includes zero, upper bound +0.021; splits -0.012 to +0.012
+  gain_risk_b_20                                                 -0.010 [-0.053, +0.032]  includes zero, upper bound +0.032; splits -0.053 to +0.031
+  autoc_risk_b                                                   -0.008 [-0.031, +0.015]  includes zero, upper bound +0.015; splits -0.017 to +0.013
+  gain_risk_a_white_20                                           +0.021 [-0.023, +0.065]  includes zero, upper bound +0.065; splits -0.023 to +0.045
+  autoc_risk_a_white                                             +0.019 [-0.006, +0.044]  includes zero, upper bound +0.044; splits +0.001 to +0.031
+  gain_response_20                                               +0.002 [-0.033, +0.037]  includes zero, upper bound +0.037; splits -0.028 to +0.040
+  autoc_response                                                 +0.001 [-0.022, +0.022]  includes zero, upper bound +0.022; splits -0.007 to +0.018
+  gain_response_minus_risk_a_20                                  +0.028 [-0.010, +0.070]  includes zero, upper bound +0.070; splits -0.008 to +0.054
+  gain_risk_b_minus_risk_a_20                                    -0.001 [-0.030, +0.028]  includes zero, upper bound +0.028; splits -0.041 to +0.042
+  gain_risk_a_white_minus_risk_a_20                              +0.032 [-0.008, +0.071]  includes zero, upper bound +0.071; splits -0.035 to +0.079
+  autoc_response_minus_risk_a                                    +0.008 [-0.015, +0.032]  includes zero, upper bound +0.032; splits -0.004 to +0.020
+  autoc_risk_b_minus_risk_a                                      -0.004 [-0.017, +0.011]  includes zero, upper bound +0.011; splits -0.018 to +0.021
+  autoc_risk_a_white_minus_risk_a                                +0.018 [-0.002, +0.037]  includes zero, upper bound +0.037; splits -0.004 to +0.029
+  matrix_boosting_at-risk responsive                             -0.002 [-0.029, +0.023]  includes zero, upper bound +0.023; splits -0.019 to +0.053
+  matrix_boosting_at-risk unresponsive                           +0.005 [-0.032, +0.042]  includes zero, upper bound +0.042; splits -0.046 to +0.068
+  matrix_boosting_secure responsive                              +0.000 [-0.035, +0.038]  includes zero, upper bound +0.038; splits -0.024 to +0.054
+  matrix_boosting_secure unresponsive                            -0.001 [-0.026, +0.026]  includes zero, upper bound +0.026; splits -0.039 to +0.031
+  matrix_boosting_responsive minus unresponsive                  -0.004 [-0.041, +0.031]  includes zero, upper bound +0.031; splits -0.026 to +0.050
+  matrix_boosting_at-risk minus secure                           -0.001 [-0.042, +0.043]  includes zero, upper bound +0.043; splits -0.046 to +0.042
+  matrix_boosting_within at-risk: responsive minus unresponsive  -0.012 [-0.059, +0.035]  includes zero, upper bound +0.035; splits -0.078 to +0.088
+  matrix_boosting_secure responsive minus at-risk unresponsive   -0.006 [-0.068, +0.057]  includes zero, upper bound +0.057; splits -0.069 to +0.060
+  matrix_linear_at-risk responsive                               +0.016 [-0.015, +0.045]  includes zero, upper bound +0.045; splits -0.003 to +0.039
+  matrix_linear_at-risk unresponsive                             -0.004 [-0.038, +0.033]  includes zero, upper bound +0.033; splits -0.039 to +0.044
+  matrix_linear_secure responsive                                -0.022 [-0.054, +0.010]  includes zero, upper bound +0.010; splits -0.052 to +0.021
+  matrix_linear_secure unresponsive                              +0.004 [-0.025, +0.033]  includes zero, upper bound +0.033; splits -0.051 to +0.037
+  matrix_linear_responsive minus unresponsive                    -0.004 [-0.041, +0.031]  includes zero, upper bound +0.031; splits -0.026 to +0.050
+  matrix_linear_at-risk minus secure                             +0.018 [-0.025, +0.062]  includes zero, upper bound +0.062; splits -0.018 to +0.076
+  matrix_linear_within at-risk: responsive minus unresponsive    +0.015 [-0.030, +0.058]  includes zero, upper bound +0.058; splits -0.029 to +0.073
+  matrix_linear_secure responsive minus at-risk unresponsive     -0.021 [-0.082, +0.035]  includes zero, upper bound +0.035; splits -0.063 to +0.056
+
+done in 1290s

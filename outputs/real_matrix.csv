@@ -1,0 +1,913 @@
+pair_id,experiment,measure,pair,n,treated,support,rho_risk_response,rho_white_response,statistic,estimate,se,ci_low,ci_high
+0,PSA25TA,posttest,No Emotion vs. Emotion,841,0.7586,False,0.3562,0.0911,matrix_boosting_at-risk responsive,-0.06412,0.07348,-0.21028,0.07329
+0,PSA25TA,posttest,No Emotion vs. Emotion,841,0.7586,False,0.3562,0.0911,share_boosting_at-risk responsive,0.30732,0.01069,0.28559,0.32613
+0,PSA25TA,posttest,No Emotion vs. Emotion,841,0.7586,False,0.3562,0.0911,matrix_boosting_at-risk unresponsive,0.10228,0.10864,-0.10404,0.31398
+0,PSA25TA,posttest,No Emotion vs. Emotion,841,0.7586,False,0.3562,0.0911,share_boosting_at-risk unresponsive,0.19101,0.00905,0.17447,0.20842
+0,PSA25TA,posttest,No Emotion vs. Emotion,841,0.7586,False,0.3562,0.0911,matrix_boosting_secure responsive,-0.11607,0.09691,-0.30839,0.0663
+0,PSA25TA,posttest,No Emotion vs. Emotion,841,0.7586,False,0.3562,0.0911,share_boosting_secure responsive,0.19209,0.00839,0.17652,0.2083
+0,PSA25TA,posttest,No Emotion vs. Emotion,841,0.7586,False,0.3562,0.0911,matrix_boosting_secure unresponsive,0.07426,0.0671,-0.06054,0.2079
+0,PSA25TA,posttest,No Emotion vs. Emotion,841,0.7586,False,0.3562,0.0911,share_boosting_secure unresponsive,0.30959,0.00997,0.29067,0.33002
+0,PSA25TA,posttest,No Emotion vs. Emotion,841,0.7586,False,0.3562,0.0911,matrix_boosting_responsive minus unresponsive,-0.16851,0.08954,-0.35019,0.00834
+0,PSA25TA,posttest,No Emotion vs. Emotion,841,0.7586,False,0.3562,0.0911,matrix_boosting_at-risk minus secure,-0.00274,0.11569,-0.2288,0.22686
+0,PSA25TA,posttest,No Emotion vs. Emotion,841,0.7586,False,0.3562,0.0911,matrix_boosting_within at-risk: responsive minus unresponsive,-0.1664,0.13729,-0.4344,0.08641
+0,PSA25TA,posttest,No Emotion vs. Emotion,841,0.7586,False,0.3562,0.0911,matrix_boosting_secure responsive minus at-risk unresponsive,-0.21835,0.17894,-0.55811,0.13601
+0,PSA25TA,posttest,No Emotion vs. Emotion,841,0.7586,False,0.3562,0.0911,matrix_linear_at-risk responsive,-0.0705,0.07331,-0.21659,0.0633
+0,PSA25TA,posttest,No Emotion vs. Emotion,841,0.7586,False,0.3562,0.0911,share_linear_at-risk responsive,0.26581,0.0093,0.24818,0.28311
+0,PSA25TA,posttest,No Emotion vs. Emotion,841,0.7586,False,0.3562,0.0911,matrix_linear_at-risk unresponsive,0.01028,0.09538,-0.17232,0.19931
+0,PSA25TA,posttest,No Emotion vs. Emotion,841,0.7586,False,0.3562,0.0911,share_linear_at-risk unresponsive,0.23316,0.00962,0.21436,0.25209
+0,PSA25TA,posttest,No Emotion vs. Emotion,841,0.7586,False,0.3562,0.0911,matrix_linear_secure responsive,-0.10011,0.07961,-0.25463,0.06425
+0,PSA25TA,posttest,No Emotion vs. Emotion,841,0.7586,False,0.3562,0.0911,share_linear_secure responsive,0.2336,0.0087,0.21576,0.25057
+0,PSA25TA,posttest,No Emotion vs. Emotion,841,0.7586,False,0.3562,0.0911,matrix_linear_secure unresponsive,0.14857,0.06499,0.02497,0.28334
+0,PSA25TA,posttest,No Emotion vs. Emotion,841,0.7586,False,0.3562,0.0911,share_linear_secure unresponsive,0.26743,0.00851,0.25154,0.28485
+0,PSA25TA,posttest,No Emotion vs. Emotion,841,0.7586,False,0.3562,0.0911,matrix_linear_responsive minus unresponsive,-0.16851,0.08954,-0.35019,0.00834
+0,PSA25TA,posttest,No Emotion vs. Emotion,841,0.7586,False,0.3562,0.0911,matrix_linear_at-risk minus secure,-0.0696,0.10003,-0.25828,0.13057
+0,PSA25TA,posttest,No Emotion vs. Emotion,841,0.7586,False,0.3562,0.0911,matrix_linear_within at-risk: responsive minus unresponsive,-0.08078,0.1356,-0.36103,0.1797
+0,PSA25TA,posttest,No Emotion vs. Emotion,841,0.7586,False,0.3562,0.0911,matrix_linear_secure responsive minus at-risk unresponsive,-0.11039,0.15344,-0.40044,0.18456
+1,PSA2KMP,posttest,Non-Adaptive vs. Adaptive,1982,0.4763,True,0.4166,0.1157,matrix_boosting_at-risk responsive,-0.05967,0.03683,-0.1273,0.01408
+1,PSA2KMP,posttest,Non-Adaptive vs. Adaptive,1982,0.4763,True,0.4166,0.1157,share_boosting_at-risk responsive,0.31722,0.00639,0.30451,0.32873
+1,PSA2KMP,posttest,Non-Adaptive vs. Adaptive,1982,0.4763,True,0.4166,0.1157,matrix_boosting_at-risk unresponsive,-0.00843,0.04816,-0.10791,0.08455
+1,PSA2KMP,posttest,Non-Adaptive vs. Adaptive,1982,0.4763,True,0.4166,0.1157,share_boosting_at-risk unresponsive,0.18228,0.00516,0.17209,0.19219
+1,PSA2KMP,posttest,Non-Adaptive vs. Adaptive,1982,0.4763,True,0.4166,0.1157,matrix_boosting_secure responsive,0.03508,0.06134,-0.08817,0.15867
+1,PSA2KMP,posttest,Non-Adaptive vs. Adaptive,1982,0.4763,True,0.4166,0.1157,share_boosting_secure responsive,0.18209,0.00551,0.17075,0.19196
+1,PSA2KMP,posttest,Non-Adaptive vs. Adaptive,1982,0.4763,True,0.4166,0.1157,matrix_boosting_secure unresponsive,0.04313,0.03838,-0.03478,0.1189
+1,PSA2KMP,posttest,Non-Adaptive vs. Adaptive,1982,0.4763,True,0.4166,0.1157,share_boosting_secure unresponsive,0.31841,0.00639,0.30616,0.33116
+1,PSA2KMP,posttest,Non-Adaptive vs. Adaptive,1982,0.4763,True,0.4166,0.1157,matrix_boosting_responsive minus unresponsive,-0.04983,0.04892,-0.14797,0.04536
+1,PSA2KMP,posttest,Non-Adaptive vs. Adaptive,1982,0.4763,True,0.4166,0.1157,matrix_boosting_at-risk minus secure,-0.08017,0.062,-0.19723,0.04565
+1,PSA2KMP,posttest,Non-Adaptive vs. Adaptive,1982,0.4763,True,0.4166,0.1157,matrix_boosting_within at-risk: responsive minus unresponsive,-0.05123,0.05663,-0.16039,0.0619
+1,PSA2KMP,posttest,Non-Adaptive vs. Adaptive,1982,0.4763,True,0.4166,0.1157,matrix_boosting_secure responsive minus at-risk unresponsive,0.04351,0.09593,-0.15095,0.22955
+1,PSA2KMP,posttest,Non-Adaptive vs. Adaptive,1982,0.4763,True,0.4166,0.1157,matrix_linear_at-risk responsive,-0.05349,0.04305,-0.13621,0.02883
+1,PSA2KMP,posttest,Non-Adaptive vs. Adaptive,1982,0.4763,True,0.4166,0.1157,share_linear_at-risk responsive,0.26933,0.00644,0.25658,0.2814
+1,PSA2KMP,posttest,Non-Adaptive vs. Adaptive,1982,0.4763,True,0.4166,0.1157,matrix_linear_at-risk unresponsive,-0.03669,0.04494,-0.12883,0.0485
+1,PSA2KMP,posttest,Non-Adaptive vs. Adaptive,1982,0.4763,True,0.4166,0.1157,share_linear_at-risk unresponsive,0.23012,0.00617,0.21856,0.24223
+1,PSA2KMP,posttest,Non-Adaptive vs. Adaptive,1982,0.4763,True,0.4166,0.1157,matrix_linear_secure responsive,0.00879,0.05292,-0.09517,0.10741
+1,PSA2KMP,posttest,Non-Adaptive vs. Adaptive,1982,0.4763,True,0.4166,0.1157,share_linear_secure responsive,0.22998,0.006,0.21851,0.24154
+1,PSA2KMP,posttest,Non-Adaptive vs. Adaptive,1982,0.4763,True,0.4166,0.1157,matrix_linear_secure unresponsive,0.07561,0.04649,-0.01363,0.16657
+1,PSA2KMP,posttest,Non-Adaptive vs. Adaptive,1982,0.4763,True,0.4166,0.1157,share_linear_secure unresponsive,0.27057,0.00622,0.25901,0.28268
+1,PSA2KMP,posttest,Non-Adaptive vs. Adaptive,1982,0.4763,True,0.4166,0.1157,matrix_linear_responsive minus unresponsive,-0.04983,0.04892,-0.14797,0.04536
+1,PSA2KMP,posttest,Non-Adaptive vs. Adaptive,1982,0.4763,True,0.4166,0.1157,matrix_linear_at-risk minus secure,-0.09131,0.06788,-0.22574,0.04278
+1,PSA2KMP,posttest,Non-Adaptive vs. Adaptive,1982,0.4763,True,0.4166,0.1157,matrix_linear_within at-risk: responsive minus unresponsive,-0.0168,0.05575,-0.1218,0.09352
+1,PSA2KMP,posttest,Non-Adaptive vs. Adaptive,1982,0.4763,True,0.4166,0.1157,matrix_linear_secure responsive minus at-risk unresponsive,0.04548,0.08679,-0.12244,0.21099
+2,PSA2KNM,posttest,Non-Motivational vs. Motivational,1433,0.6615,False,0.4327,0.1156,matrix_boosting_at-risk responsive,-0.00072,0.04426,-0.0848,0.08754
+2,PSA2KNM,posttest,Non-Motivational vs. Motivational,1433,0.6615,False,0.4327,0.1156,share_boosting_at-risk responsive,0.32126,0.00739,0.3073,0.33636
+2,PSA2KNM,posttest,Non-Motivational vs. Motivational,1433,0.6615,False,0.4327,0.1156,matrix_boosting_at-risk unresponsive,-0.05858,0.055,-0.16345,0.04786
+2,PSA2KNM,posttest,Non-Motivational vs. Motivational,1433,0.6615,False,0.4327,0.1156,share_boosting_at-risk unresponsive,0.17839,0.0061,0.16672,0.1907
+2,PSA2KNM,posttest,Non-Motivational vs. Motivational,1433,0.6615,False,0.4327,0.1156,matrix_boosting_secure responsive,0.039,0.08437,-0.12911,0.19518
+2,PSA2KNM,posttest,Non-Motivational vs. Motivational,1433,0.6615,False,0.4327,0.1156,share_boosting_secure responsive,0.17839,0.0065,0.16525,0.19057
+2,PSA2KNM,posttest,Non-Motivational vs. Motivational,1433,0.6615,False,0.4327,0.1156,matrix_boosting_secure unresponsive,0.01206,0.04858,-0.08327,0.10312
+2,PSA2KNM,posttest,Non-Motivational vs. Motivational,1433,0.6615,False,0.4327,0.1156,share_boosting_secure unresponsive,0.32196,0.00759,0.30711,0.337
+2,PSA2KNM,posttest,Non-Motivational vs. Motivational,1433,0.6615,False,0.4327,0.1156,matrix_boosting_responsive minus unresponsive,0.02651,0.06138,-0.09463,0.14815
+2,PSA2KNM,posttest,Non-Motivational vs. Motivational,1433,0.6615,False,0.4327,0.1156,matrix_boosting_at-risk minus secure,-0.04247,0.07624,-0.18902,0.11135
+2,PSA2KNM,posttest,Non-Motivational vs. Motivational,1433,0.6615,False,0.4327,0.1156,matrix_boosting_within at-risk: responsive minus unresponsive,0.05786,0.06197,-0.06558,0.17881
+2,PSA2KNM,posttest,Non-Motivational vs. Motivational,1433,0.6615,False,0.4327,0.1156,matrix_boosting_secure responsive minus at-risk unresponsive,0.09758,0.12234,-0.1337,0.33073
+2,PSA2KNM,posttest,Non-Motivational vs. Motivational,1433,0.6615,False,0.4327,0.1156,matrix_linear_at-risk responsive,-0.02613,0.0475,-0.12397,0.06889
+2,PSA2KNM,posttest,Non-Motivational vs. Motivational,1433,0.6615,False,0.4327,0.1156,share_linear_at-risk responsive,0.2681,0.00706,0.25407,0.28148
+2,PSA2KNM,posttest,Non-Motivational vs. Motivational,1433,0.6615,False,0.4327,0.1156,matrix_linear_at-risk unresponsive,-0.08403,0.05408,-0.18698,0.02379
+2,PSA2KNM,posttest,Non-Motivational vs. Motivational,1433,0.6615,False,0.4327,0.1156,share_linear_at-risk unresponsive,0.23155,0.00705,0.21849,0.24564
+2,PSA2KNM,posttest,Non-Motivational vs. Motivational,1433,0.6615,False,0.4327,0.1156,matrix_linear_secure responsive,0.05998,0.06908,-0.0785,0.18646
+2,PSA2KNM,posttest,Non-Motivational vs. Motivational,1433,0.6615,False,0.4327,0.1156,share_linear_secure responsive,0.23155,0.00724,0.2174,0.24539
+2,PSA2KNM,posttest,Non-Motivational vs. Motivational,1433,0.6615,False,0.4327,0.1156,matrix_linear_secure unresponsive,0.04681,0.05572,-0.06488,0.15419
+2,PSA2KNM,posttest,Non-Motivational vs. Motivational,1433,0.6615,False,0.4327,0.1156,share_linear_secure unresponsive,0.26879,0.00712,0.25477,0.28275
+2,PSA2KNM,posttest,Non-Motivational vs. Motivational,1433,0.6615,False,0.4327,0.1156,matrix_linear_responsive minus unresponsive,0.02651,0.06138,-0.09463,0.14815
+2,PSA2KNM,posttest,Non-Motivational vs. Motivational,1433,0.6615,False,0.4327,0.1156,matrix_linear_at-risk minus secure,-0.10514,0.0809,-0.25515,0.06039
+2,PSA2KNM,posttest,Non-Motivational vs. Motivational,1433,0.6615,False,0.4327,0.1156,matrix_linear_within at-risk: responsive minus unresponsive,0.0579,0.0608,-0.05682,0.18125
+2,PSA2KNM,posttest,Non-Motivational vs. Motivational,1433,0.6615,False,0.4327,0.1156,matrix_linear_secure responsive minus at-risk unresponsive,0.14401,0.11186,-0.07685,0.35335
+3,PSA2KNR,posttest,Non-Motivational vs. Motivational,2033,0.486,False,0.4474,0.2338,matrix_boosting_at-risk responsive,0.09326,0.04049,0.01043,0.17236
+3,PSA2KNR,posttest,Non-Motivational vs. Motivational,2033,0.486,False,0.4474,0.2338,share_boosting_at-risk responsive,0.32692,0.00707,0.31297,0.34074
+3,PSA2KNR,posttest,Non-Motivational vs. Motivational,2033,0.486,False,0.4474,0.2338,matrix_boosting_at-risk unresponsive,0.04392,0.05532,-0.06337,0.15643
+3,PSA2KNR,posttest,Non-Motivational vs. Motivational,2033,0.486,False,0.4474,0.2338,share_boosting_at-risk unresponsive,0.17283,0.00534,0.16263,0.18325
+3,PSA2KNR,posttest,Non-Motivational vs. Motivational,2033,0.486,False,0.4474,0.2338,matrix_boosting_secure responsive,0.02208,0.0608,-0.09211,0.1379
+3,PSA2KNR,posttest,Non-Motivational vs. Motivational,2033,0.486,False,0.4474,0.2338,share_boosting_secure responsive,0.17265,0.00533,0.16272,0.18375
+3,PSA2KNR,posttest,Non-Motivational vs. Motivational,2033,0.486,False,0.4474,0.2338,matrix_boosting_secure unresponsive,-0.12752,0.04027,-0.20355,-0.04947
+3,PSA2KNR,posttest,Non-Motivational vs. Motivational,2033,0.486,False,0.4474,0.2338,share_boosting_secure unresponsive,0.32759,0.00731,0.31324,0.34298
+3,PSA2KNR,posttest,Non-Motivational vs. Motivational,2033,0.486,False,0.4474,0.2338,matrix_boosting_responsive minus unresponsive,0.13592,0.04853,0.03562,0.23314
+3,PSA2KNR,posttest,Non-Motivational vs. Motivational,2033,0.486,False,0.4474,0.2338,matrix_boosting_at-risk minus secure,0.15246,0.06906,0.01973,0.28909
+3,PSA2KNR,posttest,Non-Motivational vs. Motivational,2033,0.486,False,0.4474,0.2338,matrix_boosting_within at-risk: responsive minus unresponsive,0.04935,0.06441,-0.07801,0.17771
+3,PSA2KNR,posttest,Non-Motivational vs. Motivational,2033,0.486,False,0.4474,0.2338,matrix_boosting_secure responsive minus at-risk unresponsive,-0.02183,0.09991,-0.22169,0.17303
+3,PSA2KNR,posttest,Non-Motivational vs. Motivational,2033,0.486,False,0.4474,0.2338,matrix_linear_at-risk responsive,0.13702,0.04466,0.04674,0.2257
+3,PSA2KNR,posttest,Non-Motivational vs. Motivational,2033,0.486,False,0.4474,0.2338,share_linear_at-risk responsive,0.29075,0.0073,0.27608,0.30398
+3,PSA2KNR,posttest,Non-Motivational vs. Motivational,2033,0.486,False,0.4474,0.2338,matrix_linear_at-risk unresponsive,0.0018,0.05166,-0.09644,0.1043
+3,PSA2KNR,posttest,Non-Motivational vs. Motivational,2033,0.486,False,0.4474,0.2338,share_linear_at-risk unresponsive,0.20901,0.00602,0.19747,0.22126
+3,PSA2KNR,posttest,Non-Motivational vs. Motivational,2033,0.486,False,0.4474,0.2338,matrix_linear_secure responsive,-0.028,0.05492,-0.13516,0.08121
+3,PSA2KNR,posttest,Non-Motivational vs. Motivational,2033,0.486,False,0.4474,0.2338,share_linear_secure responsive,0.20883,0.00607,0.1976,0.22073
+3,PSA2KNR,posttest,Non-Motivational vs. Motivational,2033,0.486,False,0.4474,0.2338,matrix_linear_secure unresponsive,-0.11834,0.0445,-0.19744,-0.02971
+3,PSA2KNR,posttest,Non-Motivational vs. Motivational,2033,0.486,False,0.4474,0.2338,share_linear_secure unresponsive,0.29142,0.00733,0.278,0.30707
+3,PSA2KNR,posttest,Non-Motivational vs. Motivational,2033,0.486,False,0.4474,0.2338,matrix_linear_responsive minus unresponsive,0.13592,0.04853,0.03562,0.23314
+3,PSA2KNR,posttest,Non-Motivational vs. Motivational,2033,0.486,False,0.4474,0.2338,matrix_linear_at-risk minus secure,0.16089,0.07153,0.01549,0.29046
+3,PSA2KNR,posttest,Non-Motivational vs. Motivational,2033,0.486,False,0.4474,0.2338,matrix_linear_within at-risk: responsive minus unresponsive,0.13522,0.06402,0.00964,0.2626
+3,PSA2KNR,posttest,Non-Motivational vs. Motivational,2033,0.486,False,0.4474,0.2338,matrix_linear_secure responsive minus at-risk unresponsive,-0.02979,0.0931,-0.21654,0.15203
+4,PSA2KPV,posttest,Non-Adaptive vs. Adaptive,749,0.5421,True,0.4432,0.2505,matrix_boosting_at-risk responsive,0.01876,0.05791,-0.09228,0.13906
+4,PSA2KPV,posttest,Non-Adaptive vs. Adaptive,749,0.5421,True,0.4432,0.2505,share_boosting_at-risk responsive,0.31509,0.01048,0.2947,0.33536
+4,PSA2KPV,posttest,Non-Adaptive vs. Adaptive,749,0.5421,True,0.4432,0.2505,matrix_boosting_at-risk unresponsive,0.07932,0.06805,-0.05954,0.21627
+4,PSA2KPV,posttest,Non-Adaptive vs. Adaptive,749,0.5421,True,0.4432,0.2505,share_boosting_at-risk unresponsive,0.18412,0.00871,0.16689,0.20148
+4,PSA2KPV,posttest,Non-Adaptive vs. Adaptive,749,0.5421,True,0.4432,0.2505,matrix_boosting_secure responsive,-0.10316,0.09407,-0.28657,0.08285
+4,PSA2KPV,posttest,Non-Adaptive vs. Adaptive,749,0.5421,True,0.4432,0.2505,share_boosting_secure responsive,0.18425,0.00839,0.16822,0.20063
+4,PSA2KPV,posttest,Non-Adaptive vs. Adaptive,749,0.5421,True,0.4432,0.2505,matrix_boosting_secure unresponsive,-0.00434,0.065,-0.12791,0.12058
+4,PSA2KPV,posttest,Non-Adaptive vs. Adaptive,749,0.5421,True,0.4432,0.2505,share_boosting_secure unresponsive,0.31654,0.01062,0.29591,0.33693
+4,PSA2KPV,posttest,Non-Adaptive vs. Adaptive,749,0.5421,True,0.4432,0.2505,matrix_boosting_responsive minus unresponsive,-0.05226,0.07136,-0.19725,0.08288
+4,PSA2KPV,posttest,Non-Adaptive vs. Adaptive,749,0.5421,True,0.4432,0.2505,matrix_boosting_at-risk minus secure,0.08176,0.10538,-0.10815,0.2942
+4,PSA2KPV,posttest,Non-Adaptive vs. Adaptive,749,0.5421,True,0.4432,0.2505,matrix_boosting_within at-risk: responsive minus unresponsive,-0.06056,0.06687,-0.17654,0.07398
+4,PSA2KPV,posttest,Non-Adaptive vs. Adaptive,749,0.5421,True,0.4432,0.2505,matrix_boosting_secure responsive minus at-risk unresponsive,-0.18248,0.1447,-0.4768,0.09753
+4,PSA2KPV,posttest,Non-Adaptive vs. Adaptive,749,0.5421,True,0.4432,0.2505,matrix_linear_at-risk responsive,0.07178,0.06289,-0.04776,0.19078
+4,PSA2KPV,posttest,Non-Adaptive vs. Adaptive,749,0.5421,True,0.4432,0.2505,share_linear_at-risk responsive,0.28402,0.01071,0.26265,0.30441
+4,PSA2KPV,posttest,Non-Adaptive vs. Adaptive,749,0.5421,True,0.4432,0.2505,matrix_linear_at-risk unresponsive,0.07974,0.06588,-0.04985,0.20673
+4,PSA2KPV,posttest,Non-Adaptive vs. Adaptive,749,0.5421,True,0.4432,0.2505,share_linear_at-risk unresponsive,0.21532,0.00936,0.19711,0.2345
+4,PSA2KPV,posttest,Non-Adaptive vs. Adaptive,749,0.5421,True,0.4432,0.2505,matrix_linear_secure responsive,-0.15701,0.09048,-0.33799,0.01704
+4,PSA2KPV,posttest,Non-Adaptive vs. Adaptive,749,0.5421,True,0.4432,0.2505,share_linear_secure responsive,0.21532,0.00914,0.19772,0.23352
+4,PSA2KPV,posttest,Non-Adaptive vs. Adaptive,749,0.5421,True,0.4432,0.2505,matrix_linear_secure unresponsive,-0.01604,0.07619,-0.16233,0.13402
+4,PSA2KPV,posttest,Non-Adaptive vs. Adaptive,749,0.5421,True,0.4432,0.2505,share_linear_secure unresponsive,0.28535,0.0108,0.26423,0.30756
+4,PSA2KPV,posttest,Non-Adaptive vs. Adaptive,749,0.5421,True,0.4432,0.2505,matrix_linear_responsive minus unresponsive,-0.05226,0.07136,-0.19725,0.08288
+4,PSA2KPV,posttest,Non-Adaptive vs. Adaptive,749,0.5421,True,0.4432,0.2505,matrix_linear_at-risk minus secure,0.152,0.11366,-0.06801,0.37379
+4,PSA2KPV,posttest,Non-Adaptive vs. Adaptive,749,0.5421,True,0.4432,0.2505,matrix_linear_within at-risk: responsive minus unresponsive,-0.00796,0.05965,-0.11926,0.11068
+4,PSA2KPV,posttest,Non-Adaptive vs. Adaptive,749,0.5421,True,0.4432,0.2505,matrix_linear_secure responsive minus at-risk unresponsive,-0.23675,0.14031,-0.51311,0.04205
+5,PSA52JK,posttest,Multiple Choice vs. Fill-In,2336,0.4897,False,0.463,0.191,matrix_boosting_at-risk responsive,-0.00112,0.03423,-0.07412,0.06392
+5,PSA52JK,posttest,Multiple Choice vs. Fill-In,2336,0.4897,False,0.463,0.191,share_boosting_at-risk responsive,0.33071,0.00601,0.31938,0.34302
+5,PSA52JK,posttest,Multiple Choice vs. Fill-In,2336,0.4897,False,0.463,0.191,matrix_boosting_at-risk unresponsive,0.03262,0.04524,-0.05722,0.11748
+5,PSA52JK,posttest,Multiple Choice vs. Fill-In,2336,0.4897,False,0.463,0.191,share_boosting_at-risk unresponsive,0.16878,0.00462,0.15971,0.1777
+5,PSA52JK,posttest,Multiple Choice vs. Fill-In,2336,0.4897,False,0.463,0.191,matrix_boosting_secure responsive,-0.04685,0.05251,-0.14481,0.05698
+5,PSA52JK,posttest,Multiple Choice vs. Fill-In,2336,0.4897,False,0.463,0.191,share_boosting_secure responsive,0.16929,0.00458,0.1603,0.17812
+5,PSA52JK,posttest,Multiple Choice vs. Fill-In,2336,0.4897,False,0.463,0.191,matrix_boosting_secure unresponsive,0.00929,0.03699,-0.05815,0.08605
+5,PSA52JK,posttest,Multiple Choice vs. Fill-In,2336,0.4897,False,0.463,0.191,share_boosting_secure unresponsive,0.33122,0.00603,0.31915,0.3427
+5,PSA52JK,posttest,Multiple Choice vs. Fill-In,2336,0.4897,False,0.463,0.191,matrix_boosting_responsive minus unresponsive,-0.03494,0.0452,-0.12778,0.04488
+5,PSA52JK,posttest,Multiple Choice vs. Fill-In,2336,0.4897,False,0.463,0.191,matrix_boosting_at-risk minus secure,0.02024,0.05819,-0.1015,0.13132
+5,PSA52JK,posttest,Multiple Choice vs. Fill-In,2336,0.4897,False,0.463,0.191,matrix_boosting_within at-risk: responsive minus unresponsive,-0.03374,0.05246,-0.13914,0.06994
+5,PSA52JK,posttest,Multiple Choice vs. Fill-In,2336,0.4897,False,0.463,0.191,matrix_boosting_secure responsive minus at-risk unresponsive,-0.07947,0.08329,-0.24001,0.08701
+5,PSA52JK,posttest,Multiple Choice vs. Fill-In,2336,0.4897,False,0.463,0.191,matrix_linear_at-risk responsive,-0.03366,0.04073,-0.1153,0.03877
+5,PSA52JK,posttest,Multiple Choice vs. Fill-In,2336,0.4897,False,0.463,0.191,share_linear_at-risk responsive,0.28429,0.00611,0.27249,0.29651
+5,PSA52JK,posttest,Multiple Choice vs. Fill-In,2336,0.4897,False,0.463,0.191,matrix_linear_at-risk unresponsive,-0.00214,0.04367,-0.08824,0.08586
+5,PSA52JK,posttest,Multiple Choice vs. Fill-In,2336,0.4897,False,0.463,0.191,share_linear_at-risk unresponsive,0.21548,0.00541,0.20435,0.22622
+5,PSA52JK,posttest,Multiple Choice vs. Fill-In,2336,0.4897,False,0.463,0.191,matrix_linear_secure responsive,0.0045,0.05159,-0.09933,0.10878
+5,PSA52JK,posttest,Multiple Choice vs. Fill-In,2336,0.4897,False,0.463,0.191,share_linear_secure responsive,0.21571,0.00542,0.20552,0.22618
+5,PSA52JK,posttest,Multiple Choice vs. Fill-In,2336,0.4897,False,0.463,0.191,matrix_linear_secure unresponsive,0.03161,0.04378,-0.05064,0.11974
+5,PSA52JK,posttest,Multiple Choice vs. Fill-In,2336,0.4897,False,0.463,0.191,share_linear_secure unresponsive,0.28452,0.00607,0.27214,0.29596
+5,PSA52JK,posttest,Multiple Choice vs. Fill-In,2336,0.4897,False,0.463,0.191,matrix_linear_responsive minus unresponsive,-0.03494,0.0452,-0.12778,0.04488
+5,PSA52JK,posttest,Multiple Choice vs. Fill-In,2336,0.4897,False,0.463,0.191,matrix_linear_at-risk minus secure,-0.04031,0.06603,-0.17448,0.08784
+5,PSA52JK,posttest,Multiple Choice vs. Fill-In,2336,0.4897,False,0.463,0.191,matrix_linear_within at-risk: responsive minus unresponsive,-0.03152,0.05234,-0.13641,0.06477
+5,PSA52JK,posttest,Multiple Choice vs. Fill-In,2336,0.4897,False,0.463,0.191,matrix_linear_secure responsive minus at-risk unresponsive,0.00664,0.08329,-0.16204,0.17392
+6,PSA55VC,posttest,Multiple Choice vs. Fill-In,1721,0.4974,False,0.3701,0.0516,matrix_boosting_at-risk responsive,-0.03056,0.03764,-0.10359,0.04319
+6,PSA55VC,posttest,Multiple Choice vs. Fill-In,1721,0.4974,False,0.3701,0.0516,share_boosting_at-risk responsive,0.31367,0.00662,0.30077,0.32735
+6,PSA55VC,posttest,Multiple Choice vs. Fill-In,1721,0.4974,False,0.3701,0.0516,matrix_boosting_at-risk unresponsive,-0.02119,0.04468,-0.10623,0.05998
+6,PSA55VC,posttest,Multiple Choice vs. Fill-In,1721,0.4974,False,0.3701,0.0516,share_boosting_at-risk unresponsive,0.18599,0.00544,0.175,0.19592
+6,PSA55VC,posttest,Multiple Choice vs. Fill-In,1721,0.4974,False,0.3701,0.0516,matrix_boosting_secure responsive,0.0339,0.07522,-0.11035,0.19462
+6,PSA55VC,posttest,Multiple Choice vs. Fill-In,1721,0.4974,False,0.3701,0.0516,share_boosting_secure responsive,0.18589,0.00619,0.17426,0.19846
+6,PSA55VC,posttest,Multiple Choice vs. Fill-In,1721,0.4974,False,0.3701,0.0516,matrix_boosting_secure unresponsive,0.02158,0.04039,-0.05503,0.09755
+6,PSA55VC,posttest,Multiple Choice vs. Fill-In,1721,0.4974,False,0.3701,0.0516,share_boosting_secure unresponsive,0.31446,0.00676,0.30215,0.32751
+6,PSA55VC,posttest,Multiple Choice vs. Fill-In,1721,0.4974,False,0.3701,0.0516,matrix_boosting_responsive minus unresponsive,-0.01307,0.05162,-0.11922,0.09338
+6,PSA55VC,posttest,Multiple Choice vs. Fill-In,1721,0.4974,False,0.3701,0.0516,matrix_boosting_at-risk minus secure,-0.05203,0.06533,-0.17661,0.07523
+6,PSA55VC,posttest,Multiple Choice vs. Fill-In,1721,0.4974,False,0.3701,0.0516,matrix_boosting_within at-risk: responsive minus unresponsive,-0.00937,0.04907,-0.10381,0.09313
+6,PSA55VC,posttest,Multiple Choice vs. Fill-In,1721,0.4974,False,0.3701,0.0516,matrix_boosting_secure responsive minus at-risk unresponsive,0.0551,0.10718,-0.15385,0.26255
+6,PSA55VC,posttest,Multiple Choice vs. Fill-In,1721,0.4974,False,0.3701,0.0516,matrix_linear_at-risk responsive,-0.07713,0.03957,-0.15522,0.00168
+6,PSA55VC,posttest,Multiple Choice vs. Fill-In,1721,0.4974,False,0.3701,0.0516,share_linear_at-risk responsive,0.25667,0.00605,0.24542,0.26904
+6,PSA55VC,posttest,Multiple Choice vs. Fill-In,1721,0.4974,False,0.3701,0.0516,matrix_linear_at-risk unresponsive,-0.01189,0.0442,-0.09488,0.07568
+6,PSA55VC,posttest,Multiple Choice vs. Fill-In,1721,0.4974,False,0.3701,0.0516,share_linear_at-risk unresponsive,0.24288,0.00662,0.22962,0.2554
+6,PSA55VC,posttest,Multiple Choice vs. Fill-In,1721,0.4974,False,0.3701,0.0516,matrix_linear_secure responsive,0.06878,0.05612,-0.03964,0.17821
+6,PSA55VC,posttest,Multiple Choice vs. Fill-In,1721,0.4974,False,0.3701,0.0516,share_linear_secure responsive,0.24288,0.00678,0.22909,0.25642
+6,PSA55VC,posttest,Multiple Choice vs. Fill-In,1721,0.4974,False,0.3701,0.0516,matrix_linear_secure unresponsive,0.02459,0.04728,-0.06906,0.11596
+6,PSA55VC,posttest,Multiple Choice vs. Fill-In,1721,0.4974,False,0.3701,0.0516,share_linear_secure unresponsive,0.25757,0.00651,0.24478,0.27057
+6,PSA55VC,posttest,Multiple Choice vs. Fill-In,1721,0.4974,False,0.3701,0.0516,matrix_linear_responsive minus unresponsive,-0.01307,0.05162,-0.11922,0.09338
+6,PSA55VC,posttest,Multiple Choice vs. Fill-In,1721,0.4974,False,0.3701,0.0516,matrix_linear_at-risk minus secure,-0.09092,0.06631,-0.21631,0.04059
+6,PSA55VC,posttest,Multiple Choice vs. Fill-In,1721,0.4974,False,0.3701,0.0516,matrix_linear_within at-risk: responsive minus unresponsive,-0.06524,0.05104,-0.16541,0.03215
+6,PSA55VC,posttest,Multiple Choice vs. Fill-In,1721,0.4974,False,0.3701,0.0516,matrix_linear_secure responsive minus at-risk unresponsive,0.08067,0.09129,-0.10625,0.25372
+7,PSA59TP,posttest,3 PTM vs. 4 PTM,897,0.4972,False,0.557,0.2329,matrix_boosting_at-risk responsive,0.03395,0.05025,-0.06569,0.13192
+7,PSA59TP,posttest,3 PTM vs. 4 PTM,897,0.4972,False,0.557,0.2329,share_boosting_at-risk responsive,0.34783,0.00914,0.33039,0.36637
+7,PSA59TP,posttest,3 PTM vs. 4 PTM,897,0.4972,False,0.557,0.2329,matrix_boosting_at-risk unresponsive,0.06835,0.09314,-0.10584,0.25067
+7,PSA59TP,posttest,3 PTM vs. 4 PTM,897,0.4972,False,0.557,0.2329,share_boosting_at-risk unresponsive,0.15162,0.00647,0.13905,0.16449
+7,PSA59TP,posttest,3 PTM vs. 4 PTM,897,0.4972,False,0.557,0.2329,matrix_boosting_secure responsive,-0.04451,0.08322,-0.20865,0.12319
+7,PSA59TP,posttest,3 PTM vs. 4 PTM,897,0.4972,False,0.557,0.2329,share_boosting_secure responsive,0.15121,0.00666,0.13712,0.16419
+7,PSA59TP,posttest,3 PTM vs. 4 PTM,897,0.4972,False,0.557,0.2329,matrix_boosting_secure unresponsive,-0.04593,0.05027,-0.14441,0.05367
+7,PSA59TP,posttest,3 PTM vs. 4 PTM,897,0.4972,False,0.557,0.2329,share_boosting_secure unresponsive,0.34935,0.00968,0.32978,0.36779
+7,PSA59TP,posttest,3 PTM vs. 4 PTM,897,0.4972,False,0.557,0.2329,matrix_boosting_responsive minus unresponsive,0.02067,0.07362,-0.12606,0.1684
+7,PSA59TP,posttest,3 PTM vs. 4 PTM,897,0.4972,False,0.557,0.2329,matrix_boosting_at-risk minus secure,0.09021,0.08583,-0.07527,0.25479
+7,PSA59TP,posttest,3 PTM vs. 4 PTM,897,0.4972,False,0.557,0.2329,matrix_boosting_within at-risk: responsive minus unresponsive,-0.0344,0.11011,-0.24762,0.16981
+7,PSA59TP,posttest,3 PTM vs. 4 PTM,897,0.4972,False,0.557,0.2329,matrix_boosting_secure responsive minus at-risk unresponsive,-0.11285,0.15356,-0.42164,0.19141
+7,PSA59TP,posttest,3 PTM vs. 4 PTM,897,0.4972,False,0.557,0.2329,matrix_linear_at-risk responsive,0.02801,0.06127,-0.08884,0.14827
+7,PSA59TP,posttest,3 PTM vs. 4 PTM,897,0.4972,False,0.557,0.2329,share_linear_at-risk responsive,0.28965,0.00856,0.27343,0.30658
+7,PSA59TP,posttest,3 PTM vs. 4 PTM,897,0.4972,False,0.557,0.2329,matrix_linear_at-risk unresponsive,0.05509,0.07795,-0.09236,0.20297
+7,PSA59TP,posttest,3 PTM vs. 4 PTM,897,0.4972,False,0.557,0.2329,share_linear_at-risk unresponsive,0.20979,0.00772,0.1952,0.2257
+7,PSA59TP,posttest,3 PTM vs. 4 PTM,897,0.4972,False,0.557,0.2329,matrix_linear_secure responsive,-0.01269,0.07898,-0.16567,0.14343
+7,PSA59TP,posttest,3 PTM vs. 4 PTM,897,0.4972,False,0.557,0.2329,share_linear_secure responsive,0.20938,0.0081,0.19347,0.2252
+7,PSA59TP,posttest,3 PTM vs. 4 PTM,897,0.4972,False,0.557,0.2329,matrix_linear_secure unresponsive,-0.05732,0.05855,-0.1688,0.05732
+7,PSA59TP,posttest,3 PTM vs. 4 PTM,897,0.4972,False,0.557,0.2329,share_linear_secure unresponsive,0.29117,0.00917,0.27344,0.30841
+7,PSA59TP,posttest,3 PTM vs. 4 PTM,897,0.4972,False,0.557,0.2329,matrix_linear_responsive minus unresponsive,0.02067,0.07362,-0.12606,0.1684
+7,PSA59TP,posttest,3 PTM vs. 4 PTM,897,0.4972,False,0.557,0.2329,matrix_linear_at-risk minus secure,0.07854,0.09556,-0.11034,0.26821
+7,PSA59TP,posttest,3 PTM vs. 4 PTM,897,0.4972,False,0.557,0.2329,matrix_linear_within at-risk: responsive minus unresponsive,-0.02708,0.10057,-0.22404,0.16693
+7,PSA59TP,posttest,3 PTM vs. 4 PTM,897,0.4972,False,0.557,0.2329,matrix_linear_secure responsive minus at-risk unresponsive,-0.06778,0.13843,-0.34464,0.21074
+8,PSA59TP,posttest,3 PTM vs. 5 PTM,874,0.484,False,0.4425,0.1933,matrix_boosting_at-risk responsive,0.08447,0.05725,-0.03157,0.19627
+8,PSA59TP,posttest,3 PTM vs. 5 PTM,874,0.484,False,0.4425,0.1933,share_boosting_at-risk responsive,0.32557,0.01013,0.30663,0.34596
+8,PSA59TP,posttest,3 PTM vs. 5 PTM,874,0.484,False,0.4425,0.1933,matrix_boosting_at-risk unresponsive,-0.03285,0.08845,-0.20108,0.14052
+8,PSA59TP,posttest,3 PTM vs. 5 PTM,874,0.484,False,0.4425,0.1933,share_boosting_at-risk unresponsive,0.17329,0.00794,0.15862,0.18942
+8,PSA59TP,posttest,3 PTM vs. 5 PTM,874,0.484,False,0.4425,0.1933,matrix_boosting_secure responsive,0.20068,0.08796,0.02985,0.3751
+8,PSA59TP,posttest,3 PTM vs. 5 PTM,874,0.484,False,0.4425,0.1933,share_boosting_secure responsive,0.17329,0.00797,0.15769,0.18972
+8,PSA59TP,posttest,3 PTM vs. 5 PTM,874,0.484,False,0.4425,0.1933,matrix_boosting_secure unresponsive,-0.1696,0.05808,-0.2772,-0.05329
+8,PSA59TP,posttest,3 PTM vs. 5 PTM,874,0.484,False,0.4425,0.1933,share_boosting_secure unresponsive,0.32786,0.01021,0.30799,0.34741
+8,PSA59TP,posttest,3 PTM vs. 5 PTM,874,0.484,False,0.4425,0.1933,matrix_boosting_responsive minus unresponsive,0.24601,0.07968,0.09461,0.40868
+8,PSA59TP,posttest,3 PTM vs. 5 PTM,874,0.484,False,0.4425,0.1933,matrix_boosting_at-risk minus secure,0.08448,0.09084,-0.10062,0.25541
+8,PSA59TP,posttest,3 PTM vs. 5 PTM,874,0.484,False,0.4425,0.1933,matrix_boosting_within at-risk: responsive minus unresponsive,0.11732,0.11084,-0.10303,0.33403
+8,PSA59TP,posttest,3 PTM vs. 5 PTM,874,0.484,False,0.4425,0.1933,matrix_boosting_secure responsive minus at-risk unresponsive,0.23353,0.15002,-0.06274,0.51487
+8,PSA59TP,posttest,3 PTM vs. 5 PTM,874,0.484,False,0.4425,0.1933,matrix_linear_at-risk responsive,0.01714,0.06454,-0.11284,0.13768
+8,PSA59TP,posttest,3 PTM vs. 5 PTM,874,0.484,False,0.4425,0.1933,share_linear_at-risk responsive,0.28178,0.00974,0.26284,0.30029
+8,PSA59TP,posttest,3 PTM vs. 5 PTM,874,0.484,False,0.4425,0.1933,matrix_linear_at-risk unresponsive,-0.09918,0.07558,-0.24838,0.04707
+8,PSA59TP,posttest,3 PTM vs. 5 PTM,874,0.484,False,0.4425,0.1933,share_linear_at-risk unresponsive,0.21708,0.00839,0.20179,0.23247
+8,PSA59TP,posttest,3 PTM vs. 5 PTM,874,0.484,False,0.4425,0.1933,matrix_linear_secure responsive,0.26146,0.08093,0.09866,0.42872
+8,PSA59TP,posttest,3 PTM vs. 5 PTM,874,0.484,False,0.4425,0.1933,share_linear_secure responsive,0.21708,0.00919,0.19939,0.23602
+8,PSA59TP,posttest,3 PTM vs. 5 PTM,874,0.484,False,0.4425,0.1933,matrix_linear_secure unresponsive,-0.13732,0.06292,-0.25789,-0.01137
+8,PSA59TP,posttest,3 PTM vs. 5 PTM,874,0.484,False,0.4425,0.1933,share_linear_secure unresponsive,0.28406,0.00976,0.26576,0.30342
+8,PSA59TP,posttest,3 PTM vs. 5 PTM,874,0.484,False,0.4425,0.1933,matrix_linear_responsive minus unresponsive,0.24601,0.07968,0.09461,0.40868
+8,PSA59TP,posttest,3 PTM vs. 5 PTM,874,0.484,False,0.4425,0.1933,matrix_linear_at-risk minus secure,-0.06962,0.09587,-0.26543,0.12413
+8,PSA59TP,posttest,3 PTM vs. 5 PTM,874,0.484,False,0.4425,0.1933,matrix_linear_within at-risk: responsive minus unresponsive,0.11631,0.10093,-0.07428,0.30655
+8,PSA59TP,posttest,3 PTM vs. 5 PTM,874,0.484,False,0.4425,0.1933,matrix_linear_secure responsive minus at-risk unresponsive,0.36064,0.13745,0.08974,0.62724
+9,PSA59TP,posttest,4 PTM vs. 5 PTM,869,0.4868,False,0.3382,0.1149,matrix_boosting_at-risk responsive,-0.06707,0.05812,-0.18447,0.04467
+9,PSA59TP,posttest,4 PTM vs. 5 PTM,869,0.4868,False,0.3382,0.1149,share_boosting_at-risk responsive,0.30662,0.0091,0.28789,0.32378
+9,PSA59TP,posttest,4 PTM vs. 5 PTM,869,0.4868,False,0.3382,0.1149,matrix_boosting_at-risk unresponsive,-0.13005,0.08548,-0.29538,0.03638
+9,PSA59TP,posttest,4 PTM vs. 5 PTM,869,0.4868,False,0.3382,0.1149,share_boosting_at-risk unresponsive,0.19249,0.00832,0.17617,0.20819
+9,PSA59TP,posttest,4 PTM vs. 5 PTM,869,0.4868,False,0.3382,0.1149,matrix_boosting_secure responsive,0.13711,0.07631,-0.01893,0.28023
+9,PSA59TP,posttest,4 PTM vs. 5 PTM,869,0.4868,False,0.3382,0.1149,share_boosting_secure responsive,0.1928,0.00856,0.17732,0.2105
+9,PSA59TP,posttest,4 PTM vs. 5 PTM,869,0.4868,False,0.3382,0.1149,matrix_boosting_secure unresponsive,0.06152,0.05442,-0.04684,0.16422
+9,PSA59TP,posttest,4 PTM vs. 5 PTM,869,0.4868,False,0.3382,0.1149,share_boosting_secure unresponsive,0.30809,0.00907,0.29062,0.32692
+9,PSA59TP,posttest,4 PTM vs. 5 PTM,869,0.4868,False,0.3382,0.1149,matrix_boosting_responsive minus unresponsive,0.02314,0.07465,-0.12832,0.1582
+9,PSA59TP,posttest,4 PTM vs. 5 PTM,869,0.4868,False,0.3382,0.1149,matrix_boosting_at-risk minus secure,-0.18115,0.09053,-0.36138,-0.00446
+9,PSA59TP,posttest,4 PTM vs. 5 PTM,869,0.4868,False,0.3382,0.1149,matrix_boosting_within at-risk: responsive minus unresponsive,0.06298,0.10927,-0.16163,0.27428
+9,PSA59TP,posttest,4 PTM vs. 5 PTM,869,0.4868,False,0.3382,0.1149,matrix_boosting_secure responsive minus at-risk unresponsive,0.26716,0.142,-0.02396,0.53314
+9,PSA59TP,posttest,4 PTM vs. 5 PTM,869,0.4868,False,0.3382,0.1149,matrix_linear_at-risk responsive,-0.07388,0.06183,-0.19187,0.04598
+9,PSA59TP,posttest,4 PTM vs. 5 PTM,869,0.4868,False,0.3382,0.1149,share_linear_at-risk responsive,0.26928,0.00863,0.25285,0.28664
+9,PSA59TP,posttest,4 PTM vs. 5 PTM,869,0.4868,False,0.3382,0.1149,matrix_linear_at-risk unresponsive,-0.01882,0.07413,-0.15659,0.1319
+9,PSA59TP,posttest,4 PTM vs. 5 PTM,869,0.4868,False,0.3382,0.1149,share_linear_at-risk unresponsive,0.23015,0.00863,0.21205,0.24616
+9,PSA59TP,posttest,4 PTM vs. 5 PTM,869,0.4868,False,0.3382,0.1149,matrix_linear_secure responsive,0.11406,0.07452,-0.03992,0.25934
+9,PSA59TP,posttest,4 PTM vs. 5 PTM,869,0.4868,False,0.3382,0.1149,share_linear_secure responsive,0.23015,0.00912,0.21226,0.24783
+9,PSA59TP,posttest,4 PTM vs. 5 PTM,869,0.4868,False,0.3382,0.1149,matrix_linear_secure unresponsive,-0.00368,0.05799,-0.12284,0.10778
+9,PSA59TP,posttest,4 PTM vs. 5 PTM,869,0.4868,False,0.3382,0.1149,share_linear_secure unresponsive,0.27043,0.00914,0.25296,0.28842
+9,PSA59TP,posttest,4 PTM vs. 5 PTM,869,0.4868,False,0.3382,0.1149,matrix_linear_responsive minus unresponsive,0.02314,0.07465,-0.12832,0.1582
+9,PSA59TP,posttest,4 PTM vs. 5 PTM,869,0.4868,False,0.3382,0.1149,matrix_linear_at-risk minus secure,-0.09797,0.09019,-0.27201,0.08652
+9,PSA59TP,posttest,4 PTM vs. 5 PTM,869,0.4868,False,0.3382,0.1149,matrix_linear_within at-risk: responsive minus unresponsive,-0.05506,0.10104,-0.25027,0.13392
+9,PSA59TP,posttest,4 PTM vs. 5 PTM,869,0.4868,False,0.3382,0.1149,matrix_linear_secure responsive minus at-risk unresponsive,0.13288,0.13179,-0.13247,0.38079
+10,PSA59TP,posttest,No Choice vs. Choice,2563,0.485,False,0.5771,0.2666,matrix_boosting_at-risk responsive,0.06123,0.03357,-0.00402,0.12684
+10,PSA59TP,posttest,No Choice vs. Choice,2563,0.485,False,0.5771,0.2666,share_boosting_at-risk responsive,0.35257,0.00619,0.34075,0.36438
+10,PSA59TP,posttest,No Choice vs. Choice,2563,0.485,False,0.5771,0.2666,matrix_boosting_at-risk unresponsive,0.11769,0.05598,0.00994,0.23164
+10,PSA59TP,posttest,No Choice vs. Choice,2563,0.485,False,0.5771,0.2666,share_boosting_at-risk unresponsive,0.1472,0.00396,0.13936,0.15483
+10,PSA59TP,posttest,No Choice vs. Choice,2563,0.485,False,0.5771,0.2666,matrix_boosting_secure responsive,-0.10115,0.04886,-0.19435,-0.00587
+10,PSA59TP,posttest,No Choice vs. Choice,2563,0.485,False,0.5771,0.2666,share_boosting_secure responsive,0.1472,0.00391,0.13968,0.15486
+10,PSA59TP,posttest,No Choice vs. Choice,2563,0.485,False,0.5771,0.2666,matrix_boosting_secure unresponsive,-0.06787,0.03222,-0.12949,0.00107
+10,PSA59TP,posttest,No Choice vs. Choice,2563,0.485,False,0.5771,0.2666,share_boosting_secure unresponsive,0.35303,0.00615,0.34125,0.3652
+10,PSA59TP,posttest,No Choice vs. Choice,2563,0.485,False,0.5771,0.2666,matrix_boosting_responsive minus unresponsive,0.02682,0.0435,-0.0609,0.11339
+10,PSA59TP,posttest,No Choice vs. Choice,2563,0.485,False,0.5771,0.2666,matrix_boosting_at-risk minus secure,0.15478,0.05638,0.03323,0.26003
+10,PSA59TP,posttest,No Choice vs. Choice,2563,0.485,False,0.5771,0.2666,matrix_boosting_within at-risk: responsive minus unresponsive,-0.05647,0.06672,-0.1835,0.07824
+10,PSA59TP,posttest,No Choice vs. Choice,2563,0.485,False,0.5771,0.2666,matrix_boosting_secure responsive minus at-risk unresponsive,-0.21884,0.08808,-0.38773,-0.04971
+10,PSA59TP,posttest,No Choice vs. Choice,2563,0.485,False,0.5771,0.2666,matrix_linear_at-risk responsive,0.01253,0.03987,-0.0668,0.08783
+10,PSA59TP,posttest,No Choice vs. Choice,2563,0.485,False,0.5771,0.2666,share_linear_at-risk responsive,0.29036,0.00612,0.27805,0.30245
+10,PSA59TP,posttest,No Choice vs. Choice,2563,0.485,False,0.5771,0.2666,matrix_linear_at-risk unresponsive,0.03943,0.04733,-0.05577,0.12833
+10,PSA59TP,posttest,No Choice vs. Choice,2563,0.485,False,0.5771,0.2666,share_linear_at-risk unresponsive,0.20945,0.00518,0.19941,0.21917
+10,PSA59TP,posttest,No Choice vs. Choice,2563,0.485,False,0.5771,0.2666,matrix_linear_secure responsive,0.015,0.04576,-0.07171,0.10883
+10,PSA59TP,posttest,No Choice vs. Choice,2563,0.485,False,0.5771,0.2666,share_linear_secure responsive,0.20941,0.00511,0.19955,0.21974
+10,PSA59TP,posttest,No Choice vs. Choice,2563,0.485,False,0.5771,0.2666,matrix_linear_secure unresponsive,-0.05127,0.03609,-0.12415,0.01928
+10,PSA59TP,posttest,No Choice vs. Choice,2563,0.485,False,0.5771,0.2666,share_linear_secure unresponsive,0.29078,0.00619,0.27911,0.30267
+10,PSA59TP,posttest,No Choice vs. Choice,2563,0.485,False,0.5771,0.2666,matrix_linear_responsive minus unresponsive,0.02682,0.0435,-0.0609,0.11339
+10,PSA59TP,posttest,No Choice vs. Choice,2563,0.485,False,0.5771,0.2666,matrix_linear_at-risk minus secure,0.04739,0.05963,-0.06937,0.15862
+10,PSA59TP,posttest,No Choice vs. Choice,2563,0.485,False,0.5771,0.2666,matrix_linear_within at-risk: responsive minus unresponsive,-0.02691,0.06322,-0.14528,0.09933
+10,PSA59TP,posttest,No Choice vs. Choice,2563,0.485,False,0.5771,0.2666,matrix_linear_secure responsive minus at-risk unresponsive,-0.02443,0.08082,-0.17554,0.14076
+11,PSA59TQ,posttest,Non-Motivational vs. Motivational,1781,0.4969,False,0.4904,0.2078,matrix_boosting_at-risk responsive,0.04146,0.04431,-0.04396,0.12792
+11,PSA59TQ,posttest,Non-Motivational vs. Motivational,1781,0.4969,False,0.4904,0.2078,share_boosting_at-risk responsive,0.32515,0.007,0.31198,0.33878
+11,PSA59TQ,posttest,Non-Motivational vs. Motivational,1781,0.4969,False,0.4904,0.2078,matrix_boosting_at-risk unresponsive,-0.01986,0.06054,-0.13734,0.09898
+11,PSA59TQ,posttest,Non-Motivational vs. Motivational,1781,0.4969,False,0.4904,0.2078,share_boosting_at-risk unresponsive,0.17273,0.00514,0.16293,0.18253
+11,PSA59TQ,posttest,Non-Motivational vs. Motivational,1781,0.4969,False,0.4904,0.2078,matrix_boosting_secure responsive,0.04185,0.05422,-0.06231,0.14392
+11,PSA59TQ,posttest,Non-Motivational vs. Motivational,1781,0.4969,False,0.4904,0.2078,share_boosting_secure responsive,0.17345,0.00574,0.16237,0.18463
+11,PSA59TQ,posttest,Non-Motivational vs. Motivational,1781,0.4969,False,0.4904,0.2078,matrix_boosting_secure unresponsive,-0.05505,0.03946,-0.13012,0.02021
+11,PSA59TQ,posttest,Non-Motivational vs. Motivational,1781,0.4969,False,0.4904,0.2078,share_boosting_secure unresponsive,0.32867,0.00663,0.31632,0.34245
+11,PSA59TQ,posttest,Non-Motivational vs. Motivational,1781,0.4969,False,0.4904,0.2078,matrix_boosting_responsive minus unresponsive,0.0834,0.05281,-0.01267,0.1897
+11,PSA59TQ,posttest,Non-Motivational vs. Motivational,1781,0.4969,False,0.4904,0.2078,matrix_boosting_at-risk minus secure,0.04176,0.06927,-0.0979,0.17437
+11,PSA59TQ,posttest,Non-Motivational vs. Motivational,1781,0.4969,False,0.4904,0.2078,matrix_boosting_within at-risk: responsive minus unresponsive,0.06132,0.07714,-0.08562,0.20874
+11,PSA59TQ,posttest,Non-Motivational vs. Motivational,1781,0.4969,False,0.4904,0.2078,matrix_boosting_secure responsive minus at-risk unresponsive,0.06171,0.09933,-0.13622,0.26204
+11,PSA59TQ,posttest,Non-Motivational vs. Motivational,1781,0.4969,False,0.4904,0.2078,matrix_linear_at-risk responsive,0.06497,0.05395,-0.03511,0.17224
+11,PSA59TQ,posttest,Non-Motivational vs. Motivational,1781,0.4969,False,0.4904,0.2078,share_linear_at-risk responsive,0.2739,0.00715,0.25976,0.28794
+11,PSA59TQ,posttest,Non-Motivational vs. Motivational,1781,0.4969,False,0.4904,0.2078,matrix_linear_at-risk unresponsive,-0.00383,0.05713,-0.10962,0.10815
+11,PSA59TQ,posttest,Non-Motivational vs. Motivational,1781,0.4969,False,0.4904,0.2078,share_linear_at-risk unresponsive,0.22582,0.00648,0.21331,0.23802
+11,PSA59TQ,posttest,Non-Motivational vs. Motivational,1781,0.4969,False,0.4904,0.2078,matrix_linear_secure responsive,0.01057,0.05037,-0.08894,0.11131
+11,PSA59TQ,posttest,Non-Motivational vs. Motivational,1781,0.4969,False,0.4904,0.2078,share_linear_secure responsive,0.2247,0.00665,0.21101,0.23797
+11,PSA59TQ,posttest,Non-Motivational vs. Motivational,1781,0.4969,False,0.4904,0.2078,matrix_linear_secure unresponsive,-0.07512,0.04816,-0.16894,0.01532
+11,PSA59TQ,posttest,Non-Motivational vs. Motivational,1781,0.4969,False,0.4904,0.2078,share_linear_secure unresponsive,0.27559,0.00669,0.26241,0.28922
+11,PSA59TQ,posttest,Non-Motivational vs. Motivational,1781,0.4969,False,0.4904,0.2078,matrix_linear_responsive minus unresponsive,0.0834,0.05281,-0.01267,0.1897
+11,PSA59TQ,posttest,Non-Motivational vs. Motivational,1781,0.4969,False,0.4904,0.2078,matrix_linear_at-risk minus secure,0.07005,0.07814,-0.07307,0.22295
+11,PSA59TQ,posttest,Non-Motivational vs. Motivational,1781,0.4969,False,0.4904,0.2078,matrix_linear_within at-risk: responsive minus unresponsive,0.0688,0.079,-0.07699,0.22361
+11,PSA59TQ,posttest,Non-Motivational vs. Motivational,1781,0.4969,False,0.4904,0.2078,matrix_linear_secure responsive minus at-risk unresponsive,0.0144,0.09464,-0.17285,0.20034
+12,PSA59VC,posttest,Non-Adaptive vs. Adaptive,2099,0.506,True,0.464,0.2045,matrix_boosting_at-risk responsive,0.02136,0.03514,-0.04872,0.09259
+12,PSA59VC,posttest,Non-Adaptive vs. Adaptive,2099,0.506,True,0.464,0.2045,share_boosting_at-risk responsive,0.32842,0.00691,0.31508,0.34242
+12,PSA59VC,posttest,Non-Adaptive vs. Adaptive,2099,0.506,True,0.464,0.2045,matrix_boosting_at-risk unresponsive,-0.00203,0.05815,-0.11973,0.1081
+12,PSA59VC,posttest,Non-Adaptive vs. Adaptive,2099,0.506,True,0.464,0.2045,share_boosting_at-risk unresponsive,0.17134,0.00502,0.16224,0.18165
+12,PSA59VC,posttest,Non-Adaptive vs. Adaptive,2099,0.506,True,0.464,0.2045,matrix_boosting_secure responsive,-0.04459,0.04783,-0.13763,0.04588
+12,PSA59VC,posttest,Non-Adaptive vs. Adaptive,2099,0.506,True,0.464,0.2045,share_boosting_secure responsive,0.17134,0.0046,0.1622,0.18
+12,PSA59VC,posttest,Non-Adaptive vs. Adaptive,2099,0.506,True,0.464,0.2045,matrix_boosting_secure unresponsive,0.00401,0.03613,-0.06582,0.07267
+12,PSA59VC,posttest,Non-Adaptive vs. Adaptive,2099,0.506,True,0.464,0.2045,share_boosting_secure unresponsive,0.3289,0.00684,0.31595,0.3422
+12,PSA59VC,posttest,Non-Adaptive vs. Adaptive,2099,0.506,True,0.464,0.2045,matrix_boosting_responsive minus unresponsive,-0.00364,0.04645,-0.0896,0.09736
+12,PSA59VC,posttest,Non-Adaptive vs. Adaptive,2099,0.506,True,0.464,0.2045,matrix_boosting_at-risk minus secure,0.02663,0.06069,-0.08966,0.14105
+12,PSA59VC,posttest,Non-Adaptive vs. Adaptive,2099,0.506,True,0.464,0.2045,matrix_boosting_within at-risk: responsive minus unresponsive,0.02339,0.06836,-0.10632,0.16387
+12,PSA59VC,posttest,Non-Adaptive vs. Adaptive,2099,0.506,True,0.464,0.2045,matrix_boosting_secure responsive minus at-risk unresponsive,-0.04256,0.09345,-0.23624,0.14092
+12,PSA59VC,posttest,Non-Adaptive vs. Adaptive,2099,0.506,True,0.464,0.2045,matrix_linear_at-risk responsive,0.00252,0.04083,-0.07675,0.08206
+12,PSA59VC,posttest,Non-Adaptive vs. Adaptive,2099,0.506,True,0.464,0.2045,share_linear_at-risk responsive,0.28524,0.00678,0.2725,0.29832
+12,PSA59VC,posttest,Non-Adaptive vs. Adaptive,2099,0.506,True,0.464,0.2045,matrix_linear_at-risk unresponsive,-0.00919,0.05482,-0.12103,0.09657
+12,PSA59VC,posttest,Non-Adaptive vs. Adaptive,2099,0.506,True,0.464,0.2045,share_linear_at-risk unresponsive,0.21434,0.00586,0.20295,0.22613
+12,PSA59VC,posttest,Non-Adaptive vs. Adaptive,2099,0.506,True,0.464,0.2045,matrix_linear_secure responsive,-0.00725,0.0461,-0.0976,0.07677
+12,PSA59VC,posttest,Non-Adaptive vs. Adaptive,2099,0.506,True,0.464,0.2045,share_linear_secure responsive,0.21452,0.00555,0.20351,0.22483
+12,PSA59VC,posttest,Non-Adaptive vs. Adaptive,2099,0.506,True,0.464,0.2045,matrix_linear_secure unresponsive,0.01115,0.04219,-0.06748,0.09378
+12,PSA59VC,posttest,Non-Adaptive vs. Adaptive,2099,0.506,True,0.464,0.2045,share_linear_secure unresponsive,0.28589,0.00687,0.27268,0.29906
+12,PSA59VC,posttest,Non-Adaptive vs. Adaptive,2099,0.506,True,0.464,0.2045,matrix_linear_responsive minus unresponsive,-0.00364,0.04645,-0.0896,0.09736
+12,PSA59VC,posttest,Non-Adaptive vs. Adaptive,2099,0.506,True,0.464,0.2045,matrix_linear_at-risk minus secure,-0.00612,0.06768,-0.13569,0.12838
+12,PSA59VC,posttest,Non-Adaptive vs. Adaptive,2099,0.506,True,0.464,0.2045,matrix_linear_within at-risk: responsive minus unresponsive,0.01171,0.06687,-0.11828,0.15602
+12,PSA59VC,posttest,Non-Adaptive vs. Adaptive,2099,0.506,True,0.464,0.2045,matrix_linear_secure responsive minus at-risk unresponsive,0.00194,0.09038,-0.18312,0.17608
+13,PSA7GUA,posttest,Non-Motivational vs. Motivational,1755,0.5117,False,0.3388,0.0466,matrix_boosting_at-risk responsive,0.00363,0.03971,-0.07346,0.08017
+13,PSA7GUA,posttest,Non-Motivational vs. Motivational,1755,0.5117,False,0.3388,0.0466,share_boosting_at-risk responsive,0.30412,0.00698,0.29018,0.31769
+13,PSA7GUA,posttest,Non-Motivational vs. Motivational,1755,0.5117,False,0.3388,0.0466,matrix_boosting_at-risk unresponsive,-0.01856,0.05043,-0.11303,0.08077
+13,PSA7GUA,posttest,Non-Motivational vs. Motivational,1755,0.5117,False,0.3388,0.0466,share_boosting_at-risk unresponsive,0.1956,0.00606,0.1826,0.2071
+13,PSA7GUA,posttest,Non-Motivational vs. Motivational,1755,0.5117,False,0.3388,0.0466,matrix_boosting_secure responsive,0.10281,0.05332,-0.00388,0.19969
+13,PSA7GUA,posttest,Non-Motivational vs. Motivational,1755,0.5117,False,0.3388,0.0466,share_boosting_secure responsive,0.1956,0.00638,0.18353,0.20824
+13,PSA7GUA,posttest,Non-Motivational vs. Motivational,1755,0.5117,False,0.3388,0.0466,matrix_boosting_secure unresponsive,-0.05658,0.04111,-0.13849,0.02542
+13,PSA7GUA,posttest,Non-Motivational vs. Motivational,1755,0.5117,False,0.3388,0.0466,share_boosting_secure unresponsive,0.30469,0.00752,0.28998,0.31987
+13,PSA7GUA,posttest,Non-Motivational vs. Motivational,1755,0.5117,False,0.3388,0.0466,matrix_boosting_responsive minus unresponsive,0.08493,0.04857,-0.01218,0.1758
+13,PSA7GUA,posttest,Non-Motivational vs. Motivational,1755,0.5117,False,0.3388,0.0466,matrix_boosting_at-risk minus secure,-0.01286,0.06461,-0.1386,0.11387
+13,PSA7GUA,posttest,Non-Motivational vs. Motivational,1755,0.5117,False,0.3388,0.0466,matrix_boosting_within at-risk: responsive minus unresponsive,0.02219,0.06191,-0.10069,0.14598
+13,PSA7GUA,posttest,Non-Motivational vs. Motivational,1755,0.5117,False,0.3388,0.0466,matrix_boosting_secure responsive minus at-risk unresponsive,0.12137,0.08988,-0.05865,0.28726
+13,PSA7GUA,posttest,Non-Motivational vs. Motivational,1755,0.5117,False,0.3388,0.0466,matrix_linear_at-risk responsive,-0.05884,0.04304,-0.14389,0.02403
+13,PSA7GUA,posttest,Non-Motivational vs. Motivational,1755,0.5117,False,0.3388,0.0466,share_linear_at-risk responsive,0.25745,0.0068,0.2448,0.27029
+13,PSA7GUA,posttest,Non-Motivational vs. Motivational,1755,0.5117,False,0.3388,0.0466,matrix_linear_at-risk unresponsive,-0.05324,0.05032,-0.14843,0.04671
+13,PSA7GUA,posttest,Non-Motivational vs. Motivational,1755,0.5117,False,0.3388,0.0466,share_linear_at-risk unresponsive,0.24227,0.0068,0.22988,0.25538
+13,PSA7GUA,posttest,Non-Motivational vs. Motivational,1755,0.5117,False,0.3388,0.0466,matrix_linear_secure responsive,0.14992,0.04998,0.04853,0.24
+13,PSA7GUA,posttest,Non-Motivational vs. Motivational,1755,0.5117,False,0.3388,0.0466,share_linear_secure responsive,0.24227,0.00689,0.22844,0.25579
+13,PSA7GUA,posttest,Non-Motivational vs. Motivational,1755,0.5117,False,0.3388,0.0466,matrix_linear_secure unresponsive,-0.03649,0.04511,-0.12461,0.04612
+13,PSA7GUA,posttest,Non-Motivational vs. Motivational,1755,0.5117,False,0.3388,0.0466,share_linear_secure unresponsive,0.25802,0.0072,0.24387,0.2719
+13,PSA7GUA,posttest,Non-Motivational vs. Motivational,1755,0.5117,False,0.3388,0.0466,matrix_linear_responsive minus unresponsive,0.08493,0.04857,-0.01218,0.1758
+13,PSA7GUA,posttest,Non-Motivational vs. Motivational,1755,0.5117,False,0.3388,0.0466,matrix_linear_at-risk minus secure,-0.11178,0.06903,-0.24283,0.02495
+13,PSA7GUA,posttest,Non-Motivational vs. Motivational,1755,0.5117,False,0.3388,0.0466,matrix_linear_within at-risk: responsive minus unresponsive,-0.0056,0.06279,-0.1263,0.11211
+13,PSA7GUA,posttest,Non-Motivational vs. Motivational,1755,0.5117,False,0.3388,0.0466,matrix_linear_secure responsive minus at-risk unresponsive,0.20316,0.09056,0.01012,0.36995
+14,PSA98J7,posttest,No Choice vs. Choice,2484,0.502,False,0.4806,0.2691,matrix_boosting_at-risk responsive,0.02629,0.03247,-0.03595,0.095
+14,PSA98J7,posttest,No Choice vs. Choice,2484,0.502,False,0.4806,0.2691,share_boosting_at-risk responsive,0.32488,0.00587,0.31313,0.33649
+14,PSA98J7,posttest,No Choice vs. Choice,2484,0.502,False,0.4806,0.2691,matrix_boosting_at-risk unresponsive,0.0924,0.04683,-0.0027,0.18148
+14,PSA98J7,posttest,No Choice vs. Choice,2484,0.502,False,0.4806,0.2691,share_boosting_at-risk unresponsive,0.17486,0.00456,0.16597,0.18405
+14,PSA98J7,posttest,No Choice vs. Choice,2484,0.502,False,0.4806,0.2691,matrix_boosting_secure responsive,-0.12714,0.04835,-0.22062,-0.03236
+14,PSA98J7,posttest,No Choice vs. Choice,2484,0.502,False,0.4806,0.2691,share_boosting_secure responsive,0.17413,0.00457,0.16495,0.18259
+14,PSA98J7,posttest,No Choice vs. Choice,2484,0.502,False,0.4806,0.2691,matrix_boosting_secure unresponsive,-0.00862,0.03456,-0.07536,0.05799
+14,PSA98J7,posttest,No Choice vs. Choice,2484,0.502,False,0.4806,0.2691,share_boosting_secure unresponsive,0.32612,0.00609,0.31433,0.3386
+14,PSA98J7,posttest,No Choice vs. Choice,2484,0.502,False,0.4806,0.2691,matrix_boosting_responsive minus unresponsive,-0.05418,0.03961,-0.13064,0.02614
+14,PSA98J7,posttest,No Choice vs. Choice,2484,0.502,False,0.4806,0.2691,matrix_boosting_at-risk minus secure,0.1,0.05793,-0.01097,0.21416
+14,PSA98J7,posttest,No Choice vs. Choice,2484,0.502,False,0.4806,0.2691,matrix_boosting_within at-risk: responsive minus unresponsive,-0.06611,0.05206,-0.15706,0.04235
+14,PSA98J7,posttest,No Choice vs. Choice,2484,0.502,False,0.4806,0.2691,matrix_boosting_secure responsive minus at-risk unresponsive,-0.21954,0.08247,-0.38131,-0.05486
+14,PSA98J7,posttest,No Choice vs. Choice,2484,0.502,False,0.4806,0.2691,matrix_linear_at-risk responsive,0.02352,0.03689,-0.04918,0.09814
+14,PSA98J7,posttest,No Choice vs. Choice,2484,0.502,False,0.4806,0.2691,share_linear_at-risk responsive,0.29337,0.0062,0.28136,0.30495
+14,PSA98J7,posttest,No Choice vs. Choice,2484,0.502,False,0.4806,0.2691,matrix_linear_at-risk unresponsive,0.11725,0.04549,0.02488,0.2027
+14,PSA98J7,posttest,No Choice vs. Choice,2484,0.502,False,0.4806,0.2691,share_linear_at-risk unresponsive,0.20663,0.00507,0.19697,0.21703
+14,PSA98J7,posttest,No Choice vs. Choice,2484,0.502,False,0.4806,0.2691,matrix_linear_secure responsive,-0.0998,0.04858,-0.19387,0.00055
+14,PSA98J7,posttest,No Choice vs. Choice,2484,0.502,False,0.4806,0.2691,share_linear_secure responsive,0.20564,0.00539,0.1943,0.21582
+14,PSA98J7,posttest,No Choice vs. Choice,2484,0.502,False,0.4806,0.2691,matrix_linear_secure unresponsive,-0.03673,0.0392,-0.11292,0.04323
+14,PSA98J7,posttest,No Choice vs. Choice,2484,0.502,False,0.4806,0.2691,share_linear_secure unresponsive,0.29436,0.00638,0.28184,0.3075
+14,PSA98J7,posttest,No Choice vs. Choice,2484,0.502,False,0.4806,0.2691,matrix_linear_responsive minus unresponsive,-0.05418,0.03961,-0.13064,0.02614
+14,PSA98J7,posttest,No Choice vs. Choice,2484,0.502,False,0.4806,0.2691,matrix_linear_at-risk minus secure,0.12566,0.06445,0.0002,0.24933
+14,PSA98J7,posttest,No Choice vs. Choice,2484,0.502,False,0.4806,0.2691,matrix_linear_within at-risk: responsive minus unresponsive,-0.09373,0.05025,-0.1893,0.00493
+14,PSA98J7,posttest,No Choice vs. Choice,2484,0.502,False,0.4806,0.2691,matrix_linear_secure responsive minus at-risk unresponsive,-0.21705,0.08351,-0.37065,-0.0462
+15,PSA9XWV,posttest,Non-Motivational vs. Motivational,531,0.6704,False,-0.0107,-0.1414,matrix_boosting_at-risk responsive,-0.22203,0.06928,-0.35924,-0.08387
+15,PSA9XWV,posttest,Non-Motivational vs. Motivational,531,0.6704,False,-0.0107,-0.1414,share_boosting_at-risk responsive,0.21983,0.00825,0.20441,0.23575
+15,PSA9XWV,posttest,Non-Motivational vs. Motivational,531,0.6704,False,-0.0107,-0.1414,matrix_boosting_at-risk unresponsive,-0.08208,0.08843,-0.24485,0.09628
+15,PSA9XWV,posttest,Non-Motivational vs. Motivational,531,0.6704,False,-0.0107,-0.1414,share_boosting_at-risk unresponsive,0.25253,0.0129,0.22753,0.27838
+15,PSA9XWV,posttest,Non-Motivational vs. Motivational,531,0.6704,False,-0.0107,-0.1414,matrix_boosting_secure responsive,0.05826,0.11449,-0.17865,0.27995
+15,PSA9XWV,posttest,Non-Motivational vs. Motivational,531,0.6704,False,-0.0107,-0.1414,share_boosting_secure responsive,0.27923,0.01435,0.25167,0.30697
+15,PSA9XWV,posttest,Non-Motivational vs. Motivational,531,0.6704,False,-0.0107,-0.1414,matrix_boosting_secure unresponsive,0.2225,0.07116,0.09172,0.36828
+15,PSA9XWV,posttest,Non-Motivational vs. Motivational,531,0.6704,False,-0.0107,-0.1414,share_boosting_secure unresponsive,0.24842,0.0096,0.23095,0.2681
+15,PSA9XWV,posttest,Non-Motivational vs. Motivational,531,0.6704,False,-0.0107,-0.1414,matrix_boosting_responsive minus unresponsive,-0.11741,0.10326,-0.32185,0.08954
+15,PSA9XWV,posttest,Non-Motivational vs. Motivational,531,0.6704,False,-0.0107,-0.1414,matrix_boosting_at-risk minus secure,-0.28377,0.12079,-0.50612,-0.03274
+15,PSA9XWV,posttest,Non-Motivational vs. Motivational,531,0.6704,False,-0.0107,-0.1414,matrix_boosting_within at-risk: responsive minus unresponsive,-0.13995,0.09858,-0.33545,0.04832
+15,PSA9XWV,posttest,Non-Motivational vs. Motivational,531,0.6704,False,-0.0107,-0.1414,matrix_boosting_secure responsive minus at-risk unresponsive,0.14035,0.1885,-0.26223,0.49914
+15,PSA9XWV,posttest,Non-Motivational vs. Motivational,531,0.6704,False,-0.0107,-0.1414,matrix_linear_at-risk responsive,-0.15039,0.06879,-0.27801,-0.01141
+15,PSA9XWV,posttest,Non-Motivational vs. Motivational,531,0.6704,False,-0.0107,-0.1414,share_linear_at-risk responsive,0.21469,0.00796,0.19928,0.23164
+15,PSA9XWV,posttest,Non-Motivational vs. Motivational,531,0.6704,False,-0.0107,-0.1414,matrix_linear_at-risk unresponsive,-0.01329,0.07897,-0.16548,0.14293
+15,PSA9XWV,posttest,Non-Motivational vs. Motivational,531,0.6704,False,-0.0107,-0.1414,share_linear_at-risk unresponsive,0.28437,0.01191,0.26125,0.30766
+15,PSA9XWV,posttest,Non-Motivational vs. Motivational,531,0.6704,False,-0.0107,-0.1414,matrix_linear_secure responsive,0.00688,0.10579,-0.20093,0.20518
+15,PSA9XWV,posttest,Non-Motivational vs. Motivational,531,0.6704,False,-0.0107,-0.1414,share_linear_secure responsive,0.28437,0.01334,0.25903,0.31125
+15,PSA9XWV,posttest,Non-Motivational vs. Motivational,531,0.6704,False,-0.0107,-0.1414,matrix_linear_secure unresponsive,0.14085,0.0795,-0.02204,0.28641
+15,PSA9XWV,posttest,Non-Motivational vs. Motivational,531,0.6704,False,-0.0107,-0.1414,share_linear_secure unresponsive,0.21657,0.00893,0.19945,0.23369
+15,PSA9XWV,posttest,Non-Motivational vs. Motivational,531,0.6704,False,-0.0107,-0.1414,matrix_linear_responsive minus unresponsive,-0.11741,0.10326,-0.32185,0.08954
+15,PSA9XWV,posttest,Non-Motivational vs. Motivational,531,0.6704,False,-0.0107,-0.1414,matrix_linear_at-risk minus secure,-0.14068,0.11578,-0.36865,0.0916
+15,PSA9XWV,posttest,Non-Motivational vs. Motivational,531,0.6704,False,-0.0107,-0.1414,matrix_linear_within at-risk: responsive minus unresponsive,-0.1371,0.09554,-0.32734,0.04445
+15,PSA9XWV,posttest,Non-Motivational vs. Motivational,531,0.6704,False,-0.0107,-0.1414,matrix_linear_secure responsive minus at-risk unresponsive,0.02017,0.17241,-0.33562,0.34469
+16,PSAGF4,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,1758,0.4829,True,0.6228,0.3289,matrix_boosting_at-risk responsive,0.01594,0.03543,-0.05323,0.08481
+16,PSAGF4,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,1758,0.4829,True,0.6228,0.3289,share_boosting_at-risk responsive,0.35324,0.00661,0.34073,0.36622
+16,PSAGF4,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,1758,0.4829,True,0.6228,0.3289,matrix_boosting_at-risk unresponsive,0.03063,0.05686,-0.08048,0.14144
+16,PSAGF4,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,1758,0.4829,True,0.6228,0.3289,share_boosting_at-risk unresponsive,0.1451,0.00441,0.13616,0.15302
+16,PSAGF4,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,1758,0.4829,True,0.6228,0.3289,matrix_boosting_secure responsive,0.01471,0.05823,-0.10377,0.12937
+16,PSAGF4,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,1758,0.4829,True,0.6228,0.3289,share_boosting_secure responsive,0.14505,0.00395,0.13776,0.15333
+16,PSAGF4,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,1758,0.4829,True,0.6228,0.3289,matrix_boosting_secure unresponsive,-0.03507,0.03764,-0.10889,0.0398
+16,PSAGF4,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,1758,0.4829,True,0.6228,0.3289,share_boosting_secure unresponsive,0.3566,0.00644,0.34357,0.36969
+16,PSAGF4,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,1758,0.4829,True,0.6228,0.3289,matrix_boosting_responsive minus unresponsive,0.03257,0.05249,-0.07162,0.13686
+16,PSAGF4,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,1758,0.4829,True,0.6228,0.3289,matrix_boosting_at-risk minus secure,0.03985,0.06034,-0.08387,0.15397
+16,PSAGF4,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,1758,0.4829,True,0.6228,0.3289,matrix_boosting_within at-risk: responsive minus unresponsive,-0.01469,0.06663,-0.14677,0.11356
+16,PSAGF4,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,1758,0.4829,True,0.6228,0.3289,matrix_boosting_secure responsive minus at-risk unresponsive,-0.01592,0.09809,-0.2066,0.17191
+16,PSAGF4,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,1758,0.4829,True,0.6228,0.3289,matrix_linear_at-risk responsive,0.07144,0.04386,-0.01225,0.15492
+16,PSAGF4,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,1758,0.4829,True,0.6228,0.3289,share_linear_at-risk responsive,0.29548,0.00659,0.28317,0.30898
+16,PSAGF4,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,1758,0.4829,True,0.6228,0.3289,matrix_linear_at-risk unresponsive,0.00482,0.049,-0.09141,0.09951
+16,PSAGF4,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,1758,0.4829,True,0.6228,0.3289,share_linear_at-risk unresponsive,0.20354,0.00539,0.1919,0.21383
+16,PSAGF4,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,1758,0.4829,True,0.6228,0.3289,matrix_linear_secure responsive,-0.06581,0.05061,-0.16776,0.03043
+16,PSAGF4,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,1758,0.4829,True,0.6228,0.3289,share_linear_secure responsive,0.20281,0.00501,0.19361,0.21326
+16,PSAGF4,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,1758,0.4829,True,0.6228,0.3289,matrix_linear_secure unresponsive,-0.0311,0.04172,-0.11167,0.05362
+16,PSAGF4,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,1758,0.4829,True,0.6228,0.3289,share_linear_secure unresponsive,0.29817,0.00623,0.28607,0.31033
+16,PSAGF4,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,1758,0.4829,True,0.6228,0.3289,matrix_linear_responsive minus unresponsive,0.03257,0.05249,-0.07162,0.13686
+16,PSAGF4,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,1758,0.4829,True,0.6228,0.3289,matrix_linear_at-risk minus secure,0.09034,0.06408,-0.03333,0.20936
+16,PSAGF4,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,1758,0.4829,True,0.6228,0.3289,matrix_linear_within at-risk: responsive minus unresponsive,0.06663,0.06703,-0.06679,0.20103
+16,PSAGF4,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,1758,0.4829,True,0.6228,0.3289,matrix_linear_secure responsive minus at-risk unresponsive,-0.07063,0.08674,-0.24793,0.09478
+17,PSAHQV,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,5288,0.5021,True,0.5154,0.199,matrix_boosting_at-risk responsive,0.00031,0.02458,-0.0511,0.04706
+17,PSAHQV,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,5288,0.5021,True,0.5154,0.199,share_boosting_at-risk responsive,0.3417,0.00404,0.33341,0.34964
+17,PSAHQV,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,5288,0.5021,True,0.5154,0.199,matrix_boosting_at-risk unresponsive,0.00838,0.03846,-0.07008,0.08045
+17,PSAHQV,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,5288,0.5021,True,0.5154,0.199,share_boosting_at-risk unresponsive,0.15806,0.00288,0.15228,0.16346
+17,PSAHQV,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,5288,0.5021,True,0.5154,0.199,matrix_boosting_secure responsive,0.04222,0.03458,-0.02461,0.10925
+17,PSAHQV,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,5288,0.5021,True,0.5154,0.199,share_boosting_secure responsive,0.15813,0.00282,0.15251,0.16365
+17,PSAHQV,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,5288,0.5021,True,0.5154,0.199,matrix_boosting_secure unresponsive,-0.02428,0.02239,-0.06886,0.02066
+17,PSAHQV,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,5288,0.5021,True,0.5154,0.199,share_boosting_secure unresponsive,0.34211,0.00391,0.33468,0.34951
+17,PSAHQV,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,5288,0.5021,True,0.5154,0.199,matrix_boosting_responsive minus unresponsive,0.0278,0.03107,-0.03168,0.08698
+17,PSAHQV,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,5288,0.5021,True,0.5154,0.199,matrix_boosting_at-risk minus secure,0.00561,0.04018,-0.07596,0.08416
+17,PSAHQV,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,5288,0.5021,True,0.5154,0.199,matrix_boosting_within at-risk: responsive minus unresponsive,-0.00807,0.04696,-0.09659,0.08155
+17,PSAHQV,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,5288,0.5021,True,0.5154,0.199,matrix_boosting_secure responsive minus at-risk unresponsive,0.03384,0.06291,-0.08854,0.1586
+17,PSAHQV,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,5288,0.5021,True,0.5154,0.199,matrix_linear_at-risk responsive,0.01486,0.02906,-0.04384,0.06969
+17,PSAHQV,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,5288,0.5021,True,0.5154,0.199,share_linear_at-risk responsive,0.28009,0.00396,0.27283,0.2878
+17,PSAHQV,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,5288,0.5021,True,0.5154,0.199,matrix_linear_at-risk unresponsive,0.00471,0.03312,-0.06235,0.06859
+17,PSAHQV,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,5288,0.5021,True,0.5154,0.199,share_linear_at-risk unresponsive,0.21991,0.00355,0.21314,0.22701
+17,PSAHQV,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,5288,0.5021,True,0.5154,0.199,matrix_linear_secure responsive,0.0129,0.0309,-0.04578,0.07099
+17,PSAHQV,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,5288,0.5021,True,0.5154,0.199,share_linear_secure responsive,0.21974,0.00353,0.21288,0.22619
+17,PSAHQV,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,5288,0.5021,True,0.5154,0.199,matrix_linear_secure unresponsive,-0.02906,0.0281,-0.08397,0.0256
+17,PSAHQV,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,5288,0.5021,True,0.5154,0.199,share_linear_secure unresponsive,0.28026,0.00405,0.27243,0.28834
+17,PSAHQV,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,5288,0.5021,True,0.5154,0.199,matrix_linear_responsive minus unresponsive,0.0278,0.03107,-0.03168,0.08698
+17,PSAHQV,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,5288,0.5021,True,0.5154,0.199,matrix_linear_at-risk minus secure,0.02074,0.04462,-0.06646,0.10416
+17,PSAHQV,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,5288,0.5021,True,0.5154,0.199,matrix_linear_within at-risk: responsive minus unresponsive,0.01015,0.04313,-0.07284,0.0932
+17,PSAHQV,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,5288,0.5021,True,0.5154,0.199,matrix_linear_secure responsive minus at-risk unresponsive,0.00819,0.05675,-0.09725,0.11805
+18,PSAKUSU,problems to mastery,Non-Motivational vs. Motivational,990,0.6889,False,0.4688,0.2079,matrix_boosting_at-risk responsive,-0.07995,0.05475,-0.18879,0.02305
+18,PSAKUSU,problems to mastery,Non-Motivational vs. Motivational,990,0.6889,False,0.4688,0.2079,share_boosting_at-risk responsive,0.31736,0.00769,0.30211,0.33214
+18,PSAKUSU,problems to mastery,Non-Motivational vs. Motivational,990,0.6889,False,0.4688,0.2079,matrix_boosting_at-risk unresponsive,-0.13089,0.06734,-0.26261,0.00649
+18,PSAKUSU,problems to mastery,Non-Motivational vs. Motivational,990,0.6889,False,0.4688,0.2079,share_boosting_at-risk unresponsive,0.17576,0.00703,0.16382,0.19045
+18,PSAKUSU,problems to mastery,Non-Motivational vs. Motivational,990,0.6889,False,0.4688,0.2079,matrix_boosting_secure responsive,-0.01008,0.08371,-0.16988,0.1509
+18,PSAKUSU,problems to mastery,Non-Motivational vs. Motivational,990,0.6889,False,0.4688,0.2079,share_boosting_secure responsive,0.18017,0.00752,0.16501,0.19431
+18,PSAKUSU,problems to mastery,Non-Motivational vs. Motivational,990,0.6889,False,0.4688,0.2079,matrix_boosting_secure unresponsive,0.15049,0.04664,0.05549,0.23711
+18,PSAKUSU,problems to mastery,Non-Motivational vs. Motivational,990,0.6889,False,0.4688,0.2079,share_boosting_secure unresponsive,0.32672,0.00745,0.31138,0.34032
+18,PSAKUSU,problems to mastery,Non-Motivational vs. Motivational,990,0.6889,False,0.4688,0.2079,matrix_boosting_responsive minus unresponsive,-0.10825,0.07353,-0.24443,0.03661
+18,PSAKUSU,problems to mastery,Non-Motivational vs. Motivational,990,0.6889,False,0.4688,0.2079,matrix_boosting_at-risk minus secure,-0.19234,0.07295,-0.33262,-0.05038
+18,PSAKUSU,problems to mastery,Non-Motivational vs. Motivational,990,0.6889,False,0.4688,0.2079,matrix_boosting_within at-risk: responsive minus unresponsive,0.05094,0.09738,-0.13624,0.23852
+18,PSAKUSU,problems to mastery,Non-Motivational vs. Motivational,990,0.6889,False,0.4688,0.2079,matrix_boosting_secure responsive minus at-risk unresponsive,0.12081,0.12604,-0.1229,0.36728
+18,PSAKUSU,problems to mastery,Non-Motivational vs. Motivational,990,0.6889,False,0.4688,0.2079,matrix_linear_at-risk responsive,-0.08591,0.05783,-0.20218,0.02043
+18,PSAKUSU,problems to mastery,Non-Motivational vs. Motivational,990,0.6889,False,0.4688,0.2079,share_linear_at-risk responsive,0.27741,0.00763,0.26235,0.2922
+18,PSAKUSU,problems to mastery,Non-Motivational vs. Motivational,990,0.6889,False,0.4688,0.2079,matrix_linear_at-risk unresponsive,0.02297,0.05674,-0.08694,0.13229
+18,PSAKUSU,problems to mastery,Non-Motivational vs. Motivational,990,0.6889,False,0.4688,0.2079,share_linear_at-risk unresponsive,0.22075,0.0069,0.20835,0.23563
+18,PSAKUSU,problems to mastery,Non-Motivational vs. Motivational,990,0.6889,False,0.4688,0.2079,matrix_linear_secure responsive,-0.00809,0.07273,-0.15239,0.13178
+18,PSAKUSU,problems to mastery,Non-Motivational vs. Motivational,990,0.6889,False,0.4688,0.2079,share_linear_secure responsive,0.22011,0.00787,0.20503,0.2348
+18,PSAKUSU,problems to mastery,Non-Motivational vs. Motivational,990,0.6889,False,0.4688,0.2079,matrix_linear_secure unresponsive,0.07187,0.05035,-0.03044,0.16542
+18,PSAKUSU,problems to mastery,Non-Motivational vs. Motivational,990,0.6889,False,0.4688,0.2079,share_linear_secure unresponsive,0.28173,0.0076,0.26684,0.29606
+18,PSAKUSU,problems to mastery,Non-Motivational vs. Motivational,990,0.6889,False,0.4688,0.2079,matrix_linear_responsive minus unresponsive,-0.10825,0.07353,-0.24443,0.03661
+18,PSAKUSU,problems to mastery,Non-Motivational vs. Motivational,990,0.6889,False,0.4688,0.2079,matrix_linear_at-risk minus secure,-0.07405,0.07487,-0.22111,0.06705
+18,PSAKUSU,problems to mastery,Non-Motivational vs. Motivational,990,0.6889,False,0.4688,0.2079,matrix_linear_within at-risk: responsive minus unresponsive,-0.10888,0.08687,-0.27458,0.045
+18,PSAKUSU,problems to mastery,Non-Motivational vs. Motivational,990,0.6889,False,0.4688,0.2079,matrix_linear_secure responsive minus at-risk unresponsive,-0.03106,0.11532,-0.25842,0.19949
+19,PSAR9Y9,problems to mastery,Non-Adaptive vs. Adaptive,1271,0.4972,True,0.4502,0.2104,matrix_boosting_at-risk responsive,-0.0566,0.04837,-0.14916,0.03556
+19,PSAR9Y9,problems to mastery,Non-Adaptive vs. Adaptive,1271,0.4972,True,0.4502,0.2104,share_boosting_at-risk responsive,0.31729,0.00738,0.30291,0.33146
+19,PSAR9Y9,problems to mastery,Non-Adaptive vs. Adaptive,1271,0.4972,True,0.4502,0.2104,matrix_boosting_at-risk unresponsive,-0.07311,0.08357,-0.23632,0.09358
+19,PSAR9Y9,problems to mastery,Non-Adaptive vs. Adaptive,1271,0.4972,True,0.4502,0.2104,share_boosting_at-risk unresponsive,0.18175,0.0065,0.16808,0.19362
+19,PSAR9Y9,problems to mastery,Non-Adaptive vs. Adaptive,1271,0.4972,True,0.4502,0.2104,matrix_boosting_secure responsive,0.06129,0.06175,-0.05832,0.17985
+19,PSAR9Y9,problems to mastery,Non-Adaptive vs. Adaptive,1271,0.4972,True,0.4502,0.2104,share_boosting_secure responsive,0.17996,0.00629,0.16815,0.19227
+19,PSAR9Y9,problems to mastery,Non-Adaptive vs. Adaptive,1271,0.4972,True,0.4502,0.2104,matrix_boosting_secure unresponsive,0.06489,0.04356,-0.01675,0.14889
+19,PSAR9Y9,problems to mastery,Non-Adaptive vs. Adaptive,1271,0.4972,True,0.4502,0.2104,share_boosting_secure unresponsive,0.32101,0.00755,0.30662,0.3356
+19,PSAR9Y9,problems to mastery,Non-Adaptive vs. Adaptive,1271,0.4972,True,0.4502,0.2104,matrix_boosting_responsive minus unresponsive,-0.02867,0.06314,-0.15342,0.09405
+19,PSAR9Y9,problems to mastery,Non-Adaptive vs. Adaptive,1271,0.4972,True,0.4502,0.2104,matrix_boosting_at-risk minus secure,-0.13093,0.07847,-0.28299,0.01312
+19,PSAR9Y9,problems to mastery,Non-Adaptive vs. Adaptive,1271,0.4972,True,0.4502,0.2104,matrix_boosting_within at-risk: responsive minus unresponsive,0.01651,0.10322,-0.17878,0.2181
+19,PSAR9Y9,problems to mastery,Non-Adaptive vs. Adaptive,1271,0.4972,True,0.4502,0.2104,matrix_boosting_secure responsive minus at-risk unresponsive,0.13439,0.13085,-0.12558,0.377
+19,PSAR9Y9,problems to mastery,Non-Adaptive vs. Adaptive,1271,0.4972,True,0.4502,0.2104,matrix_linear_at-risk responsive,-0.03984,0.05365,-0.14915,0.05987
+19,PSAR9Y9,problems to mastery,Non-Adaptive vs. Adaptive,1271,0.4972,True,0.4502,0.2104,share_linear_at-risk responsive,0.28138,0.00737,0.26758,0.29612
+19,PSAR9Y9,problems to mastery,Non-Adaptive vs. Adaptive,1271,0.4972,True,0.4502,0.2104,matrix_linear_at-risk unresponsive,-0.05149,0.06772,-0.18345,0.07949
+19,PSAR9Y9,problems to mastery,Non-Adaptive vs. Adaptive,1271,0.4972,True,0.4502,0.2104,share_linear_at-risk unresponsive,0.21637,0.00684,0.20278,0.23017
+19,PSAR9Y9,problems to mastery,Non-Adaptive vs. Adaptive,1271,0.4972,True,0.4502,0.2104,matrix_linear_secure responsive,0.0202,0.05373,-0.08913,0.12227
+19,PSAR9Y9,problems to mastery,Non-Adaptive vs. Adaptive,1271,0.4972,True,0.4502,0.2104,share_linear_secure responsive,0.21586,0.00687,0.2032,0.22996
+19,PSAR9Y9,problems to mastery,Non-Adaptive vs. Adaptive,1271,0.4972,True,0.4502,0.2104,matrix_linear_secure unresponsive,0.06169,0.05127,-0.03198,0.16823
+19,PSAR9Y9,problems to mastery,Non-Adaptive vs. Adaptive,1271,0.4972,True,0.4502,0.2104,share_linear_secure unresponsive,0.28639,0.00749,0.27158,0.30027
+19,PSAR9Y9,problems to mastery,Non-Adaptive vs. Adaptive,1271,0.4972,True,0.4502,0.2104,matrix_linear_responsive minus unresponsive,-0.02867,0.06314,-0.15342,0.09405
+19,PSAR9Y9,problems to mastery,Non-Adaptive vs. Adaptive,1271,0.4972,True,0.4502,0.2104,matrix_linear_at-risk minus secure,-0.09132,0.08,-0.24841,0.06025
+19,PSAR9Y9,problems to mastery,Non-Adaptive vs. Adaptive,1271,0.4972,True,0.4502,0.2104,matrix_linear_within at-risk: responsive minus unresponsive,0.01165,0.09017,-0.1649,0.17935
+19,PSAR9Y9,problems to mastery,Non-Adaptive vs. Adaptive,1271,0.4972,True,0.4502,0.2104,matrix_linear_secure responsive minus at-risk unresponsive,0.07169,0.1091,-0.14794,0.28316
+20,PSATNB2,problems to mastery,Answer Only vs. Scaffolding,685,0.508,True,0.4944,0.2903,matrix_boosting_at-risk responsive,-0.04568,0.05541,-0.15389,0.06276
+20,PSATNB2,problems to mastery,Answer Only vs. Scaffolding,685,0.508,True,0.4944,0.2903,share_boosting_at-risk responsive,0.33125,0.01053,0.31148,0.35262
+20,PSATNB2,problems to mastery,Answer Only vs. Scaffolding,685,0.508,True,0.4944,0.2903,matrix_boosting_at-risk unresponsive,0.14489,0.08626,-0.0256,0.30713
+20,PSATNB2,problems to mastery,Answer Only vs. Scaffolding,685,0.508,True,0.4944,0.2903,share_boosting_at-risk unresponsive,0.16802,0.0076,0.15381,0.18301
+20,PSATNB2,problems to mastery,Answer Only vs. Scaffolding,685,0.508,True,0.4944,0.2903,matrix_boosting_secure responsive,-0.18693,0.08147,-0.34341,-0.03263
+20,PSATNB2,problems to mastery,Answer Only vs. Scaffolding,685,0.508,True,0.4944,0.2903,share_boosting_secure responsive,0.16749,0.00758,0.15275,0.18275
+20,PSATNB2,problems to mastery,Answer Only vs. Scaffolding,685,0.508,True,0.4944,0.2903,matrix_boosting_secure unresponsive,0.06166,0.05987,-0.05486,0.18391
+20,PSATNB2,problems to mastery,Answer Only vs. Scaffolding,685,0.508,True,0.4944,0.2903,share_boosting_secure unresponsive,0.33324,0.0105,0.3128,0.35382
+20,PSATNB2,problems to mastery,Answer Only vs. Scaffolding,685,0.508,True,0.4944,0.2903,matrix_boosting_responsive minus unresponsive,-0.18645,0.0698,-0.32281,-0.04332
+20,PSATNB2,problems to mastery,Answer Only vs. Scaffolding,685,0.508,True,0.4944,0.2903,matrix_boosting_at-risk minus secure,0.04177,0.10272,-0.17694,0.24098
+20,PSATNB2,problems to mastery,Answer Only vs. Scaffolding,685,0.508,True,0.4944,0.2903,matrix_boosting_within at-risk: responsive minus unresponsive,-0.19057,0.09261,-0.36904,-0.0015
+20,PSATNB2,problems to mastery,Answer Only vs. Scaffolding,685,0.508,True,0.4944,0.2903,matrix_boosting_secure responsive minus at-risk unresponsive,-0.33182,0.14811,-0.61655,-0.03643
+20,PSATNB2,problems to mastery,Answer Only vs. Scaffolding,685,0.508,True,0.4944,0.2903,matrix_linear_at-risk responsive,-0.09605,0.06464,-0.22135,0.04094
+20,PSATNB2,problems to mastery,Answer Only vs. Scaffolding,685,0.508,True,0.4944,0.2903,share_linear_at-risk responsive,0.29741,0.01025,0.27764,0.31798
+20,PSATNB2,problems to mastery,Answer Only vs. Scaffolding,685,0.508,True,0.4944,0.2903,matrix_linear_at-risk unresponsive,0.12516,0.08606,-0.04957,0.28417
+20,PSATNB2,problems to mastery,Answer Only vs. Scaffolding,685,0.508,True,0.4944,0.2903,share_linear_at-risk unresponsive,0.20186,0.00827,0.18567,0.21872
+20,PSATNB2,problems to mastery,Answer Only vs. Scaffolding,685,0.508,True,0.4944,0.2903,matrix_linear_secure responsive,-0.08753,0.07583,-0.2379,0.05956
+20,PSATNB2,problems to mastery,Answer Only vs. Scaffolding,685,0.508,True,0.4944,0.2903,share_linear_secure responsive,0.20133,0.00789,0.18567,0.21686
+20,PSATNB2,problems to mastery,Answer Only vs. Scaffolding,685,0.508,True,0.4944,0.2903,matrix_linear_secure unresponsive,0.07072,0.06993,-0.0641,0.21904
+20,PSATNB2,problems to mastery,Answer Only vs. Scaffolding,685,0.508,True,0.4944,0.2903,share_linear_secure unresponsive,0.2994,0.01022,0.2779,0.31958
+20,PSATNB2,problems to mastery,Answer Only vs. Scaffolding,685,0.508,True,0.4944,0.2903,matrix_linear_responsive minus unresponsive,-0.18645,0.0698,-0.32281,-0.04332
+20,PSATNB2,problems to mastery,Answer Only vs. Scaffolding,685,0.508,True,0.4944,0.2903,matrix_linear_at-risk minus secure,-0.01305,0.11523,-0.24141,0.20613
+20,PSATNB2,problems to mastery,Answer Only vs. Scaffolding,685,0.508,True,0.4944,0.2903,matrix_linear_within at-risk: responsive minus unresponsive,-0.2212,0.09491,-0.39743,-0.03
+20,PSATNB2,problems to mastery,Answer Only vs. Scaffolding,685,0.508,True,0.4944,0.2903,matrix_linear_secure responsive minus at-risk unresponsive,-0.21269,0.1451,-0.51069,0.07481
+21,PSATNB2,problems to mastery,Answer Only vs. Video Scaffolding,698,0.5172,True,0.5307,0.3075,matrix_boosting_at-risk responsive,0.17061,0.06735,0.04188,0.31132
+21,PSATNB2,problems to mastery,Answer Only vs. Video Scaffolding,698,0.5172,True,0.5307,0.3075,share_boosting_at-risk responsive,0.33199,0.01206,0.30998,0.35661
+21,PSATNB2,problems to mastery,Answer Only vs. Video Scaffolding,698,0.5172,True,0.5307,0.3075,matrix_boosting_at-risk unresponsive,-0.05428,0.08624,-0.21871,0.12106
+21,PSATNB2,problems to mastery,Answer Only vs. Video Scaffolding,698,0.5172,True,0.5307,0.3075,share_boosting_at-risk unresponsive,0.16658,0.00851,0.15082,0.1839
+21,PSATNB2,problems to mastery,Answer Only vs. Video Scaffolding,698,0.5172,True,0.5307,0.3075,matrix_boosting_secure responsive,-0.11638,0.10308,-0.31982,0.0769
+21,PSATNB2,problems to mastery,Answer Only vs. Video Scaffolding,698,0.5172,True,0.5307,0.3075,share_boosting_secure responsive,0.16411,0.00851,0.14743,0.17961
+21,PSATNB2,problems to mastery,Answer Only vs. Video Scaffolding,698,0.5172,True,0.5307,0.3075,matrix_boosting_secure unresponsive,-0.08859,0.06569,-0.224,0.03503
+21,PSATNB2,problems to mastery,Answer Only vs. Video Scaffolding,698,0.5172,True,0.5307,0.3075,share_boosting_secure unresponsive,0.33733,0.01139,0.31492,0.35831
+21,PSATNB2,problems to mastery,Answer Only vs. Video Scaffolding,698,0.5172,True,0.5307,0.3075,matrix_boosting_responsive minus unresponsive,0.15462,0.09438,-0.01795,0.33832
+21,PSATNB2,problems to mastery,Answer Only vs. Video Scaffolding,698,0.5172,True,0.5307,0.3075,matrix_boosting_at-risk minus secure,0.19286,0.10167,0.00255,0.39264
+21,PSATNB2,problems to mastery,Answer Only vs. Video Scaffolding,698,0.5172,True,0.5307,0.3075,matrix_boosting_within at-risk: responsive minus unresponsive,0.22489,0.11526,0.00552,0.44519
+21,PSATNB2,problems to mastery,Answer Only vs. Video Scaffolding,698,0.5172,True,0.5307,0.3075,matrix_boosting_secure responsive minus at-risk unresponsive,-0.06211,0.15891,-0.38537,0.24488
+21,PSATNB2,problems to mastery,Answer Only vs. Video Scaffolding,698,0.5172,True,0.5307,0.3075,matrix_linear_at-risk responsive,0.2143,0.07854,0.07257,0.38174
+21,PSATNB2,problems to mastery,Answer Only vs. Video Scaffolding,698,0.5172,True,0.5307,0.3075,share_linear_at-risk responsive,0.29318,0.01197,0.27012,0.31571
+21,PSATNB2,problems to mastery,Answer Only vs. Video Scaffolding,698,0.5172,True,0.5307,0.3075,matrix_linear_at-risk unresponsive,-0.04185,0.07824,-0.19695,0.10932
+21,PSATNB2,problems to mastery,Answer Only vs. Video Scaffolding,698,0.5172,True,0.5307,0.3075,share_linear_at-risk unresponsive,0.20539,0.00918,0.18742,0.22284
+21,PSATNB2,problems to mastery,Answer Only vs. Video Scaffolding,698,0.5172,True,0.5307,0.3075,matrix_linear_secure responsive,-0.1221,0.09642,-0.31131,0.07161
+21,PSATNB2,problems to mastery,Answer Only vs. Video Scaffolding,698,0.5172,True,0.5307,0.3075,share_linear_secure responsive,0.20292,0.00932,0.18559,0.2222
+21,PSATNB2,problems to mastery,Answer Only vs. Video Scaffolding,698,0.5172,True,0.5307,0.3075,matrix_linear_secure unresponsive,-0.10036,0.07314,-0.24815,0.03757
+21,PSATNB2,problems to mastery,Answer Only vs. Video Scaffolding,698,0.5172,True,0.5307,0.3075,share_linear_secure unresponsive,0.29852,0.01102,0.27832,0.32002
+21,PSATNB2,problems to mastery,Answer Only vs. Video Scaffolding,698,0.5172,True,0.5307,0.3075,matrix_linear_responsive minus unresponsive,0.15462,0.09438,-0.01795,0.33832
+21,PSATNB2,problems to mastery,Answer Only vs. Video Scaffolding,698,0.5172,True,0.5307,0.3075,matrix_linear_at-risk minus secure,0.21487,0.109,0.01262,0.42668
+21,PSATNB2,problems to mastery,Answer Only vs. Video Scaffolding,698,0.5172,True,0.5307,0.3075,matrix_linear_within at-risk: responsive minus unresponsive,0.25616,0.11413,0.0478,0.47616
+21,PSATNB2,problems to mastery,Answer Only vs. Video Scaffolding,698,0.5172,True,0.5307,0.3075,matrix_linear_secure responsive minus at-risk unresponsive,-0.08025,0.14885,-0.37343,0.2244
+22,PSATNB2,problems to mastery,Scaffolding vs. Video Scaffolding,709,0.5092,True,0.5143,0.2856,matrix_boosting_at-risk responsive,0.10189,0.06379,-0.02749,0.22105
+22,PSATNB2,problems to mastery,Scaffolding vs. Video Scaffolding,709,0.5092,True,0.5143,0.2856,share_boosting_at-risk responsive,0.33543,0.01053,0.31478,0.35673
+22,PSATNB2,problems to mastery,Scaffolding vs. Video Scaffolding,709,0.5092,True,0.5143,0.2856,matrix_boosting_at-risk unresponsive,-0.09223,0.08528,-0.25644,0.07773
+22,PSATNB2,problems to mastery,Scaffolding vs. Video Scaffolding,709,0.5092,True,0.5143,0.2856,share_boosting_at-risk unresponsive,0.16361,0.00796,0.14835,0.17926
+22,PSATNB2,problems to mastery,Scaffolding vs. Video Scaffolding,709,0.5092,True,0.5143,0.2856,matrix_boosting_secure responsive,-0.01358,0.09765,-0.19535,0.18677
+22,PSATNB2,problems to mastery,Scaffolding vs. Video Scaffolding,709,0.5092,True,0.5143,0.2856,share_boosting_secure responsive,0.1631,0.00723,0.14861,0.17708
+22,PSATNB2,problems to mastery,Scaffolding vs. Video Scaffolding,709,0.5092,True,0.5143,0.2856,matrix_boosting_secure unresponsive,-0.04938,0.05959,-0.15831,0.06863
+22,PSATNB2,problems to mastery,Scaffolding vs. Video Scaffolding,709,0.5092,True,0.5143,0.2856,share_boosting_secure unresponsive,0.33786,0.01124,0.31543,0.35992
+22,PSATNB2,problems to mastery,Scaffolding vs. Video Scaffolding,709,0.5092,True,0.5143,0.2856,matrix_boosting_responsive minus unresponsive,0.12888,0.08893,-0.05427,0.30681
+22,PSATNB2,problems to mastery,Scaffolding vs. Video Scaffolding,709,0.5092,True,0.5143,0.2856,matrix_boosting_at-risk minus secure,0.07727,0.09776,-0.12035,0.25765
+22,PSATNB2,problems to mastery,Scaffolding vs. Video Scaffolding,709,0.5092,True,0.5143,0.2856,matrix_boosting_within at-risk: responsive minus unresponsive,0.19412,0.1115,-0.03216,0.41869
+22,PSATNB2,problems to mastery,Scaffolding vs. Video Scaffolding,709,0.5092,True,0.5143,0.2856,matrix_boosting_secure responsive minus at-risk unresponsive,0.07865,0.15891,-0.23542,0.36959
+22,PSATNB2,problems to mastery,Scaffolding vs. Video Scaffolding,709,0.5092,True,0.5143,0.2856,matrix_linear_at-risk responsive,0.14428,0.07536,-0.01403,0.28227
+22,PSATNB2,problems to mastery,Scaffolding vs. Video Scaffolding,709,0.5092,True,0.5143,0.2856,share_linear_at-risk responsive,0.29235,0.0109,0.27106,0.31402
+22,PSATNB2,problems to mastery,Scaffolding vs. Video Scaffolding,709,0.5092,True,0.5143,0.2856,matrix_linear_at-risk unresponsive,-0.00794,0.07978,-0.17158,0.14571
+22,PSATNB2,problems to mastery,Scaffolding vs. Video Scaffolding,709,0.5092,True,0.5143,0.2856,share_linear_at-risk unresponsive,0.20682,0.0091,0.18912,0.22477
+22,PSATNB2,problems to mastery,Scaffolding vs. Video Scaffolding,709,0.5092,True,0.5143,0.2856,matrix_linear_secure responsive,-0.04506,0.08526,-0.21645,0.12934
+22,PSATNB2,problems to mastery,Scaffolding vs. Video Scaffolding,709,0.5092,True,0.5143,0.2856,share_linear_secure responsive,0.20618,0.00865,0.19015,0.22375
+22,PSATNB2,problems to mastery,Scaffolding vs. Video Scaffolding,709,0.5092,True,0.5143,0.2856,matrix_linear_secure unresponsive,-0.10575,0.06956,-0.23567,0.02833
+22,PSATNB2,problems to mastery,Scaffolding vs. Video Scaffolding,709,0.5092,True,0.5143,0.2856,share_linear_secure unresponsive,0.29465,0.01112,0.27362,0.31697
+22,PSATNB2,problems to mastery,Scaffolding vs. Video Scaffolding,709,0.5092,True,0.5143,0.2856,matrix_linear_responsive minus unresponsive,0.12888,0.08893,-0.05427,0.30681
+22,PSATNB2,problems to mastery,Scaffolding vs. Video Scaffolding,709,0.5092,True,0.5143,0.2856,matrix_linear_at-risk minus secure,0.15978,0.10553,-0.05182,0.3619
+22,PSATNB2,problems to mastery,Scaffolding vs. Video Scaffolding,709,0.5092,True,0.5143,0.2856,matrix_linear_within at-risk: responsive minus unresponsive,0.15223,0.11503,-0.08036,0.37284
+22,PSATNB2,problems to mastery,Scaffolding vs. Video Scaffolding,709,0.5092,True,0.5143,0.2856,matrix_linear_secure responsive minus at-risk unresponsive,-0.03711,0.1428,-0.30816,0.25961
+23,PSATZEJ,problems to mastery,Hint vs. Video Hint,1056,0.5066,True,0.6299,0.3204,matrix_boosting_at-risk responsive,-0.0558,0.04472,-0.14874,0.02654
+23,PSATZEJ,problems to mastery,Hint vs. Video Hint,1056,0.5066,True,0.6299,0.3204,share_boosting_at-risk responsive,0.3589,0.0085,0.34254,0.37621
+23,PSATZEJ,problems to mastery,Hint vs. Video Hint,1056,0.5066,True,0.6299,0.3204,matrix_boosting_at-risk unresponsive,-0.02041,0.07965,-0.17677,0.12838
+23,PSATZEJ,problems to mastery,Hint vs. Video Hint,1056,0.5066,True,0.6299,0.3204,share_boosting_at-risk unresponsive,0.13852,0.00547,0.12775,0.1491
+23,PSATZEJ,problems to mastery,Hint vs. Video Hint,1056,0.5066,True,0.6299,0.3204,matrix_boosting_secure responsive,0.04594,0.0815,-0.10007,0.21816
+23,PSATZEJ,problems to mastery,Hint vs. Video Hint,1056,0.5066,True,0.6299,0.3204,share_boosting_secure responsive,0.13886,0.00554,0.1281,0.14963
+23,PSATZEJ,problems to mastery,Hint vs. Video Hint,1056,0.5066,True,0.6299,0.3204,matrix_boosting_secure unresponsive,0.04243,0.04418,-0.04125,0.12981
+23,PSATZEJ,problems to mastery,Hint vs. Video Hint,1056,0.5066,True,0.6299,0.3204,share_boosting_secure unresponsive,0.36372,0.00862,0.34693,0.38009
+23,PSATZEJ,problems to mastery,Hint vs. Video Hint,1056,0.5066,True,0.6299,0.3204,matrix_boosting_responsive minus unresponsive,-0.05092,0.07165,-0.19119,0.08396
+23,PSATZEJ,problems to mastery,Hint vs. Video Hint,1056,0.5066,True,0.6299,0.3204,matrix_boosting_at-risk minus secure,-0.09284,0.07028,-0.24168,0.04148
+23,PSATZEJ,problems to mastery,Hint vs. Video Hint,1056,0.5066,True,0.6299,0.3204,matrix_boosting_within at-risk: responsive minus unresponsive,-0.03539,0.09918,-0.22336,0.15334
+23,PSATZEJ,problems to mastery,Hint vs. Video Hint,1056,0.5066,True,0.6299,0.3204,matrix_boosting_secure responsive minus at-risk unresponsive,0.06635,0.13715,-0.19473,0.3554
+23,PSATZEJ,problems to mastery,Hint vs. Video Hint,1056,0.5066,True,0.6299,0.3204,matrix_linear_at-risk responsive,7e-05,0.05462,-0.10725,0.10505
+23,PSATZEJ,problems to mastery,Hint vs. Video Hint,1056,0.5066,True,0.6299,0.3204,share_linear_at-risk responsive,0.2989,0.00813,0.28314,0.31466
+23,PSATZEJ,problems to mastery,Hint vs. Video Hint,1056,0.5066,True,0.6299,0.3204,matrix_linear_at-risk unresponsive,-0.06677,0.06761,-0.20182,0.06247
+23,PSATZEJ,problems to mastery,Hint vs. Video Hint,1056,0.5066,True,0.6299,0.3204,share_linear_at-risk unresponsive,0.20102,0.00661,0.18905,0.21402
+23,PSATZEJ,problems to mastery,Hint vs. Video Hint,1056,0.5066,True,0.6299,0.3204,matrix_linear_secure responsive,-0.06694,0.06913,-0.20105,0.06751
+23,PSATZEJ,problems to mastery,Hint vs. Video Hint,1056,0.5066,True,0.6299,0.3204,share_linear_secure responsive,0.19886,0.00664,0.1856,0.21255
+23,PSATZEJ,problems to mastery,Hint vs. Video Hint,1056,0.5066,True,0.6299,0.3204,matrix_linear_secure unresponsive,0.08732,0.05039,-0.00607,0.19233
+23,PSATZEJ,problems to mastery,Hint vs. Video Hint,1056,0.5066,True,0.6299,0.3204,share_linear_secure unresponsive,0.30122,0.00833,0.28469,0.31672
+23,PSATZEJ,problems to mastery,Hint vs. Video Hint,1056,0.5066,True,0.6299,0.3204,matrix_linear_responsive minus unresponsive,-0.05092,0.07165,-0.19119,0.08396
+23,PSATZEJ,problems to mastery,Hint vs. Video Hint,1056,0.5066,True,0.6299,0.3204,matrix_linear_at-risk minus secure,-0.05304,0.07945,-0.2129,0.10426
+23,PSATZEJ,problems to mastery,Hint vs. Video Hint,1056,0.5066,True,0.6299,0.3204,matrix_linear_within at-risk: responsive minus unresponsive,0.06684,0.09232,-0.12066,0.25283
+23,PSATZEJ,problems to mastery,Hint vs. Video Hint,1056,0.5066,True,0.6299,0.3204,matrix_linear_secure responsive minus at-risk unresponsive,-0.00017,0.1215,-0.24314,0.24847
+24,PSATZEJ,problems to mastery,No Choice vs. Choice,2113,0.5002,False,0.6386,0.3054,matrix_boosting_at-risk responsive,-0.0204,0.03381,-0.08656,0.04579
+24,PSATZEJ,problems to mastery,No Choice vs. Choice,2113,0.5002,False,0.6386,0.3054,share_boosting_at-risk responsive,0.36415,0.00626,0.35219,0.37637
+24,PSATZEJ,problems to mastery,No Choice vs. Choice,2113,0.5002,False,0.6386,0.3054,matrix_boosting_at-risk unresponsive,-0.0325,0.05554,-0.13314,0.08079
+24,PSATZEJ,problems to mastery,No Choice vs. Choice,2113,0.5002,False,0.6386,0.3054,share_boosting_at-risk unresponsive,0.13505,0.00359,0.12787,0.14207
+24,PSATZEJ,problems to mastery,No Choice vs. Choice,2113,0.5002,False,0.6386,0.3054,matrix_boosting_secure responsive,0.01413,0.05458,-0.0931,0.11972
+24,PSATZEJ,problems to mastery,No Choice vs. Choice,2113,0.5002,False,0.6386,0.3054,share_boosting_secure responsive,0.13479,0.00358,0.12773,0.14172
+24,PSATZEJ,problems to mastery,No Choice vs. Choice,2113,0.5002,False,0.6386,0.3054,matrix_boosting_secure unresponsive,0.02119,0.03303,-0.0474,0.08099
+24,PSATZEJ,problems to mastery,No Choice vs. Choice,2113,0.5002,False,0.6386,0.3054,share_boosting_secure unresponsive,0.366,0.00567,0.35512,0.3768
+24,PSATZEJ,problems to mastery,No Choice vs. Choice,2113,0.5002,False,0.6386,0.3054,matrix_boosting_responsive minus unresponsive,-0.01868,0.04952,-0.11062,0.08168
+24,PSATZEJ,problems to mastery,No Choice vs. Choice,2113,0.5002,False,0.6386,0.3054,matrix_boosting_at-risk minus secure,-0.04134,0.05518,-0.14865,0.06478
+24,PSATZEJ,problems to mastery,No Choice vs. Choice,2113,0.5002,False,0.6386,0.3054,matrix_boosting_within at-risk: responsive minus unresponsive,0.0121,0.06787,-0.12973,0.1453
+24,PSATZEJ,problems to mastery,No Choice vs. Choice,2113,0.5002,False,0.6386,0.3054,matrix_boosting_secure responsive minus at-risk unresponsive,0.04663,0.09266,-0.13831,0.23008
+24,PSATZEJ,problems to mastery,No Choice vs. Choice,2113,0.5002,False,0.6386,0.3054,matrix_linear_at-risk responsive,0.02751,0.0401,-0.05034,0.10259
+24,PSATZEJ,problems to mastery,No Choice vs. Choice,2113,0.5002,False,0.6386,0.3054,share_linear_at-risk responsive,0.29936,0.00622,0.28791,0.31171
+24,PSATZEJ,problems to mastery,No Choice vs. Choice,2113,0.5002,False,0.6386,0.3054,matrix_linear_at-risk unresponsive,0.09767,0.04832,0.00271,0.19566
+24,PSATZEJ,problems to mastery,No Choice vs. Choice,2113,0.5002,False,0.6386,0.3054,share_linear_at-risk unresponsive,0.2004,0.00473,0.19094,0.20957
+24,PSATZEJ,problems to mastery,No Choice vs. Choice,2113,0.5002,False,0.6386,0.3054,matrix_linear_secure responsive,-0.06953,0.04503,-0.15936,0.01748
+24,PSATZEJ,problems to mastery,No Choice vs. Choice,2113,0.5002,False,0.6386,0.3054,share_linear_secure responsive,0.19959,0.00454,0.19124,0.20836
+24,PSATZEJ,problems to mastery,No Choice vs. Choice,2113,0.5002,False,0.6386,0.3054,matrix_linear_secure unresponsive,-0.05242,0.04369,-0.1412,0.03444
+24,PSATZEJ,problems to mastery,No Choice vs. Choice,2113,0.5002,False,0.6386,0.3054,share_linear_secure unresponsive,0.30065,0.00606,0.28882,0.31175
+24,PSATZEJ,problems to mastery,No Choice vs. Choice,2113,0.5002,False,0.6386,0.3054,matrix_linear_responsive minus unresponsive,-0.01868,0.04952,-0.11062,0.08168
+24,PSATZEJ,problems to mastery,No Choice vs. Choice,2113,0.5002,False,0.6386,0.3054,matrix_linear_at-risk minus secure,0.11587,0.06259,-0.0101,0.23678
+24,PSATZEJ,problems to mastery,No Choice vs. Choice,2113,0.5002,False,0.6386,0.3054,matrix_linear_within at-risk: responsive minus unresponsive,-0.07015,0.06169,-0.19482,0.05185
+24,PSATZEJ,problems to mastery,No Choice vs. Choice,2113,0.5002,False,0.6386,0.3054,matrix_linear_secure responsive minus at-risk unresponsive,-0.1672,0.08031,-0.3213,-0.00801
+25,PSAU4JD,problem set correctness,No Choice vs. Choice,550,0.5055,False,0.494,0.2408,matrix_boosting_at-risk responsive,-0.0148,0.07371,-0.16191,0.11846
+25,PSAU4JD,problem set correctness,No Choice vs. Choice,550,0.5055,False,0.494,0.2408,share_boosting_at-risk responsive,0.32298,0.01255,0.3,0.34728
+25,PSAU4JD,problem set correctness,No Choice vs. Choice,550,0.5055,False,0.494,0.2408,matrix_boosting_at-risk unresponsive,0.06735,0.10251,-0.14981,0.26072
+25,PSAU4JD,problem set correctness,No Choice vs. Choice,550,0.5055,False,0.494,0.2408,share_boosting_at-risk unresponsive,0.17471,0.00906,0.15735,0.1924
+25,PSAU4JD,problem set correctness,No Choice vs. Choice,550,0.5055,False,0.494,0.2408,matrix_boosting_secure responsive,-0.08451,0.09856,-0.27368,0.1059
+25,PSAU4JD,problem set correctness,No Choice vs. Choice,550,0.5055,False,0.494,0.2408,share_boosting_secure responsive,0.17504,0.00928,0.15652,0.19324
+25,PSAU4JD,problem set correctness,No Choice vs. Choice,550,0.5055,False,0.494,0.2408,matrix_boosting_secure unresponsive,0.02402,0.07084,-0.11121,0.16951
+25,PSAU4JD,problem set correctness,No Choice vs. Choice,550,0.5055,False,0.494,0.2408,share_boosting_secure unresponsive,0.32727,0.01215,0.30397,0.35058
+25,PSAU4JD,problem set correctness,No Choice vs. Choice,550,0.5055,False,0.494,0.2408,matrix_boosting_responsive minus unresponsive,-0.08215,0.08725,-0.25084,0.09903
+25,PSAU4JD,problem set correctness,No Choice vs. Choice,550,0.5055,False,0.494,0.2408,matrix_boosting_at-risk minus secure,0.02451,0.1222,-0.22232,0.25615
+25,PSAU4JD,problem set correctness,No Choice vs. Choice,550,0.5055,False,0.494,0.2408,matrix_boosting_within at-risk: responsive minus unresponsive,-0.08215,0.12326,-0.32374,0.16705
+25,PSAU4JD,problem set correctness,No Choice vs. Choice,550,0.5055,False,0.494,0.2408,matrix_boosting_secure responsive minus at-risk unresponsive,-0.15186,0.17344,-0.49085,0.2108
+25,PSAU4JD,problem set correctness,No Choice vs. Choice,550,0.5055,False,0.494,0.2408,matrix_linear_at-risk responsive,-0.03058,0.07482,-0.1769,0.10933
+25,PSAU4JD,problem set correctness,No Choice vs. Choice,550,0.5055,False,0.494,0.2408,share_linear_at-risk responsive,0.28298,0.01086,0.26248,0.3038
+25,PSAU4JD,problem set correctness,No Choice vs. Choice,550,0.5055,False,0.494,0.2408,matrix_linear_at-risk unresponsive,-0.04362,0.089,-0.22336,0.12949
+25,PSAU4JD,problem set correctness,No Choice vs. Choice,550,0.5055,False,0.494,0.2408,share_linear_at-risk unresponsive,0.21521,0.00944,0.19751,0.23372
+25,PSAU4JD,problem set correctness,No Choice vs. Choice,550,0.5055,False,0.494,0.2408,matrix_linear_secure responsive,-0.0447,0.08107,-0.19899,0.12242
+25,PSAU4JD,problem set correctness,No Choice vs. Choice,550,0.5055,False,0.494,0.2408,share_linear_secure responsive,0.21504,0.00967,0.19636,0.23306
+25,PSAU4JD,problem set correctness,No Choice vs. Choice,550,0.5055,False,0.494,0.2408,matrix_linear_secure unresponsive,0.10161,0.07136,-0.04353,0.24367
+25,PSAU4JD,problem set correctness,No Choice vs. Choice,550,0.5055,False,0.494,0.2408,share_linear_secure unresponsive,0.28678,0.01012,0.26744,0.30678
+25,PSAU4JD,problem set correctness,No Choice vs. Choice,550,0.5055,False,0.494,0.2408,matrix_linear_responsive minus unresponsive,-0.08215,0.08725,-0.25084,0.09903
+25,PSAU4JD,problem set correctness,No Choice vs. Choice,550,0.5055,False,0.494,0.2408,matrix_linear_at-risk minus secure,-0.07914,0.11068,-0.3074,0.13368
+25,PSAU4JD,problem set correctness,No Choice vs. Choice,550,0.5055,False,0.494,0.2408,matrix_linear_within at-risk: responsive minus unresponsive,0.01304,0.11839,-0.22459,0.25083
+25,PSAU4JD,problem set correctness,No Choice vs. Choice,550,0.5055,False,0.494,0.2408,matrix_linear_secure responsive minus at-risk unresponsive,-0.00108,0.15114,-0.2838,0.31139
+26,PSAUTWT,completion,No Choice vs. Choice,1013,0.5015,False,0.6748,0.4583,matrix_boosting_at-risk responsive,0.16089,0.05939,0.04475,0.27714
+26,PSAUTWT,completion,No Choice vs. Choice,1013,0.5015,False,0.6748,0.4583,share_boosting_at-risk responsive,0.37387,0.01054,0.35233,0.39317
+26,PSAUTWT,completion,No Choice vs. Choice,1013,0.5015,False,0.6748,0.4583,matrix_boosting_at-risk unresponsive,0.05461,0.12406,-0.1952,0.29732
+26,PSAUTWT,completion,No Choice vs. Choice,1013,0.5015,False,0.6748,0.4583,share_boosting_at-risk unresponsive,0.12519,0.00562,0.11424,0.13677
+26,PSAUTWT,completion,No Choice vs. Choice,1013,0.5015,False,0.6748,0.4583,matrix_boosting_secure responsive,-0.10497,0.06074,-0.2226,0.01563
+26,PSAUTWT,completion,No Choice vs. Choice,1013,0.5015,False,0.6748,0.4583,share_boosting_secure responsive,0.12555,0.00538,0.11514,0.13668
+26,PSAUTWT,completion,No Choice vs. Choice,1013,0.5015,False,0.6748,0.4583,matrix_boosting_secure unresponsive,-0.1453,0.04981,-0.24119,-0.04795
+26,PSAUTWT,completion,No Choice vs. Choice,1013,0.5015,False,0.6748,0.4583,share_boosting_secure unresponsive,0.37539,0.01013,0.35744,0.39603
+26,PSAUTWT,completion,No Choice vs. Choice,1013,0.5015,False,0.6748,0.4583,matrix_boosting_responsive minus unresponsive,0.18943,0.07816,0.04239,0.34504
+26,PSAUTWT,completion,No Choice vs. Choice,1013,0.5015,False,0.6748,0.4583,matrix_boosting_at-risk minus secure,0.26811,0.09577,0.07221,0.45813
+26,PSAUTWT,completion,No Choice vs. Choice,1013,0.5015,False,0.6748,0.4583,matrix_boosting_within at-risk: responsive minus unresponsive,0.10628,0.14914,-0.17774,0.40152
+26,PSAUTWT,completion,No Choice vs. Choice,1013,0.5015,False,0.6748,0.4583,matrix_boosting_secure responsive minus at-risk unresponsive,-0.15958,0.16302,-0.47565,0.16913
+26,PSAUTWT,completion,No Choice vs. Choice,1013,0.5015,False,0.6748,0.4583,matrix_linear_at-risk responsive,0.18565,0.06778,0.0554,0.32321
+26,PSAUTWT,completion,No Choice vs. Choice,1013,0.5015,False,0.6748,0.4583,share_linear_at-risk responsive,0.33411,0.01062,0.31239,0.35342
+26,PSAUTWT,completion,No Choice vs. Choice,1013,0.5015,False,0.6748,0.4583,matrix_linear_at-risk unresponsive,0.03339,0.09646,-0.16544,0.20527
+26,PSAUTWT,completion,No Choice vs. Choice,1013,0.5015,False,0.6748,0.4583,share_linear_at-risk unresponsive,0.1654,0.0065,0.15211,0.17787
+26,PSAUTWT,completion,No Choice vs. Choice,1013,0.5015,False,0.6748,0.4583,matrix_linear_secure responsive,-0.08933,0.05589,-0.19617,0.01963
+26,PSAUTWT,completion,No Choice vs. Choice,1013,0.5015,False,0.6748,0.4583,share_linear_secure responsive,0.16531,0.00624,0.15409,0.17805
+26,PSAUTWT,completion,No Choice vs. Choice,1013,0.5015,False,0.6748,0.4583,matrix_linear_secure unresponsive,-0.15951,0.05459,-0.26377,-0.06014
+26,PSAUTWT,completion,No Choice vs. Choice,1013,0.5015,False,0.6748,0.4583,share_linear_secure unresponsive,0.33519,0.0103,0.31571,0.3562
+26,PSAUTWT,completion,No Choice vs. Choice,1013,0.5015,False,0.6748,0.4583,matrix_linear_responsive minus unresponsive,0.18943,0.07816,0.04239,0.34504
+26,PSAUTWT,completion,No Choice vs. Choice,1013,0.5015,False,0.6748,0.4583,matrix_linear_at-risk minus secure,0.27057,0.0965,0.08901,0.45386
+26,PSAUTWT,completion,No Choice vs. Choice,1013,0.5015,False,0.6748,0.4583,matrix_linear_within at-risk: responsive minus unresponsive,0.15226,0.13099,-0.09441,0.41195
+26,PSAUTWT,completion,No Choice vs. Choice,1013,0.5015,False,0.6748,0.4583,matrix_linear_secure responsive minus at-risk unresponsive,-0.12272,0.12974,-0.36561,0.14741
+27,PSAUTWU,problem set correctness,No Choice vs. Choice,1008,0.4861,False,0.5776,0.2889,matrix_boosting_at-risk responsive,-0.06644,0.0502,-0.16521,0.03157
+27,PSAUTWU,problem set correctness,No Choice vs. Choice,1008,0.4861,False,0.5776,0.2889,share_boosting_at-risk responsive,0.34903,0.00851,0.3327,0.3659
+27,PSAUTWU,problem set correctness,No Choice vs. Choice,1008,0.4861,False,0.5776,0.2889,matrix_boosting_at-risk unresponsive,0.06968,0.07694,-0.0794,0.22113
+27,PSAUTWU,problem set correctness,No Choice vs. Choice,1008,0.4861,False,0.5776,0.2889,share_boosting_at-risk unresponsive,0.15097,0.00638,0.13835,0.16396
+27,PSAUTWU,problem set correctness,No Choice vs. Choice,1008,0.4861,False,0.5776,0.2889,matrix_boosting_secure responsive,-0.01829,0.07489,-0.16277,0.12322
+27,PSAUTWU,problem set correctness,No Choice vs. Choice,1008,0.4861,False,0.5776,0.2889,share_boosting_secure responsive,0.1507,0.00583,0.14006,0.16216
+27,PSAUTWU,problem set correctness,No Choice vs. Choice,1008,0.4861,False,0.5776,0.2889,matrix_boosting_secure unresponsive,0.0457,0.05097,-0.05607,0.14686
+27,PSAUTWU,problem set correctness,No Choice vs. Choice,1008,0.4861,False,0.5776,0.2889,share_boosting_secure unresponsive,0.3493,0.00869,0.33225,0.36653
+27,PSAUTWU,problem set correctness,No Choice vs. Choice,1008,0.4861,False,0.5776,0.2889,matrix_boosting_responsive minus unresponsive,-0.10531,0.0707,-0.24428,0.03391
+27,PSAUTWU,problem set correctness,No Choice vs. Choice,1008,0.4861,False,0.5776,0.2889,matrix_boosting_at-risk minus secure,-0.05199,0.08435,-0.21054,0.10814
+27,PSAUTWU,problem set correctness,No Choice vs. Choice,1008,0.4861,False,0.5776,0.2889,matrix_boosting_within at-risk: responsive minus unresponsive,-0.13612,0.09122,-0.32153,0.03577
+27,PSAUTWU,problem set correctness,No Choice vs. Choice,1008,0.4861,False,0.5776,0.2889,matrix_boosting_secure responsive minus at-risk unresponsive,-0.08797,0.13191,-0.35658,0.15968
+27,PSAUTWU,problem set correctness,No Choice vs. Choice,1008,0.4861,False,0.5776,0.2889,matrix_linear_at-risk responsive,0.01764,0.05926,-0.09088,0.12938
+27,PSAUTWU,problem set correctness,No Choice vs. Choice,1008,0.4861,False,0.5776,0.2889,share_linear_at-risk responsive,0.29798,0.00854,0.28174,0.31494
+27,PSAUTWU,problem set correctness,No Choice vs. Choice,1008,0.4861,False,0.5776,0.2889,matrix_linear_at-risk unresponsive,0.10104,0.06692,-0.03386,0.23102
+27,PSAUTWU,problem set correctness,No Choice vs. Choice,1008,0.4861,False,0.5776,0.2889,share_linear_at-risk unresponsive,0.20193,0.00716,0.18795,0.21645
+27,PSAUTWU,problem set correctness,No Choice vs. Choice,1008,0.4861,False,0.5776,0.2889,matrix_linear_secure responsive,-0.1579,0.06782,-0.2925,-0.02829
+27,PSAUTWU,problem set correctness,No Choice vs. Choice,1008,0.4861,False,0.5776,0.2889,share_linear_secure responsive,0.20175,0.00683,0.18831,0.21546
+27,PSAUTWU,problem set correctness,No Choice vs. Choice,1008,0.4861,False,0.5776,0.2889,matrix_linear_secure unresponsive,0.0202,0.06299,-0.10563,0.14944
+27,PSAUTWU,problem set correctness,No Choice vs. Choice,1008,0.4861,False,0.5776,0.2889,share_linear_secure unresponsive,0.29834,0.00891,0.2812,0.31656
+27,PSAUTWU,problem set correctness,No Choice vs. Choice,1008,0.4861,False,0.5776,0.2889,matrix_linear_responsive minus unresponsive,-0.10531,0.0707,-0.24428,0.03391
+27,PSAUTWU,problem set correctness,No Choice vs. Choice,1008,0.4861,False,0.5776,0.2889,matrix_linear_at-risk minus secure,0.10133,0.09385,-0.09445,0.28983
+27,PSAUTWU,problem set correctness,No Choice vs. Choice,1008,0.4861,False,0.5776,0.2889,matrix_linear_within at-risk: responsive minus unresponsive,-0.0834,0.0845,-0.24024,0.08412
+27,PSAUTWU,problem set correctness,No Choice vs. Choice,1008,0.4861,False,0.5776,0.2889,matrix_linear_secure responsive minus at-risk unresponsive,-0.25894,0.11751,-0.48053,-0.02542
+28,PSAUUKY,problem set correctness,No Choice vs. Choice,1500,0.5253,False,0.6585,0.338,matrix_boosting_at-risk responsive,0.13318,0.04303,0.05447,0.22161
+28,PSAUUKY,problem set correctness,No Choice vs. Choice,1500,0.5253,False,0.6585,0.338,share_boosting_at-risk responsive,0.36333,0.00823,0.34793,0.37927
+28,PSAUUKY,problem set correctness,No Choice vs. Choice,1500,0.5253,False,0.6585,0.338,matrix_boosting_at-risk unresponsive,-0.06177,0.06966,-0.20164,0.06933
+28,PSAUUKY,problem set correctness,No Choice vs. Choice,1500,0.5253,False,0.6585,0.338,share_boosting_at-risk unresponsive,0.13594,0.00486,0.12618,0.1454
+28,PSAUUKY,problem set correctness,No Choice vs. Choice,1500,0.5253,False,0.6585,0.338,matrix_boosting_secure responsive,-0.09793,0.06239,-0.21035,0.03289
+28,PSAUUKY,problem set correctness,No Choice vs. Choice,1500,0.5253,False,0.6585,0.338,share_boosting_secure responsive,0.13564,0.00439,0.12691,0.14424
+28,PSAUUKY,problem set correctness,No Choice vs. Choice,1500,0.5253,False,0.6585,0.338,matrix_boosting_secure unresponsive,-0.07302,0.04233,-0.16037,0.00598
+28,PSAUUKY,problem set correctness,No Choice vs. Choice,1500,0.5253,False,0.6585,0.338,share_boosting_secure unresponsive,0.36509,0.00799,0.34902,0.38091
+28,PSAUUKY,problem set correctness,No Choice vs. Choice,1500,0.5253,False,0.6585,0.338,matrix_boosting_responsive minus unresponsive,0.14009,0.06315,0.02473,0.26899
+28,PSAUUKY,problem set correctness,No Choice vs. Choice,1500,0.5253,False,0.6585,0.338,matrix_boosting_at-risk minus secure,0.16087,0.06889,0.02056,0.29257
+28,PSAUUKY,problem set correctness,No Choice vs. Choice,1500,0.5253,False,0.6585,0.338,matrix_boosting_within at-risk: responsive minus unresponsive,0.19495,0.08651,0.0357,0.36329
+28,PSAUUKY,problem set correctness,No Choice vs. Choice,1500,0.5253,False,0.6585,0.338,matrix_boosting_secure responsive minus at-risk unresponsive,-0.03616,0.10943,-0.25714,0.18982
+28,PSAUUKY,problem set correctness,No Choice vs. Choice,1500,0.5253,False,0.6585,0.338,matrix_linear_at-risk responsive,0.12429,0.04941,0.02884,0.22075
+28,PSAUUKY,problem set correctness,No Choice vs. Choice,1500,0.5253,False,0.6585,0.338,share_linear_at-risk responsive,0.30636,0.00801,0.29079,0.32188
+28,PSAUUKY,problem set correctness,No Choice vs. Choice,1500,0.5253,False,0.6585,0.338,matrix_linear_at-risk unresponsive,-0.0718,0.06418,-0.20313,0.06012
+28,PSAUUKY,problem set correctness,No Choice vs. Choice,1500,0.5253,False,0.6585,0.338,share_linear_at-risk unresponsive,0.19255,0.00607,0.18048,0.2037
+28,PSAUUKY,problem set correctness,No Choice vs. Choice,1500,0.5253,False,0.6585,0.338,matrix_linear_secure responsive,-0.0143,0.06249,-0.13486,0.11791
+28,PSAUUKY,problem set correctness,No Choice vs. Choice,1500,0.5253,False,0.6585,0.338,share_linear_secure responsive,0.19261,0.00571,0.18176,0.20412
+28,PSAUUKY,problem set correctness,No Choice vs. Choice,1500,0.5253,False,0.6585,0.338,matrix_linear_secure unresponsive,-0.07038,0.04878,-0.16246,0.0259
+28,PSAUUKY,problem set correctness,No Choice vs. Choice,1500,0.5253,False,0.6585,0.338,share_linear_secure unresponsive,0.30848,0.00781,0.29375,0.32406
+28,PSAUUKY,problem set correctness,No Choice vs. Choice,1500,0.5253,False,0.6585,0.338,matrix_linear_responsive minus unresponsive,0.14009,0.06315,0.02473,0.26899
+28,PSAUUKY,problem set correctness,No Choice vs. Choice,1500,0.5253,False,0.6585,0.338,matrix_linear_at-risk minus secure,0.09845,0.07594,-0.05677,0.24161
+28,PSAUUKY,problem set correctness,No Choice vs. Choice,1500,0.5253,False,0.6585,0.338,matrix_linear_within at-risk: responsive minus unresponsive,0.1961,0.08331,0.03566,0.37174
+28,PSAUUKY,problem set correctness,No Choice vs. Choice,1500,0.5253,False,0.6585,0.338,matrix_linear_secure responsive minus at-risk unresponsive,0.0575,0.11015,-0.15496,0.28347
+29,PSAV89B,problems to mastery,Non-Motivational vs. Motivational,1722,0.669,False,0.6004,0.2971,matrix_boosting_at-risk responsive,0.01166,0.04322,-0.07586,0.09175
+29,PSAV89B,problems to mastery,Non-Motivational vs. Motivational,1722,0.669,False,0.6004,0.2971,share_boosting_at-risk responsive,0.35049,0.00737,0.33555,0.36528
+29,PSAV89B,problems to mastery,Non-Motivational vs. Motivational,1722,0.669,False,0.6004,0.2971,matrix_boosting_at-risk unresponsive,0.06227,0.06152,-0.05489,0.17947
+29,PSAV89B,problems to mastery,Non-Motivational vs. Motivational,1722,0.669,False,0.6004,0.2971,share_boosting_at-risk unresponsive,0.14808,0.00473,0.13863,0.15732
+29,PSAV89B,problems to mastery,Non-Motivational vs. Motivational,1722,0.669,False,0.6004,0.2971,matrix_boosting_secure responsive,0.00437,0.07468,-0.13927,0.15121
+29,PSAV89B,problems to mastery,Non-Motivational vs. Motivational,1722,0.669,False,0.6004,0.2971,share_boosting_secure responsive,0.14882,0.00504,0.13911,0.15869
+29,PSAV89B,problems to mastery,Non-Motivational vs. Motivational,1722,0.669,False,0.6004,0.2971,matrix_boosting_secure unresponsive,-0.03695,0.04057,-0.11429,0.04883
+29,PSAV89B,problems to mastery,Non-Motivational vs. Motivational,1722,0.669,False,0.6004,0.2971,share_boosting_secure unresponsive,0.3526,0.00727,0.33802,0.36633
+29,PSAV89B,problems to mastery,Non-Motivational vs. Motivational,1722,0.669,False,0.6004,0.2971,matrix_boosting_responsive minus unresponsive,0.01732,0.05786,-0.09858,0.13061
+29,PSAV89B,problems to mastery,Non-Motivational vs. Motivational,1722,0.669,False,0.6004,0.2971,matrix_boosting_at-risk minus secure,0.05097,0.07241,-0.09008,0.18561
+29,PSAV89B,problems to mastery,Non-Motivational vs. Motivational,1722,0.669,False,0.6004,0.2971,matrix_boosting_within at-risk: responsive minus unresponsive,-0.05062,0.07341,-0.19541,0.09233
+29,PSAV89B,problems to mastery,Non-Motivational vs. Motivational,1722,0.669,False,0.6004,0.2971,matrix_boosting_secure responsive minus at-risk unresponsive,-0.05791,0.11832,-0.28902,0.17618
+29,PSAV89B,problems to mastery,Non-Motivational vs. Motivational,1722,0.669,False,0.6004,0.2971,matrix_linear_at-risk responsive,-0.01495,0.04943,-0.11521,0.077
+29,PSAV89B,problems to mastery,Non-Motivational vs. Motivational,1722,0.669,False,0.6004,0.2971,share_linear_at-risk responsive,0.29506,0.00737,0.28054,0.31069
+29,PSAV89B,problems to mastery,Non-Motivational vs. Motivational,1722,0.669,False,0.6004,0.2971,matrix_linear_at-risk unresponsive,0.11053,0.05543,0.00689,0.21599
+29,PSAV89B,problems to mastery,Non-Motivational vs. Motivational,1722,0.669,False,0.6004,0.2971,share_linear_at-risk unresponsive,0.20436,0.00596,0.19253,0.21571
+29,PSAV89B,problems to mastery,Non-Motivational vs. Motivational,1722,0.669,False,0.6004,0.2971,matrix_linear_secure responsive,0.04285,0.06183,-0.07644,0.17008
+29,PSAV89B,problems to mastery,Non-Motivational vs. Motivational,1722,0.669,False,0.6004,0.2971,share_linear_secure responsive,0.20426,0.0059,0.1928,0.21577
+29,PSAV89B,problems to mastery,Non-Motivational vs. Motivational,1722,0.669,False,0.6004,0.2971,matrix_linear_secure unresponsive,-0.08932,0.05008,-0.18544,0.01378
+29,PSAV89B,problems to mastery,Non-Motivational vs. Motivational,1722,0.669,False,0.6004,0.2971,share_linear_secure unresponsive,0.29633,0.00759,0.28181,0.31106
+29,PSAV89B,problems to mastery,Non-Motivational vs. Motivational,1722,0.669,False,0.6004,0.2971,matrix_linear_responsive minus unresponsive,0.01732,0.05786,-0.09858,0.13061
+29,PSAV89B,problems to mastery,Non-Motivational vs. Motivational,1722,0.669,False,0.6004,0.2971,matrix_linear_at-risk minus secure,0.07154,0.07799,-0.08334,0.21833
+29,PSAV89B,problems to mastery,Non-Motivational vs. Motivational,1722,0.669,False,0.6004,0.2971,matrix_linear_within at-risk: responsive minus unresponsive,-0.12548,0.06962,-0.26376,0.00851
+29,PSAV89B,problems to mastery,Non-Motivational vs. Motivational,1722,0.669,False,0.6004,0.2971,matrix_linear_secure responsive minus at-risk unresponsive,-0.06767,0.10302,-0.26275,0.13167
+30,PSAVTMK,posttest,2 PTM vs. 3 PTM,646,0.483,False,0.5552,0.2954,matrix_boosting_at-risk responsive,0.08635,0.06786,-0.04314,0.22052
+30,PSAVTMK,posttest,2 PTM vs. 3 PTM,646,0.483,False,0.5552,0.2954,share_boosting_at-risk responsive,0.34239,0.01187,0.32057,0.36603
+30,PSAVTMK,posttest,2 PTM vs. 3 PTM,646,0.483,False,0.5552,0.2954,matrix_boosting_at-risk unresponsive,-0.07337,0.10221,-0.26828,0.12272
+30,PSAVTMK,posttest,2 PTM vs. 3 PTM,646,0.483,False,0.5552,0.2954,share_boosting_at-risk unresponsive,0.15607,0.008,0.14114,0.17156
+30,PSAVTMK,posttest,2 PTM vs. 3 PTM,646,0.483,False,0.5552,0.2954,matrix_boosting_secure responsive,-0.0069,0.10808,-0.22646,0.2032
+30,PSAVTMK,posttest,2 PTM vs. 3 PTM,646,0.483,False,0.5552,0.2954,share_boosting_secure responsive,0.15592,0.00816,0.13988,0.17169
+30,PSAVTMK,posttest,2 PTM vs. 3 PTM,646,0.483,False,0.5552,0.2954,matrix_boosting_secure unresponsive,-0.04492,0.06592,-0.17436,0.08407
+30,PSAVTMK,posttest,2 PTM vs. 3 PTM,646,0.483,False,0.5552,0.2954,share_boosting_secure unresponsive,0.34562,0.01162,0.3231,0.36801
+30,PSAVTMK,posttest,2 PTM vs. 3 PTM,646,0.483,False,0.5552,0.2954,matrix_boosting_responsive minus unresponsive,0.11356,0.10485,-0.08867,0.32361
+30,PSAVTMK,posttest,2 PTM vs. 3 PTM,646,0.483,False,0.5552,0.2954,matrix_boosting_at-risk minus secure,0.06791,0.10213,-0.13882,0.25805
+30,PSAVTMK,posttest,2 PTM vs. 3 PTM,646,0.483,False,0.5552,0.2954,matrix_boosting_within at-risk: responsive minus unresponsive,0.15972,0.13328,-0.09243,0.41416
+30,PSAVTMK,posttest,2 PTM vs. 3 PTM,646,0.483,False,0.5552,0.2954,matrix_boosting_secure responsive minus at-risk unresponsive,0.06647,0.18305,-0.29059,0.40046
+30,PSAVTMK,posttest,2 PTM vs. 3 PTM,646,0.483,False,0.5552,0.2954,matrix_linear_at-risk responsive,0.17953,0.081,0.02658,0.34506
+30,PSAVTMK,posttest,2 PTM vs. 3 PTM,646,0.483,False,0.5552,0.2954,share_linear_at-risk responsive,0.3027,0.01262,0.27833,0.32762
+30,PSAVTMK,posttest,2 PTM vs. 3 PTM,646,0.483,False,0.5552,0.2954,matrix_linear_at-risk unresponsive,-0.07453,0.09535,-0.25752,0.11786
+30,PSAVTMK,posttest,2 PTM vs. 3 PTM,646,0.483,False,0.5552,0.2954,share_linear_at-risk unresponsive,0.19575,0.00942,0.17844,0.21447
+30,PSAVTMK,posttest,2 PTM vs. 3 PTM,646,0.483,False,0.5552,0.2954,matrix_linear_secure responsive,-0.14112,0.10127,-0.32891,0.04671
+30,PSAVTMK,posttest,2 PTM vs. 3 PTM,646,0.483,False,0.5552,0.2954,share_linear_secure responsive,0.19561,0.00949,0.17802,0.21334
+30,PSAVTMK,posttest,2 PTM vs. 3 PTM,646,0.483,False,0.5552,0.2954,matrix_linear_secure unresponsive,-0.0446,0.07567,-0.1958,0.10055
+30,PSAVTMK,posttest,2 PTM vs. 3 PTM,646,0.483,False,0.5552,0.2954,share_linear_secure unresponsive,0.30594,0.01168,0.28255,0.3279
+30,PSAVTMK,posttest,2 PTM vs. 3 PTM,646,0.483,False,0.5552,0.2954,matrix_linear_responsive minus unresponsive,0.11356,0.10485,-0.08867,0.32361
+30,PSAVTMK,posttest,2 PTM vs. 3 PTM,646,0.483,False,0.5552,0.2954,matrix_linear_at-risk minus secure,0.16203,0.1152,-0.06377,0.39307
+30,PSAVTMK,posttest,2 PTM vs. 3 PTM,646,0.483,False,0.5552,0.2954,matrix_linear_within at-risk: responsive minus unresponsive,0.25406,0.13326,-0.00686,0.53043
+30,PSAVTMK,posttest,2 PTM vs. 3 PTM,646,0.483,False,0.5552,0.2954,matrix_linear_secure responsive minus at-risk unresponsive,-0.06659,0.17002,-0.39008,0.25512
+31,PSAVTMK,posttest,2 PTM vs. 4 PTM,642,0.4798,False,0.5293,0.2644,matrix_boosting_at-risk responsive,0.03201,0.06219,-0.09777,0.14685
+31,PSAVTMK,posttest,2 PTM vs. 4 PTM,642,0.4798,False,0.5293,0.2644,share_boosting_at-risk responsive,0.3373,0.01129,0.31393,0.35854
+31,PSAVTMK,posttest,2 PTM vs. 4 PTM,642,0.4798,False,0.5293,0.2644,matrix_boosting_at-risk unresponsive,-0.06943,0.09229,-0.24362,0.11369
+31,PSAVTMK,posttest,2 PTM vs. 4 PTM,642,0.4798,False,0.5293,0.2644,share_boosting_at-risk unresponsive,0.16001,0.00832,0.14443,0.1753
+31,PSAVTMK,posttest,2 PTM vs. 4 PTM,642,0.4798,False,0.5293,0.2644,matrix_boosting_secure responsive,0.14004,0.11125,-0.08429,0.35522
+31,PSAVTMK,posttest,2 PTM vs. 4 PTM,642,0.4798,False,0.5293,0.2644,share_boosting_secure responsive,0.16072,0.00899,0.14401,0.17913
+31,PSAVTMK,posttest,2 PTM vs. 4 PTM,642,0.4798,False,0.5293,0.2644,matrix_boosting_secure unresponsive,-0.07088,0.05863,-0.18268,0.05067
+31,PSAVTMK,posttest,2 PTM vs. 4 PTM,642,0.4798,False,0.5293,0.2644,share_boosting_secure unresponsive,0.34197,0.01049,0.32342,0.36294
+31,PSAVTMK,posttest,2 PTM vs. 4 PTM,642,0.4798,False,0.5293,0.2644,matrix_boosting_responsive minus unresponsive,0.13753,0.08448,-0.03215,0.28551
+31,PSAVTMK,posttest,2 PTM vs. 4 PTM,642,0.4798,False,0.5293,0.2644,matrix_boosting_at-risk minus secure,-0.00115,0.10218,-0.20062,0.19138
+31,PSAVTMK,posttest,2 PTM vs. 4 PTM,642,0.4798,False,0.5293,0.2644,matrix_boosting_within at-risk: responsive minus unresponsive,0.10144,0.11122,-0.11561,0.31132
+31,PSAVTMK,posttest,2 PTM vs. 4 PTM,642,0.4798,False,0.5293,0.2644,matrix_boosting_secure responsive minus at-risk unresponsive,0.20948,0.17542,-0.12791,0.53651
+31,PSAVTMK,posttest,2 PTM vs. 4 PTM,642,0.4798,False,0.5293,0.2644,matrix_linear_at-risk responsive,0.09494,0.07434,-0.06047,0.23661
+31,PSAVTMK,posttest,2 PTM vs. 4 PTM,642,0.4798,False,0.5293,0.2644,share_linear_at-risk responsive,0.29298,0.01144,0.2706,0.31379
+31,PSAVTMK,posttest,2 PTM vs. 4 PTM,642,0.4798,False,0.5293,0.2644,matrix_linear_at-risk unresponsive,0.00748,0.08543,-0.16254,0.17819
+31,PSAVTMK,posttest,2 PTM vs. 4 PTM,642,0.4798,False,0.5293,0.2644,share_linear_at-risk unresponsive,0.20547,0.00935,0.1872,0.2226
+31,PSAVTMK,posttest,2 PTM vs. 4 PTM,642,0.4798,False,0.5293,0.2644,matrix_linear_secure responsive,0.04229,0.09611,-0.14052,0.22554
+31,PSAVTMK,posttest,2 PTM vs. 4 PTM,642,0.4798,False,0.5293,0.2644,share_linear_secure responsive,0.20504,0.00992,0.18705,0.2253
+31,PSAVTMK,posttest,2 PTM vs. 4 PTM,642,0.4798,False,0.5293,0.2644,matrix_linear_secure unresponsive,-0.12315,0.07013,-0.25517,0.01933
+31,PSAVTMK,posttest,2 PTM vs. 4 PTM,642,0.4798,False,0.5293,0.2644,share_linear_secure unresponsive,0.29652,0.01077,0.27739,0.31848
+31,PSAVTMK,posttest,2 PTM vs. 4 PTM,642,0.4798,False,0.5293,0.2644,matrix_linear_responsive minus unresponsive,0.13753,0.08448,-0.03215,0.28551
+31,PSAVTMK,posttest,2 PTM vs. 4 PTM,642,0.4798,False,0.5293,0.2644,matrix_linear_at-risk minus secure,0.11321,0.11709,-0.1194,0.33549
+31,PSAVTMK,posttest,2 PTM vs. 4 PTM,642,0.4798,False,0.5293,0.2644,matrix_linear_within at-risk: responsive minus unresponsive,0.08745,0.1073,-0.12697,0.29325
+31,PSAVTMK,posttest,2 PTM vs. 4 PTM,642,0.4798,False,0.5293,0.2644,matrix_linear_secure responsive minus at-risk unresponsive,0.0348,0.16106,-0.27377,0.34658
+32,PSAVTMK,posttest,2 PTM vs. 5 PTM,655,0.4901,False,0.5698,0.2988,matrix_boosting_at-risk responsive,-0.12929,0.05704,-0.23908,-0.01002
+32,PSAVTMK,posttest,2 PTM vs. 5 PTM,655,0.4901,False,0.5698,0.2988,share_boosting_at-risk responsive,0.34698,0.01056,0.32685,0.36808
+32,PSAVTMK,posttest,2 PTM vs. 5 PTM,655,0.4901,False,0.5698,0.2988,matrix_boosting_at-risk unresponsive,-0.02794,0.08691,-0.18835,0.14418
+32,PSAVTMK,posttest,2 PTM vs. 5 PTM,655,0.4901,False,0.5698,0.2988,share_boosting_at-risk unresponsive,0.1517,0.00707,0.13823,0.16572
+32,PSAVTMK,posttest,2 PTM vs. 5 PTM,655,0.4901,False,0.5698,0.2988,matrix_boosting_secure responsive,0.02216,0.10649,-0.18341,0.2138
+32,PSAVTMK,posttest,2 PTM vs. 5 PTM,655,0.4901,False,0.5698,0.2988,share_boosting_secure responsive,0.1517,0.00746,0.13712,0.16628
+32,PSAVTMK,posttest,2 PTM vs. 5 PTM,655,0.4901,False,0.5698,0.2988,matrix_boosting_secure unresponsive,0.13321,0.05805,0.01591,0.24492
+32,PSAVTMK,posttest,2 PTM vs. 5 PTM,655,0.4901,False,0.5698,0.2988,share_boosting_secure unresponsive,0.34962,0.01038,0.32991,0.3692
+32,PSAVTMK,posttest,2 PTM vs. 5 PTM,655,0.4901,False,0.5698,0.2988,matrix_boosting_responsive minus unresponsive,-0.16846,0.0817,-0.3257,-0.01437
+32,PSAVTMK,posttest,2 PTM vs. 5 PTM,655,0.4901,False,0.5698,0.2988,matrix_boosting_at-risk minus secure,-0.19689,0.09841,-0.37752,0.00603
+32,PSAVTMK,posttest,2 PTM vs. 5 PTM,655,0.4901,False,0.5698,0.2988,matrix_boosting_within at-risk: responsive minus unresponsive,-0.10135,0.10084,-0.29722,0.08866
+32,PSAVTMK,posttest,2 PTM vs. 5 PTM,655,0.4901,False,0.5698,0.2988,matrix_boosting_secure responsive minus at-risk unresponsive,0.0501,0.16785,-0.29024,0.37131
+32,PSAVTMK,posttest,2 PTM vs. 5 PTM,655,0.4901,False,0.5698,0.2988,matrix_linear_at-risk responsive,-0.10048,0.06666,-0.22398,0.03508
+32,PSAVTMK,posttest,2 PTM vs. 5 PTM,655,0.4901,False,0.5698,0.2988,share_linear_at-risk responsive,0.29757,0.01113,0.27619,0.31923
+32,PSAVTMK,posttest,2 PTM vs. 5 PTM,655,0.4901,False,0.5698,0.2988,matrix_linear_at-risk unresponsive,0.01395,0.07865,-0.13859,0.17133
+32,PSAVTMK,posttest,2 PTM vs. 5 PTM,655,0.4901,False,0.5698,0.2988,share_linear_at-risk unresponsive,0.20167,0.00883,0.18445,0.21985
+32,PSAVTMK,posttest,2 PTM vs. 5 PTM,655,0.4901,False,0.5698,0.2988,matrix_linear_secure responsive,-0.05719,0.0914,-0.23502,0.12171
+32,PSAVTMK,posttest,2 PTM vs. 5 PTM,655,0.4901,False,0.5698,0.2988,share_linear_secure responsive,0.20111,0.0087,0.18362,0.21929
+32,PSAVTMK,posttest,2 PTM vs. 5 PTM,655,0.4901,False,0.5698,0.2988,matrix_linear_secure unresponsive,0.13219,0.06996,-0.00479,0.27633
+32,PSAVTMK,posttest,2 PTM vs. 5 PTM,655,0.4901,False,0.5698,0.2988,share_linear_secure unresponsive,0.29965,0.01052,0.27925,0.31908
+32,PSAVTMK,posttest,2 PTM vs. 5 PTM,655,0.4901,False,0.5698,0.2988,matrix_linear_responsive minus unresponsive,-0.16846,0.0817,-0.3257,-0.01437
+32,PSAVTMK,posttest,2 PTM vs. 5 PTM,655,0.4901,False,0.5698,0.2988,matrix_linear_at-risk minus secure,-0.10998,0.10863,-0.31575,0.09797
+32,PSAVTMK,posttest,2 PTM vs. 5 PTM,655,0.4901,False,0.5698,0.2988,matrix_linear_within at-risk: responsive minus unresponsive,-0.11443,0.09575,-0.30218,0.07368
+32,PSAVTMK,posttest,2 PTM vs. 5 PTM,655,0.4901,False,0.5698,0.2988,matrix_linear_secure responsive minus at-risk unresponsive,-0.07113,0.14985,-0.35347,0.22959
+33,PSAVTMK,posttest,3 PTM vs. 4 PTM,620,0.4968,False,0.618,0.3213,matrix_boosting_at-risk responsive,0.11749,0.06745,-0.01594,0.24349
+33,PSAVTMK,posttest,3 PTM vs. 4 PTM,620,0.4968,False,0.618,0.3213,share_boosting_at-risk responsive,0.35762,0.01219,0.33372,0.38285
+33,PSAVTMK,posttest,3 PTM vs. 4 PTM,620,0.4968,False,0.618,0.3213,matrix_boosting_at-risk unresponsive,-0.06168,0.09594,-0.26272,0.11506
+33,PSAVTMK,posttest,3 PTM vs. 4 PTM,620,0.4968,False,0.618,0.3213,share_boosting_at-risk unresponsive,0.14238,0.00783,0.12668,0.15748
+33,PSAVTMK,posttest,3 PTM vs. 4 PTM,620,0.4968,False,0.618,0.3213,matrix_boosting_secure responsive,0.1356,0.10513,-0.06782,0.33946
+33,PSAVTMK,posttest,3 PTM vs. 4 PTM,620,0.4968,False,0.618,0.3213,share_boosting_secure responsive,0.14238,0.00737,0.12874,0.15792
+33,PSAVTMK,posttest,3 PTM vs. 4 PTM,620,0.4968,False,0.618,0.3213,matrix_boosting_secure unresponsive,-0.14641,0.0664,-0.27748,-0.01257
+33,PSAVTMK,posttest,3 PTM vs. 4 PTM,620,0.4968,False,0.618,0.3213,share_boosting_secure unresponsive,0.35762,0.0126,0.33152,0.38285
+33,PSAVTMK,posttest,3 PTM vs. 4 PTM,620,0.4968,False,0.618,0.3213,matrix_boosting_responsive minus unresponsive,0.24355,0.09675,0.06097,0.43067
+33,PSAVTMK,posttest,3 PTM vs. 4 PTM,620,0.4968,False,0.618,0.3213,matrix_boosting_at-risk minus secure,0.13323,0.10825,-0.08603,0.32999
+33,PSAVTMK,posttest,3 PTM vs. 4 PTM,620,0.4968,False,0.618,0.3213,matrix_boosting_within at-risk: responsive minus unresponsive,0.17917,0.11968,-0.04334,0.42151
+33,PSAVTMK,posttest,3 PTM vs. 4 PTM,620,0.4968,False,0.618,0.3213,matrix_boosting_secure responsive minus at-risk unresponsive,0.19728,0.16977,-0.11038,0.54902
+33,PSAVTMK,posttest,3 PTM vs. 4 PTM,620,0.4968,False,0.618,0.3213,matrix_linear_at-risk responsive,0.06283,0.07266,-0.0756,0.20134
+33,PSAVTMK,posttest,3 PTM vs. 4 PTM,620,0.4968,False,0.618,0.3213,share_linear_at-risk responsive,0.3088,0.01122,0.28754,0.3305
+33,PSAVTMK,posttest,3 PTM vs. 4 PTM,620,0.4968,False,0.618,0.3213,matrix_linear_at-risk unresponsive,-0.15033,0.08273,-0.32716,0.00851
+33,PSAVTMK,posttest,3 PTM vs. 4 PTM,620,0.4968,False,0.618,0.3213,share_linear_at-risk unresponsive,0.1912,0.00879,0.17404,0.20851
+33,PSAVTMK,posttest,3 PTM vs. 4 PTM,620,0.4968,False,0.618,0.3213,matrix_linear_secure responsive,0.21879,0.08059,0.06158,0.37685
+33,PSAVTMK,posttest,3 PTM vs. 4 PTM,620,0.4968,False,0.618,0.3213,share_linear_secure responsive,0.1912,0.0078,0.17609,0.2066
+33,PSAVTMK,posttest,3 PTM vs. 4 PTM,620,0.4968,False,0.618,0.3213,matrix_linear_secure unresponsive,-0.10846,0.07359,-0.2523,0.035
+33,PSAVTMK,posttest,3 PTM vs. 4 PTM,620,0.4968,False,0.618,0.3213,share_linear_secure unresponsive,0.3088,0.0119,0.28489,0.33358
+33,PSAVTMK,posttest,3 PTM vs. 4 PTM,620,0.4968,False,0.618,0.3213,matrix_linear_responsive minus unresponsive,0.24355,0.09675,0.06097,0.43067
+33,PSAVTMK,posttest,3 PTM vs. 4 PTM,620,0.4968,False,0.618,0.3213,matrix_linear_at-risk minus secure,-0.03473,0.10372,-0.23045,0.15928
+33,PSAVTMK,posttest,3 PTM vs. 4 PTM,620,0.4968,False,0.618,0.3213,matrix_linear_within at-risk: responsive minus unresponsive,0.21316,0.1156,-0.00688,0.43564
+33,PSAVTMK,posttest,3 PTM vs. 4 PTM,620,0.4968,False,0.618,0.3213,matrix_linear_secure responsive minus at-risk unresponsive,0.36912,0.14026,0.09505,0.64789
+34,PSAVTMK,posttest,3 PTM vs. 5 PTM,633,0.5071,False,0.6125,0.3093,matrix_boosting_at-risk responsive,0.06508,0.06129,-0.05777,0.18283
+34,PSAVTMK,posttest,3 PTM vs. 5 PTM,633,0.5071,False,0.6125,0.3093,share_boosting_at-risk responsive,0.35703,0.01235,0.33161,0.38059
+34,PSAVTMK,posttest,3 PTM vs. 5 PTM,633,0.5071,False,0.6125,0.3093,matrix_boosting_at-risk unresponsive,-0.00503,0.08282,-0.17212,0.15584
+34,PSAVTMK,posttest,3 PTM vs. 5 PTM,633,0.5071,False,0.6125,0.3093,share_boosting_at-risk unresponsive,0.14204,0.00742,0.12767,0.15697
+34,PSAVTMK,posttest,3 PTM vs. 5 PTM,633,0.5071,False,0.6125,0.3093,matrix_boosting_secure responsive,-0.14153,0.09893,-0.32296,0.05557
+34,PSAVTMK,posttest,3 PTM vs. 5 PTM,633,0.5071,False,0.6125,0.3093,share_boosting_secure responsive,0.14218,0.00752,0.12724,0.15755
+34,PSAVTMK,posttest,3 PTM vs. 5 PTM,633,0.5071,False,0.6125,0.3093,matrix_boosting_secure unresponsive,-0.00262,0.06438,-0.12322,0.1268
+34,PSAVTMK,posttest,3 PTM vs. 5 PTM,633,0.5071,False,0.6125,0.3093,share_boosting_secure unresponsive,0.35875,0.01199,0.33577,0.38202
+34,PSAVTMK,posttest,3 PTM vs. 5 PTM,633,0.5071,False,0.6125,0.3093,matrix_boosting_responsive minus unresponsive,0.00709,0.08833,-0.16816,0.18392
+34,PSAVTMK,posttest,3 PTM vs. 5 PTM,633,0.5071,False,0.6125,0.3093,matrix_boosting_at-risk minus secure,0.08856,0.10139,-0.10941,0.2854
+34,PSAVTMK,posttest,3 PTM vs. 5 PTM,633,0.5071,False,0.6125,0.3093,matrix_boosting_within at-risk: responsive minus unresponsive,0.07011,0.10018,-0.11373,0.27255
+34,PSAVTMK,posttest,3 PTM vs. 5 PTM,633,0.5071,False,0.6125,0.3093,matrix_boosting_secure responsive minus at-risk unresponsive,-0.1365,0.15062,-0.43938,0.16083
+34,PSAVTMK,posttest,3 PTM vs. 5 PTM,633,0.5071,False,0.6125,0.3093,matrix_linear_at-risk responsive,-0.05444,0.06504,-0.1777,0.07259
+34,PSAVTMK,posttest,3 PTM vs. 5 PTM,633,0.5071,False,0.6125,0.3093,share_linear_at-risk responsive,0.30317,0.01114,0.28149,0.3263
+34,PSAVTMK,posttest,3 PTM vs. 5 PTM,633,0.5071,False,0.6125,0.3093,matrix_linear_at-risk unresponsive,-0.01451,0.07964,-0.16984,0.15024
+34,PSAVTMK,posttest,3 PTM vs. 5 PTM,633,0.5071,False,0.6125,0.3093,share_linear_at-risk unresponsive,0.19604,0.00896,0.17866,0.21428
+34,PSAVTMK,posttest,3 PTM vs. 5 PTM,633,0.5071,False,0.6125,0.3093,matrix_linear_secure responsive,0.0953,0.08649,-0.07301,0.26113
+34,PSAVTMK,posttest,3 PTM vs. 5 PTM,633,0.5071,False,0.6125,0.3093,share_linear_secure responsive,0.19604,0.0086,0.1788,0.21256
+34,PSAVTMK,posttest,3 PTM vs. 5 PTM,633,0.5071,False,0.6125,0.3093,matrix_linear_secure unresponsive,0.00436,0.0725,-0.12817,0.15184
+34,PSAVTMK,posttest,3 PTM vs. 5 PTM,633,0.5071,False,0.6125,0.3093,share_linear_secure unresponsive,0.30475,0.01167,0.28307,0.32774
+34,PSAVTMK,posttest,3 PTM vs. 5 PTM,633,0.5071,False,0.6125,0.3093,matrix_linear_responsive minus unresponsive,0.00709,0.08833,-0.16816,0.18392
+34,PSAVTMK,posttest,3 PTM vs. 5 PTM,633,0.5071,False,0.6125,0.3093,matrix_linear_at-risk minus secure,-0.076,0.10166,-0.28127,0.11565
+34,PSAVTMK,posttest,3 PTM vs. 5 PTM,633,0.5071,False,0.6125,0.3093,matrix_linear_within at-risk: responsive minus unresponsive,-0.03993,0.10236,-0.23773,0.14875
+34,PSAVTMK,posttest,3 PTM vs. 5 PTM,633,0.5071,False,0.6125,0.3093,matrix_linear_secure responsive minus at-risk unresponsive,0.10981,0.14279,-0.17775,0.39049
+35,PSAVTMK,posttest,4 PTM vs. 5 PTM,629,0.5103,False,0.6398,0.3359,matrix_boosting_at-risk responsive,0.14865,0.06658,0.02092,0.28312
+35,PSAVTMK,posttest,4 PTM vs. 5 PTM,629,0.5103,False,0.6398,0.3359,share_boosting_at-risk responsive,0.36479,0.01298,0.33993,0.39038
+35,PSAVTMK,posttest,4 PTM vs. 5 PTM,629,0.5103,False,0.6398,0.3359,matrix_boosting_at-risk unresponsive,0.10926,0.09478,-0.09049,0.289
+35,PSAVTMK,posttest,4 PTM vs. 5 PTM,629,0.5103,False,0.6398,0.3359,share_boosting_at-risk unresponsive,0.13441,0.00731,0.12053,0.14916
+35,PSAVTMK,posttest,4 PTM vs. 5 PTM,629,0.5103,False,0.6398,0.3359,matrix_boosting_secure responsive,-0.04109,0.10163,-0.24208,0.15482
+35,PSAVTMK,posttest,4 PTM vs. 5 PTM,629,0.5103,False,0.6398,0.3359,share_boosting_secure responsive,0.13441,0.00695,0.1214,0.14771
+35,PSAVTMK,posttest,4 PTM vs. 5 PTM,629,0.5103,False,0.6398,0.3359,matrix_boosting_secure unresponsive,-0.17255,0.06786,-0.30789,-0.03762
+35,PSAVTMK,posttest,4 PTM vs. 5 PTM,629,0.5103,False,0.6398,0.3359,share_boosting_secure unresponsive,0.36638,0.01251,0.34152,0.3911
+35,PSAVTMK,posttest,4 PTM vs. 5 PTM,629,0.5103,False,0.6398,0.3359,matrix_boosting_responsive minus unresponsive,0.19457,0.09532,-0.00063,0.37741
+35,PSAVTMK,posttest,4 PTM vs. 5 PTM,629,0.5103,False,0.6398,0.3359,matrix_boosting_at-risk minus secure,0.27486,0.11133,0.05262,0.48398
+35,PSAVTMK,posttest,4 PTM vs. 5 PTM,629,0.5103,False,0.6398,0.3359,matrix_boosting_within at-risk: responsive minus unresponsive,0.03939,0.11231,-0.17609,0.26123
+35,PSAVTMK,posttest,4 PTM vs. 5 PTM,629,0.5103,False,0.6398,0.3359,matrix_boosting_secure responsive minus at-risk unresponsive,-0.15035,0.1628,-0.45388,0.16934
+35,PSAVTMK,posttest,4 PTM vs. 5 PTM,629,0.5103,False,0.6398,0.3359,matrix_linear_at-risk responsive,0.14055,0.06886,0.00626,0.27948
+35,PSAVTMK,posttest,4 PTM vs. 5 PTM,629,0.5103,False,0.6398,0.3359,share_linear_at-risk responsive,0.31059,0.01145,0.28848,0.33343
+35,PSAVTMK,posttest,4 PTM vs. 5 PTM,629,0.5103,False,0.6398,0.3359,matrix_linear_at-risk unresponsive,-0.03523,0.08279,-0.20183,0.12563
+35,PSAVTMK,posttest,4 PTM vs. 5 PTM,629,0.5103,False,0.6398,0.3359,share_linear_at-risk unresponsive,0.18861,0.00924,0.17097,0.20639
+35,PSAVTMK,posttest,4 PTM vs. 5 PTM,629,0.5103,False,0.6398,0.3359,matrix_linear_secure responsive,0.02831,0.08537,-0.12848,0.20267
+35,PSAVTMK,posttest,4 PTM vs. 5 PTM,629,0.5103,False,0.6398,0.3359,share_linear_secure responsive,0.18861,0.00857,0.17185,0.20538
+35,PSAVTMK,posttest,4 PTM vs. 5 PTM,629,0.5103,False,0.6398,0.3359,matrix_linear_secure unresponsive,-0.13325,0.07574,-0.27649,0.02287
+35,PSAVTMK,posttest,4 PTM vs. 5 PTM,629,0.5103,False,0.6398,0.3359,share_linear_secure unresponsive,0.31218,0.01163,0.28905,0.33502
+35,PSAVTMK,posttest,4 PTM vs. 5 PTM,629,0.5103,False,0.6398,0.3359,matrix_linear_responsive minus unresponsive,0.19457,0.09532,-0.00063,0.37741
+35,PSAVTMK,posttest,4 PTM vs. 5 PTM,629,0.5103,False,0.6398,0.3359,matrix_linear_at-risk minus secure,0.1442,0.10326,-0.07322,0.33759
+35,PSAVTMK,posttest,4 PTM vs. 5 PTM,629,0.5103,False,0.6398,0.3359,matrix_linear_within at-risk: responsive minus unresponsive,0.17578,0.10929,-0.03797,0.39445
+35,PSAVTMK,posttest,4 PTM vs. 5 PTM,629,0.5103,False,0.6398,0.3359,matrix_linear_secure responsive minus at-risk unresponsive,0.06354,0.14217,-0.1984,0.34507
+36,PSAWHF4,problems to mastery,No Choice vs. Choice,1148,0.4817,False,0.5077,0.1578,matrix_boosting_at-risk responsive,0.03233,0.04771,-0.0647,0.12589
+36,PSAWHF4,problems to mastery,No Choice vs. Choice,1148,0.4817,False,0.5077,0.1578,share_boosting_at-risk responsive,0.34305,0.00811,0.32609,0.35921
+36,PSAWHF4,problems to mastery,No Choice vs. Choice,1148,0.4817,False,0.5077,0.1578,matrix_boosting_at-risk unresponsive,-0.06209,0.0698,-0.19825,0.08031
+36,PSAWHF4,problems to mastery,No Choice vs. Choice,1148,0.4817,False,0.5077,0.1578,share_boosting_at-risk unresponsive,0.15679,0.00573,0.14618,0.16884
+36,PSAWHF4,problems to mastery,No Choice vs. Choice,1148,0.4817,False,0.5077,0.1578,matrix_boosting_secure responsive,-0.08368,0.07864,-0.24315,0.07046
+36,PSAWHF4,problems to mastery,No Choice vs. Choice,1148,0.4817,False,0.5077,0.1578,share_boosting_secure responsive,0.15695,0.00619,0.1446,0.1686
+36,PSAWHF4,problems to mastery,No Choice vs. Choice,1148,0.4817,False,0.5077,0.1578,matrix_boosting_secure unresponsive,0.03393,0.04799,-0.05365,0.12721
+36,PSAWHF4,problems to mastery,No Choice vs. Choice,1148,0.4817,False,0.5077,0.1578,share_boosting_secure unresponsive,0.34321,0.0081,0.32784,0.35873
+36,PSAWHF4,problems to mastery,No Choice vs. Choice,1148,0.4817,False,0.5077,0.1578,matrix_boosting_responsive minus unresponsive,-0.00851,0.06537,-0.13761,0.11367
+36,PSAWHF4,problems to mastery,No Choice vs. Choice,1148,0.4817,False,0.5077,0.1578,matrix_boosting_at-risk minus secure,0.00517,0.08237,-0.17216,0.15979
+36,PSAWHF4,problems to mastery,No Choice vs. Choice,1148,0.4817,False,0.5077,0.1578,matrix_boosting_within at-risk: responsive minus unresponsive,0.09441,0.08033,-0.0687,0.24806
+36,PSAWHF4,problems to mastery,No Choice vs. Choice,1148,0.4817,False,0.5077,0.1578,matrix_boosting_secure responsive minus at-risk unresponsive,-0.02159,0.13107,-0.28176,0.24226
+36,PSAWHF4,problems to mastery,No Choice vs. Choice,1148,0.4817,False,0.5077,0.1578,matrix_linear_at-risk responsive,0.01496,0.05765,-0.10299,0.12366
+36,PSAWHF4,problems to mastery,No Choice vs. Choice,1148,0.4817,False,0.5077,0.1578,share_linear_at-risk responsive,0.27534,0.00792,0.25918,0.28983
+36,PSAWHF4,problems to mastery,No Choice vs. Choice,1148,0.4817,False,0.5077,0.1578,matrix_linear_at-risk unresponsive,-0.06558,0.06387,-0.18639,0.06804
+36,PSAWHF4,problems to mastery,No Choice vs. Choice,1148,0.4817,False,0.5077,0.1578,share_linear_at-risk unresponsive,0.22458,0.00772,0.20874,0.23923
+36,PSAWHF4,problems to mastery,No Choice vs. Choice,1148,0.4817,False,0.5077,0.1578,matrix_linear_secure responsive,-0.02601,0.06553,-0.15767,0.09642
+36,PSAWHF4,problems to mastery,No Choice vs. Choice,1148,0.4817,False,0.5077,0.1578,share_linear_secure responsive,0.22466,0.00765,0.20953,0.23916
+36,PSAWHF4,problems to mastery,No Choice vs. Choice,1148,0.4817,False,0.5077,0.1578,matrix_linear_secure unresponsive,0.06007,0.05956,-0.05653,0.17735
+36,PSAWHF4,problems to mastery,No Choice vs. Choice,1148,0.4817,False,0.5077,0.1578,share_linear_secure unresponsive,0.27542,0.00789,0.26085,0.29166
+36,PSAWHF4,problems to mastery,No Choice vs. Choice,1148,0.4817,False,0.5077,0.1578,matrix_linear_responsive minus unresponsive,-0.00851,0.06537,-0.13761,0.11367
+36,PSAWHF4,problems to mastery,No Choice vs. Choice,1148,0.4817,False,0.5077,0.1578,matrix_linear_at-risk minus secure,-0.04243,0.08833,-0.20403,0.13475
+36,PSAWHF4,problems to mastery,No Choice vs. Choice,1148,0.4817,False,0.5077,0.1578,matrix_linear_within at-risk: responsive minus unresponsive,0.08054,0.08337,-0.08984,0.24619
+36,PSAWHF4,problems to mastery,No Choice vs. Choice,1148,0.4817,False,0.5077,0.1578,matrix_linear_secure responsive minus at-risk unresponsive,0.03958,0.11386,-0.18583,0.25244
+37,PSAWU6Z,problems to mastery,Non-Motivational vs. Motivational,956,0.6433,False,0.4962,0.2951,matrix_boosting_at-risk responsive,0.11393,0.0595,-0.00807,0.22396
+37,PSAWU6Z,problems to mastery,Non-Motivational vs. Motivational,956,0.6433,False,0.4962,0.2951,share_boosting_at-risk responsive,0.33416,0.0102,0.31513,0.35442
+37,PSAWU6Z,problems to mastery,Non-Motivational vs. Motivational,956,0.6433,False,0.4962,0.2951,matrix_boosting_at-risk unresponsive,-0.06252,0.0773,-0.21126,0.0747
+37,PSAWU6Z,problems to mastery,Non-Motivational vs. Motivational,956,0.6433,False,0.4962,0.2951,share_boosting_at-risk unresponsive,0.16575,0.00774,0.15091,0.18173
+37,PSAWU6Z,problems to mastery,Non-Motivational vs. Motivational,956,0.6433,False,0.4962,0.2951,matrix_boosting_secure responsive,0.01567,0.10076,-0.16293,0.21526
+37,PSAWU6Z,problems to mastery,Non-Motivational vs. Motivational,956,0.6433,False,0.4962,0.2951,share_boosting_secure responsive,0.16565,0.008,0.14948,0.18135
+37,PSAWU6Z,problems to mastery,Non-Motivational vs. Motivational,956,0.6433,False,0.4962,0.2951,matrix_boosting_secure unresponsive,-0.09033,0.05835,-0.2005,0.02216
+37,PSAWU6Z,problems to mastery,Non-Motivational vs. Motivational,956,0.6433,False,0.4962,0.2951,share_boosting_secure unresponsive,0.33444,0.01046,0.31247,0.35432
+37,PSAWU6Z,problems to mastery,Non-Motivational vs. Motivational,956,0.6433,False,0.4962,0.2951,matrix_boosting_responsive minus unresponsive,0.16056,0.07641,0.00051,0.30751
+37,PSAWU6Z,problems to mastery,Non-Motivational vs. Motivational,956,0.6433,False,0.4962,0.2951,matrix_boosting_at-risk minus secure,0.1099,0.09837,-0.08843,0.29128
+37,PSAWU6Z,problems to mastery,Non-Motivational vs. Motivational,956,0.6433,False,0.4962,0.2951,matrix_boosting_within at-risk: responsive minus unresponsive,0.17645,0.0931,-0.01092,0.35726
+37,PSAWU6Z,problems to mastery,Non-Motivational vs. Motivational,956,0.6433,False,0.4962,0.2951,matrix_boosting_secure responsive minus at-risk unresponsive,0.07818,0.15185,-0.18997,0.37149
+37,PSAWU6Z,problems to mastery,Non-Motivational vs. Motivational,956,0.6433,False,0.4962,0.2951,matrix_linear_at-risk responsive,0.16154,0.06371,0.0306,0.28683
+37,PSAWU6Z,problems to mastery,Non-Motivational vs. Motivational,956,0.6433,False,0.4962,0.2951,share_linear_at-risk responsive,0.30316,0.01013,0.28461,0.32428
+37,PSAWU6Z,problems to mastery,Non-Motivational vs. Motivational,956,0.6433,False,0.4962,0.2951,matrix_linear_at-risk unresponsive,-0.01365,0.06925,-0.15049,0.1134
+37,PSAWU6Z,problems to mastery,Non-Motivational vs. Motivational,956,0.6433,False,0.4962,0.2951,share_linear_at-risk unresponsive,0.19684,0.00792,0.18134,0.2132
+37,PSAWU6Z,problems to mastery,Non-Motivational vs. Motivational,956,0.6433,False,0.4962,0.2951,matrix_linear_secure responsive,-0.04128,0.08319,-0.19473,0.12872
+37,PSAWU6Z,problems to mastery,Non-Motivational vs. Motivational,956,0.6433,False,0.4962,0.2951,share_linear_secure responsive,0.19665,0.00862,0.17982,0.2131
+37,PSAWU6Z,problems to mastery,Non-Motivational vs. Motivational,956,0.6433,False,0.4962,0.2951,matrix_linear_secure unresponsive,-0.12333,0.06522,-0.25462,0.00694
+37,PSAWU6Z,problems to mastery,Non-Motivational vs. Motivational,956,0.6433,False,0.4962,0.2951,share_linear_secure unresponsive,0.30335,0.01032,0.28337,0.32304
+37,PSAWU6Z,problems to mastery,Non-Motivational vs. Motivational,956,0.6433,False,0.4962,0.2951,matrix_linear_responsive minus unresponsive,0.16056,0.07641,0.00051,0.30751
+37,PSAWU6Z,problems to mastery,Non-Motivational vs. Motivational,956,0.6433,False,0.4962,0.2951,matrix_linear_at-risk minus secure,0.18344,0.09768,-0.00716,0.37631
+37,PSAWU6Z,problems to mastery,Non-Motivational vs. Motivational,956,0.6433,False,0.4962,0.2951,matrix_linear_within at-risk: responsive minus unresponsive,0.1752,0.09041,-0.00708,0.34664
+37,PSAWU6Z,problems to mastery,Non-Motivational vs. Motivational,956,0.6433,False,0.4962,0.2951,matrix_linear_secure responsive minus at-risk unresponsive,-0.02763,0.12948,-0.25704,0.23626

@@ -1,0 +1,1065 @@
+pair_id,experiment,measure,pair,n,treated,support,rho_risk_response,rho_white_response,statistic,estimate,se,ci_low,ci_high
+0,PSA25TA,posttest,No Emotion vs. Emotion,841,0.7586,False,0.3562,0.0911,gain_risk_a_10,-0.08741,0.12328,-0.31553,0.15995
+0,PSA25TA,posttest,No Emotion vs. Emotion,841,0.7586,False,0.3562,0.0911,gain_risk_a_20,-0.08375,0.09921,-0.27442,0.11237
+0,PSA25TA,posttest,No Emotion vs. Emotion,841,0.7586,False,0.3562,0.0911,gain_risk_a_30,-0.03236,0.08213,-0.1992,0.12266
+0,PSA25TA,posttest,No Emotion vs. Emotion,841,0.7586,False,0.3562,0.0911,autoc_risk_a,-0.01111,0.05511,-0.12056,0.09531
+0,PSA25TA,posttest,No Emotion vs. Emotion,841,0.7586,False,0.3562,0.0911,gain_risk_b_10,-0.13972,0.17289,-0.47274,0.2129
+0,PSA25TA,posttest,No Emotion vs. Emotion,841,0.7586,False,0.3562,0.0911,gain_risk_b_20,-0.12008,0.11421,-0.32963,0.11535
+0,PSA25TA,posttest,No Emotion vs. Emotion,841,0.7586,False,0.3562,0.0911,gain_risk_b_30,-0.06984,0.09043,-0.23663,0.11318
+0,PSA25TA,posttest,No Emotion vs. Emotion,841,0.7586,False,0.3562,0.0911,autoc_risk_b,-0.04644,0.06694,-0.16792,0.09305
+0,PSA25TA,posttest,No Emotion vs. Emotion,841,0.7586,False,0.3562,0.0911,gain_risk_a_white_10,-0.18761,0.16182,-0.51022,0.14341
+0,PSA25TA,posttest,No Emotion vs. Emotion,841,0.7586,False,0.3562,0.0911,gain_risk_a_white_20,-0.0943,0.10447,-0.30047,0.10888
+0,PSA25TA,posttest,No Emotion vs. Emotion,841,0.7586,False,0.3562,0.0911,gain_risk_a_white_30,-0.08433,0.07733,-0.22596,0.0832
+0,PSA25TA,posttest,No Emotion vs. Emotion,841,0.7586,False,0.3562,0.0911,autoc_risk_a_white,-0.05536,0.0591,-0.16702,0.06273
+0,PSA25TA,posttest,No Emotion vs. Emotion,841,0.7586,False,0.3562,0.0911,gain_response_10,-0.18671,0.11532,-0.38804,0.05668
+0,PSA25TA,posttest,No Emotion vs. Emotion,841,0.7586,False,0.3562,0.0911,gain_response_20,-0.10935,0.08249,-0.28207,0.04275
+0,PSA25TA,posttest,No Emotion vs. Emotion,841,0.7586,False,0.3562,0.0911,gain_response_30,-0.12456,0.06379,-0.25332,-0.0023
+0,PSA25TA,posttest,No Emotion vs. Emotion,841,0.7586,False,0.3562,0.0911,autoc_response,-0.07949,0.04804,-0.17692,0.01172
+0,PSA25TA,posttest,No Emotion vs. Emotion,841,0.7586,False,0.3562,0.0911,gain_response_minus_risk_a_10,-0.0993,0.1606,-0.37671,0.22588
+0,PSA25TA,posttest,No Emotion vs. Emotion,841,0.7586,False,0.3562,0.0911,gain_risk_b_minus_risk_a_10,-0.05231,0.16432,-0.36727,0.28732
+0,PSA25TA,posttest,No Emotion vs. Emotion,841,0.7586,False,0.3562,0.0911,gain_risk_a_white_minus_risk_a_10,-0.10021,0.14638,-0.39211,0.17095
+0,PSA25TA,posttest,No Emotion vs. Emotion,841,0.7586,False,0.3562,0.0911,gain_response_minus_risk_a_20,-0.0256,0.12094,-0.26914,0.19775
+0,PSA25TA,posttest,No Emotion vs. Emotion,841,0.7586,False,0.3562,0.0911,gain_risk_b_minus_risk_a_20,-0.03633,0.09624,-0.21535,0.15181
+0,PSA25TA,posttest,No Emotion vs. Emotion,841,0.7586,False,0.3562,0.0911,gain_risk_a_white_minus_risk_a_20,-0.01056,0.09105,-0.19357,0.15942
+0,PSA25TA,posttest,No Emotion vs. Emotion,841,0.7586,False,0.3562,0.0911,gain_response_minus_risk_a_30,-0.0922,0.09667,-0.2792,0.11126
+0,PSA25TA,posttest,No Emotion vs. Emotion,841,0.7586,False,0.3562,0.0911,gain_risk_b_minus_risk_a_30,-0.03748,0.07105,-0.15896,0.11212
+0,PSA25TA,posttest,No Emotion vs. Emotion,841,0.7586,False,0.3562,0.0911,gain_risk_a_white_minus_risk_a_30,-0.05197,0.06592,-0.1626,0.09281
+0,PSA25TA,posttest,No Emotion vs. Emotion,841,0.7586,False,0.3562,0.0911,autoc_response_minus_risk_a,-0.06838,0.06746,-0.19734,0.06067
+0,PSA25TA,posttest,No Emotion vs. Emotion,841,0.7586,False,0.3562,0.0911,autoc_risk_b_minus_risk_a,-0.03533,0.05325,-0.13057,0.07926
+0,PSA25TA,posttest,No Emotion vs. Emotion,841,0.7586,False,0.3562,0.0911,autoc_risk_a_white_minus_risk_a,-0.04425,0.048,-0.13464,0.04895
+1,PSA2KMP,posttest,Non-Adaptive vs. Adaptive,1982,0.4763,True,0.4166,0.1157,gain_risk_a_10,-0.11704,0.07074,-0.24859,0.02346
+1,PSA2KMP,posttest,Non-Adaptive vs. Adaptive,1982,0.4763,True,0.4166,0.1157,gain_risk_a_20,-0.08429,0.05476,-0.19263,0.02234
+1,PSA2KMP,posttest,Non-Adaptive vs. Adaptive,1982,0.4763,True,0.4166,0.1157,gain_risk_a_30,-0.06383,0.04472,-0.14418,0.02922
+1,PSA2KMP,posttest,Non-Adaptive vs. Adaptive,1982,0.4763,True,0.4166,0.1157,autoc_risk_a,-0.04547,0.03146,-0.10745,0.01844
+1,PSA2KMP,posttest,Non-Adaptive vs. Adaptive,1982,0.4763,True,0.4166,0.1157,gain_risk_b_10,-0.07495,0.06888,-0.20615,0.0583
+1,PSA2KMP,posttest,Non-Adaptive vs. Adaptive,1982,0.4763,True,0.4166,0.1157,gain_risk_b_20,-0.05301,0.05707,-0.17621,0.05067
+1,PSA2KMP,posttest,Non-Adaptive vs. Adaptive,1982,0.4763,True,0.4166,0.1157,gain_risk_b_30,-0.04365,0.04699,-0.14036,0.04274
+1,PSA2KMP,posttest,Non-Adaptive vs. Adaptive,1982,0.4763,True,0.4166,0.1157,autoc_risk_b,-0.04463,0.03154,-0.10776,0.01757
+1,PSA2KMP,posttest,Non-Adaptive vs. Adaptive,1982,0.4763,True,0.4166,0.1157,gain_risk_a_white_10,-0.07431,0.08094,-0.22692,0.08003
+1,PSA2KMP,posttest,Non-Adaptive vs. Adaptive,1982,0.4763,True,0.4166,0.1157,gain_risk_a_white_20,-0.06166,0.05848,-0.17941,0.04572
+1,PSA2KMP,posttest,Non-Adaptive vs. Adaptive,1982,0.4763,True,0.4166,0.1157,gain_risk_a_white_30,-0.0642,0.04802,-0.16023,0.03254
+1,PSA2KMP,posttest,Non-Adaptive vs. Adaptive,1982,0.4763,True,0.4166,0.1157,autoc_risk_a_white,-0.0417,0.03328,-0.1081,0.02294
+1,PSA2KMP,posttest,Non-Adaptive vs. Adaptive,1982,0.4763,True,0.4166,0.1157,gain_response_10,0.01268,0.06827,-0.12602,0.14154
+1,PSA2KMP,posttest,Non-Adaptive vs. Adaptive,1982,0.4763,True,0.4166,0.1157,gain_response_20,-0.03581,0.04663,-0.12721,0.05371
+1,PSA2KMP,posttest,Non-Adaptive vs. Adaptive,1982,0.4763,True,0.4166,0.1157,gain_response_30,-0.03092,0.03781,-0.09947,0.04609
+1,PSA2KMP,posttest,Non-Adaptive vs. Adaptive,1982,0.4763,True,0.4166,0.1157,autoc_response,-0.01113,0.02751,-0.06452,0.04156
+1,PSA2KMP,posttest,Non-Adaptive vs. Adaptive,1982,0.4763,True,0.4166,0.1157,gain_response_minus_risk_a_10,0.12971,0.0962,-0.06879,0.31414
+1,PSA2KMP,posttest,Non-Adaptive vs. Adaptive,1982,0.4763,True,0.4166,0.1157,gain_risk_b_minus_risk_a_10,0.04208,0.04916,-0.05531,0.1335
+1,PSA2KMP,posttest,Non-Adaptive vs. Adaptive,1982,0.4763,True,0.4166,0.1157,gain_risk_a_white_minus_risk_a_10,0.04272,0.06647,-0.08525,0.1621
+1,PSA2KMP,posttest,Non-Adaptive vs. Adaptive,1982,0.4763,True,0.4166,0.1157,gain_response_minus_risk_a_20,0.04848,0.06761,-0.08643,0.17907
+1,PSA2KMP,posttest,Non-Adaptive vs. Adaptive,1982,0.4763,True,0.4166,0.1157,gain_risk_b_minus_risk_a_20,0.03128,0.03704,-0.04392,0.10049
+1,PSA2KMP,posttest,Non-Adaptive vs. Adaptive,1982,0.4763,True,0.4166,0.1157,gain_risk_a_white_minus_risk_a_20,0.02263,0.04689,-0.07206,0.10629
+1,PSA2KMP,posttest,Non-Adaptive vs. Adaptive,1982,0.4763,True,0.4166,0.1157,gain_response_minus_risk_a_30,0.03291,0.05335,-0.07459,0.13522
+1,PSA2KMP,posttest,Non-Adaptive vs. Adaptive,1982,0.4763,True,0.4166,0.1157,gain_risk_b_minus_risk_a_30,0.02018,0.02725,-0.03949,0.0678
+1,PSA2KMP,posttest,Non-Adaptive vs. Adaptive,1982,0.4763,True,0.4166,0.1157,gain_risk_a_white_minus_risk_a_30,-0.00037,0.03783,-0.07897,0.06681
+1,PSA2KMP,posttest,Non-Adaptive vs. Adaptive,1982,0.4763,True,0.4166,0.1157,autoc_response_minus_risk_a,0.03433,0.0382,-0.04381,0.11075
+1,PSA2KMP,posttest,Non-Adaptive vs. Adaptive,1982,0.4763,True,0.4166,0.1157,autoc_risk_b_minus_risk_a,0.00084,0.01523,-0.02886,0.02916
+1,PSA2KMP,posttest,Non-Adaptive vs. Adaptive,1982,0.4763,True,0.4166,0.1157,autoc_risk_a_white_minus_risk_a,0.00376,0.02317,-0.04261,0.04692
+2,PSA2KNM,posttest,Non-Motivational vs. Motivational,1433,0.6615,False,0.4327,0.1156,gain_risk_a_10,-0.05435,0.06921,-0.17983,0.08291
+2,PSA2KNM,posttest,Non-Motivational vs. Motivational,1433,0.6615,False,0.4327,0.1156,gain_risk_a_20,-0.02645,0.05669,-0.13032,0.08946
+2,PSA2KNM,posttest,Non-Motivational vs. Motivational,1433,0.6615,False,0.4327,0.1156,gain_risk_a_30,-0.03092,0.04945,-0.12634,0.06297
+2,PSA2KNM,posttest,Non-Motivational vs. Motivational,1433,0.6615,False,0.4327,0.1156,autoc_risk_a,-0.02311,0.03607,-0.09036,0.04712
+2,PSA2KNM,posttest,Non-Motivational vs. Motivational,1433,0.6615,False,0.4327,0.1156,gain_risk_b_10,-0.01839,0.07096,-0.16522,0.11129
+2,PSA2KNM,posttest,Non-Motivational vs. Motivational,1433,0.6615,False,0.4327,0.1156,gain_risk_b_20,-0.02825,0.05826,-0.13816,0.08807
+2,PSA2KNM,posttest,Non-Motivational vs. Motivational,1433,0.6615,False,0.4327,0.1156,gain_risk_b_30,-0.05322,0.05192,-0.15154,0.04719
+2,PSA2KNM,posttest,Non-Motivational vs. Motivational,1433,0.6615,False,0.4327,0.1156,autoc_risk_b,-0.02656,0.03666,-0.09686,0.04509
+2,PSA2KNM,posttest,Non-Motivational vs. Motivational,1433,0.6615,False,0.4327,0.1156,gain_risk_a_white_10,0.00935,0.07174,-0.13905,0.1497
+2,PSA2KNM,posttest,Non-Motivational vs. Motivational,1433,0.6615,False,0.4327,0.1156,gain_risk_a_white_20,-0.03161,0.06102,-0.15066,0.08651
+2,PSA2KNM,posttest,Non-Motivational vs. Motivational,1433,0.6615,False,0.4327,0.1156,gain_risk_a_white_30,-0.06051,0.05423,-0.1658,0.04807
+2,PSA2KNM,posttest,Non-Motivational vs. Motivational,1433,0.6615,False,0.4327,0.1156,autoc_risk_a_white,-0.03288,0.03515,-0.09945,0.04068
+2,PSA2KNM,posttest,Non-Motivational vs. Motivational,1433,0.6615,False,0.4327,0.1156,gain_response_10,0.07373,0.11063,-0.1606,0.26274
+2,PSA2KNM,posttest,Non-Motivational vs. Motivational,1433,0.6615,False,0.4327,0.1156,gain_response_20,0.01271,0.06595,-0.10848,0.14774
+2,PSA2KNM,posttest,Non-Motivational vs. Motivational,1433,0.6615,False,0.4327,0.1156,gain_response_30,0.01404,0.04877,-0.07746,0.11189
+2,PSA2KNM,posttest,Non-Motivational vs. Motivational,1433,0.6615,False,0.4327,0.1156,autoc_response,0.02065,0.04091,-0.06062,0.09624
+2,PSA2KNM,posttest,Non-Motivational vs. Motivational,1433,0.6615,False,0.4327,0.1156,gain_response_minus_risk_a_10,0.12808,0.12848,-0.13742,0.35896
+2,PSA2KNM,posttest,Non-Motivational vs. Motivational,1433,0.6615,False,0.4327,0.1156,gain_risk_b_minus_risk_a_10,0.03596,0.06268,-0.093,0.16044
+2,PSA2KNM,posttest,Non-Motivational vs. Motivational,1433,0.6615,False,0.4327,0.1156,gain_risk_a_white_minus_risk_a_10,0.0637,0.07386,-0.09369,0.19179
+2,PSA2KNM,posttest,Non-Motivational vs. Motivational,1433,0.6615,False,0.4327,0.1156,gain_response_minus_risk_a_20,0.03915,0.08324,-0.11186,0.20383
+2,PSA2KNM,posttest,Non-Motivational vs. Motivational,1433,0.6615,False,0.4327,0.1156,gain_risk_b_minus_risk_a_20,-0.0018,0.04167,-0.07962,0.08469
+2,PSA2KNM,posttest,Non-Motivational vs. Motivational,1433,0.6615,False,0.4327,0.1156,gain_risk_a_white_minus_risk_a_20,-0.00516,0.05283,-0.10909,0.09223
+2,PSA2KNM,posttest,Non-Motivational vs. Motivational,1433,0.6615,False,0.4327,0.1156,gain_response_minus_risk_a_30,0.04495,0.06524,-0.06641,0.16994
+2,PSA2KNM,posttest,Non-Motivational vs. Motivational,1433,0.6615,False,0.4327,0.1156,gain_risk_b_minus_risk_a_30,-0.02231,0.03717,-0.09426,0.05079
+2,PSA2KNM,posttest,Non-Motivational vs. Motivational,1433,0.6615,False,0.4327,0.1156,gain_risk_a_white_minus_risk_a_30,-0.0296,0.04389,-0.10938,0.06232
+2,PSA2KNM,posttest,Non-Motivational vs. Motivational,1433,0.6615,False,0.4327,0.1156,autoc_response_minus_risk_a,0.04376,0.05125,-0.05699,0.13503
+2,PSA2KNM,posttest,Non-Motivational vs. Motivational,1433,0.6615,False,0.4327,0.1156,autoc_risk_b_minus_risk_a,-0.00344,0.02292,-0.04567,0.04292
+2,PSA2KNM,posttest,Non-Motivational vs. Motivational,1433,0.6615,False,0.4327,0.1156,autoc_risk_a_white_minus_risk_a,-0.00977,0.02743,-0.05939,0.0449
+3,PSA2KNR,posttest,Non-Motivational vs. Motivational,2033,0.486,False,0.4474,0.2338,gain_risk_a_10,0.10208,0.07823,-0.05562,0.24777
+3,PSA2KNR,posttest,Non-Motivational vs. Motivational,2033,0.486,False,0.4474,0.2338,gain_risk_a_20,0.10015,0.05851,-0.02184,0.21485
+3,PSA2KNR,posttest,Non-Motivational vs. Motivational,2033,0.486,False,0.4474,0.2338,gain_risk_a_30,0.08879,0.04794,-0.00356,0.18382
+3,PSA2KNR,posttest,Non-Motivational vs. Motivational,2033,0.486,False,0.4474,0.2338,autoc_risk_a,0.06456,0.03246,-0.00091,0.1301
+3,PSA2KNR,posttest,Non-Motivational vs. Motivational,2033,0.486,False,0.4474,0.2338,gain_risk_b_10,0.09733,0.07277,-0.0489,0.23329
+3,PSA2KNR,posttest,Non-Motivational vs. Motivational,2033,0.486,False,0.4474,0.2338,gain_risk_b_20,0.09393,0.05966,-0.01944,0.21526
+3,PSA2KNR,posttest,Non-Motivational vs. Motivational,2033,0.486,False,0.4474,0.2338,gain_risk_b_30,0.08881,0.04999,-0.01028,0.18671
+3,PSA2KNR,posttest,Non-Motivational vs. Motivational,2033,0.486,False,0.4474,0.2338,autoc_risk_b,0.04087,0.03244,-0.02461,0.10723
+3,PSA2KNR,posttest,Non-Motivational vs. Motivational,2033,0.486,False,0.4474,0.2338,gain_risk_a_white_10,0.13731,0.08286,-0.03794,0.29529
+3,PSA2KNR,posttest,Non-Motivational vs. Motivational,2033,0.486,False,0.4474,0.2338,gain_risk_a_white_20,0.10139,0.06222,-0.02053,0.21773
+3,PSA2KNR,posttest,Non-Motivational vs. Motivational,2033,0.486,False,0.4474,0.2338,gain_risk_a_white_30,0.08739,0.05186,-0.01982,0.18601
+3,PSA2KNR,posttest,Non-Motivational vs. Motivational,2033,0.486,False,0.4474,0.2338,autoc_risk_a_white,0.06249,0.03223,-0.00047,0.12404
+3,PSA2KNR,posttest,Non-Motivational vs. Motivational,2033,0.486,False,0.4474,0.2338,gain_response_10,0.14931,0.07211,0.01265,0.29243
+3,PSA2KNR,posttest,Non-Motivational vs. Motivational,2033,0.486,False,0.4474,0.2338,gain_response_20,0.13641,0.0507,0.0332,0.23326
+3,PSA2KNR,posttest,Non-Motivational vs. Motivational,2033,0.486,False,0.4474,0.2338,gain_response_30,0.09788,0.03804,0.01882,0.16817
+3,PSA2KNR,posttest,Non-Motivational vs. Motivational,2033,0.486,False,0.4474,0.2338,autoc_response,0.07672,0.02888,0.01868,0.13182
+3,PSA2KNR,posttest,Non-Motivational vs. Motivational,2033,0.486,False,0.4474,0.2338,gain_response_minus_risk_a_10,0.04723,0.09517,-0.12282,0.23824
+3,PSA2KNR,posttest,Non-Motivational vs. Motivational,2033,0.486,False,0.4474,0.2338,gain_risk_b_minus_risk_a_10,-0.00475,0.04561,-0.08929,0.08857
+3,PSA2KNR,posttest,Non-Motivational vs. Motivational,2033,0.486,False,0.4474,0.2338,gain_risk_a_white_minus_risk_a_10,0.03523,0.05685,-0.09021,0.13967
+3,PSA2KNR,posttest,Non-Motivational vs. Motivational,2033,0.486,False,0.4474,0.2338,gain_response_minus_risk_a_20,0.03626,0.06935,-0.10659,0.16832
+3,PSA2KNR,posttest,Non-Motivational vs. Motivational,2033,0.486,False,0.4474,0.2338,gain_risk_b_minus_risk_a_20,-0.00621,0.0301,-0.05526,0.06219
+3,PSA2KNR,posttest,Non-Motivational vs. Motivational,2033,0.486,False,0.4474,0.2338,gain_risk_a_white_minus_risk_a_20,0.00124,0.03931,-0.07591,0.08028
+3,PSA2KNR,posttest,Non-Motivational vs. Motivational,2033,0.486,False,0.4474,0.2338,gain_response_minus_risk_a_30,0.00909,0.05264,-0.09946,0.10551
+3,PSA2KNR,posttest,Non-Motivational vs. Motivational,2033,0.486,False,0.4474,0.2338,gain_risk_b_minus_risk_a_30,2e-05,0.02326,-0.04497,0.04548
+3,PSA2KNR,posttest,Non-Motivational vs. Motivational,2033,0.486,False,0.4474,0.2338,gain_risk_a_white_minus_risk_a_30,-0.0014,0.03116,-0.06592,0.05529
+3,PSA2KNR,posttest,Non-Motivational vs. Motivational,2033,0.486,False,0.4474,0.2338,autoc_response_minus_risk_a,0.01216,0.03515,-0.05859,0.07942
+3,PSA2KNR,posttest,Non-Motivational vs. Motivational,2033,0.486,False,0.4474,0.2338,autoc_risk_b_minus_risk_a,-0.02369,0.01343,-0.04943,0.0031
+3,PSA2KNR,posttest,Non-Motivational vs. Motivational,2033,0.486,False,0.4474,0.2338,autoc_risk_a_white_minus_risk_a,-0.00206,0.01594,-0.03388,0.02787
+4,PSA2KPV,posttest,Non-Adaptive vs. Adaptive,749,0.5421,True,0.4432,0.2505,gain_risk_a_10,0.03877,0.07845,-0.12376,0.18655
+4,PSA2KPV,posttest,Non-Adaptive vs. Adaptive,749,0.5421,True,0.4432,0.2505,gain_risk_a_20,0.03797,0.06908,-0.09307,0.18142
+4,PSA2KPV,posttest,Non-Adaptive vs. Adaptive,749,0.5421,True,0.4432,0.2505,gain_risk_a_30,0.03268,0.06243,-0.08103,0.16201
+4,PSA2KPV,posttest,Non-Adaptive vs. Adaptive,749,0.5421,True,0.4432,0.2505,autoc_risk_a,0.03494,0.04326,-0.04644,0.1229
+4,PSA2KPV,posttest,Non-Adaptive vs. Adaptive,749,0.5421,True,0.4432,0.2505,gain_risk_b_10,-0.00759,0.07196,-0.15179,0.13406
+4,PSA2KPV,posttest,Non-Adaptive vs. Adaptive,749,0.5421,True,0.4432,0.2505,gain_risk_b_20,0.00453,0.06783,-0.12954,0.1329
+4,PSA2KPV,posttest,Non-Adaptive vs. Adaptive,749,0.5421,True,0.4432,0.2505,gain_risk_b_30,0.03782,0.06215,-0.08515,0.16479
+4,PSA2KPV,posttest,Non-Adaptive vs. Adaptive,749,0.5421,True,0.4432,0.2505,autoc_risk_b,0.02821,0.04122,-0.05324,0.11451
+4,PSA2KPV,posttest,Non-Adaptive vs. Adaptive,749,0.5421,True,0.4432,0.2505,gain_risk_a_white_10,0.04462,0.08317,-0.11579,0.20175
+4,PSA2KPV,posttest,Non-Adaptive vs. Adaptive,749,0.5421,True,0.4432,0.2505,gain_risk_a_white_20,0.05539,0.08141,-0.0998,0.21464
+4,PSA2KPV,posttest,Non-Adaptive vs. Adaptive,749,0.5421,True,0.4432,0.2505,gain_risk_a_white_30,0.06573,0.07055,-0.08243,0.19541
+4,PSA2KPV,posttest,Non-Adaptive vs. Adaptive,749,0.5421,True,0.4432,0.2505,autoc_risk_a_white,0.04868,0.0456,-0.03922,0.13955
+4,PSA2KPV,posttest,Non-Adaptive vs. Adaptive,749,0.5421,True,0.4432,0.2505,gain_response_10,-0.08284,0.0981,-0.27755,0.11043
+4,PSA2KPV,posttest,Non-Adaptive vs. Adaptive,749,0.5421,True,0.4432,0.2505,gain_response_20,-0.06838,0.06604,-0.20608,0.04573
+4,PSA2KPV,posttest,Non-Adaptive vs. Adaptive,749,0.5421,True,0.4432,0.2505,gain_response_30,-0.08066,0.053,-0.17765,0.02665
+4,PSA2KPV,posttest,Non-Adaptive vs. Adaptive,749,0.5421,True,0.4432,0.2505,autoc_response,-0.0404,0.03929,-0.11811,0.03445
+4,PSA2KPV,posttest,Non-Adaptive vs. Adaptive,749,0.5421,True,0.4432,0.2505,gain_response_minus_risk_a_10,-0.12161,0.11597,-0.33838,0.12703
+4,PSA2KPV,posttest,Non-Adaptive vs. Adaptive,749,0.5421,True,0.4432,0.2505,gain_risk_b_minus_risk_a_10,-0.04636,0.05732,-0.15798,0.06265
+4,PSA2KPV,posttest,Non-Adaptive vs. Adaptive,749,0.5421,True,0.4432,0.2505,gain_risk_a_white_minus_risk_a_10,0.00585,0.08364,-0.15241,0.16804
+4,PSA2KPV,posttest,Non-Adaptive vs. Adaptive,749,0.5421,True,0.4432,0.2505,gain_response_minus_risk_a_20,-0.10634,0.08901,-0.29233,0.05934
+4,PSA2KPV,posttest,Non-Adaptive vs. Adaptive,749,0.5421,True,0.4432,0.2505,gain_risk_b_minus_risk_a_20,-0.03343,0.04107,-0.11972,0.0365
+4,PSA2KPV,posttest,Non-Adaptive vs. Adaptive,749,0.5421,True,0.4432,0.2505,gain_risk_a_white_minus_risk_a_20,0.01742,0.06591,-0.11007,0.13508
+4,PSA2KPV,posttest,Non-Adaptive vs. Adaptive,749,0.5421,True,0.4432,0.2505,gain_response_minus_risk_a_30,-0.11333,0.07518,-0.26517,0.03558
+4,PSA2KPV,posttest,Non-Adaptive vs. Adaptive,749,0.5421,True,0.4432,0.2505,gain_risk_b_minus_risk_a_30,0.00515,0.03295,-0.0687,0.06459
+4,PSA2KPV,posttest,Non-Adaptive vs. Adaptive,749,0.5421,True,0.4432,0.2505,gain_risk_a_white_minus_risk_a_30,0.03305,0.04799,-0.07034,0.11052
+4,PSA2KPV,posttest,Non-Adaptive vs. Adaptive,749,0.5421,True,0.4432,0.2505,autoc_response_minus_risk_a,-0.07534,0.0496,-0.17515,0.02188
+4,PSA2KPV,posttest,Non-Adaptive vs. Adaptive,749,0.5421,True,0.4432,0.2505,autoc_risk_b_minus_risk_a,-0.00673,0.01818,-0.04346,0.02806
+4,PSA2KPV,posttest,Non-Adaptive vs. Adaptive,749,0.5421,True,0.4432,0.2505,autoc_risk_a_white_minus_risk_a,0.01374,0.0265,-0.03724,0.06301
+5,PSA52JK,posttest,Multiple Choice vs. Fill-In,2336,0.4897,False,0.463,0.191,gain_risk_a_10,-0.06073,0.05979,-0.16406,0.06721
+5,PSA52JK,posttest,Multiple Choice vs. Fill-In,2336,0.4897,False,0.463,0.191,gain_risk_a_20,-0.0047,0.0467,-0.09746,0.08434
+5,PSA52JK,posttest,Multiple Choice vs. Fill-In,2336,0.4897,False,0.463,0.191,gain_risk_a_30,0.01672,0.03973,-0.06109,0.08962
+5,PSA52JK,posttest,Multiple Choice vs. Fill-In,2336,0.4897,False,0.463,0.191,autoc_risk_a,0.00618,0.02713,-0.0491,0.05803
+5,PSA52JK,posttest,Multiple Choice vs. Fill-In,2336,0.4897,False,0.463,0.191,gain_risk_b_10,-0.02057,0.06371,-0.15088,0.11598
+5,PSA52JK,posttest,Multiple Choice vs. Fill-In,2336,0.4897,False,0.463,0.191,gain_risk_b_20,-0.02706,0.04981,-0.12306,0.07021
+5,PSA52JK,posttest,Multiple Choice vs. Fill-In,2336,0.4897,False,0.463,0.191,gain_risk_b_30,0.00781,0.04148,-0.06814,0.09577
+5,PSA52JK,posttest,Multiple Choice vs. Fill-In,2336,0.4897,False,0.463,0.191,autoc_risk_b,0.01213,0.02793,-0.04222,0.06706
+5,PSA52JK,posttest,Multiple Choice vs. Fill-In,2336,0.4897,False,0.463,0.191,gain_risk_a_white_10,-0.09362,0.06398,-0.22174,0.02817
+5,PSA52JK,posttest,Multiple Choice vs. Fill-In,2336,0.4897,False,0.463,0.191,gain_risk_a_white_20,-0.09095,0.05279,-0.1926,0.01161
+5,PSA52JK,posttest,Multiple Choice vs. Fill-In,2336,0.4897,False,0.463,0.191,gain_risk_a_white_30,-0.03882,0.04371,-0.12956,0.04016
+5,PSA52JK,posttest,Multiple Choice vs. Fill-In,2336,0.4897,False,0.463,0.191,autoc_risk_a_white,-0.00998,0.03002,-0.07267,0.04625
+5,PSA52JK,posttest,Multiple Choice vs. Fill-In,2336,0.4897,False,0.463,0.191,gain_response_10,-0.08454,0.06308,-0.21481,0.02706
+5,PSA52JK,posttest,Multiple Choice vs. Fill-In,2336,0.4897,False,0.463,0.191,gain_response_20,-0.03497,0.04309,-0.12228,0.0473
+5,PSA52JK,posttest,Multiple Choice vs. Fill-In,2336,0.4897,False,0.463,0.191,gain_response_30,-0.02565,0.03377,-0.09375,0.03781
+5,PSA52JK,posttest,Multiple Choice vs. Fill-In,2336,0.4897,False,0.463,0.191,autoc_response,-0.02891,0.02573,-0.07956,0.02248
+5,PSA52JK,posttest,Multiple Choice vs. Fill-In,2336,0.4897,False,0.463,0.191,gain_response_minus_risk_a_10,-0.02381,0.08502,-0.19805,0.13435
+5,PSA52JK,posttest,Multiple Choice vs. Fill-In,2336,0.4897,False,0.463,0.191,gain_risk_b_minus_risk_a_10,0.04017,0.04126,-0.05124,0.11044
+5,PSA52JK,posttest,Multiple Choice vs. Fill-In,2336,0.4897,False,0.463,0.191,gain_risk_a_white_minus_risk_a_10,-0.03289,0.056,-0.16258,0.05838
+5,PSA52JK,posttest,Multiple Choice vs. Fill-In,2336,0.4897,False,0.463,0.191,gain_response_minus_risk_a_20,-0.03027,0.05683,-0.1495,0.07685
+5,PSA52JK,posttest,Multiple Choice vs. Fill-In,2336,0.4897,False,0.463,0.191,gain_risk_b_minus_risk_a_20,-0.02236,0.03025,-0.08175,0.03546
+5,PSA52JK,posttest,Multiple Choice vs. Fill-In,2336,0.4897,False,0.463,0.191,gain_risk_a_white_minus_risk_a_20,-0.08624,0.04398,-0.17107,0.00044
+5,PSA52JK,posttest,Multiple Choice vs. Fill-In,2336,0.4897,False,0.463,0.191,gain_response_minus_risk_a_30,-0.04236,0.04351,-0.12526,0.04299
+5,PSA52JK,posttest,Multiple Choice vs. Fill-In,2336,0.4897,False,0.463,0.191,gain_risk_b_minus_risk_a_30,-0.00891,0.02524,-0.05446,0.04471
+5,PSA52JK,posttest,Multiple Choice vs. Fill-In,2336,0.4897,False,0.463,0.191,gain_risk_a_white_minus_risk_a_30,-0.05554,0.03482,-0.1266,0.01118
+5,PSA52JK,posttest,Multiple Choice vs. Fill-In,2336,0.4897,False,0.463,0.191,autoc_response_minus_risk_a,-0.03509,0.03144,-0.09713,0.02869
+5,PSA52JK,posttest,Multiple Choice vs. Fill-In,2336,0.4897,False,0.463,0.191,autoc_risk_b_minus_risk_a,0.00596,0.0127,-0.01609,0.03163
+5,PSA52JK,posttest,Multiple Choice vs. Fill-In,2336,0.4897,False,0.463,0.191,autoc_risk_a_white_minus_risk_a,-0.01616,0.01956,-0.05515,0.02276
+6,PSA55VC,posttest,Multiple Choice vs. Fill-In,1721,0.4974,False,0.3701,0.0516,gain_risk_a_10,0.01319,0.06079,-0.1005,0.12919
+6,PSA55VC,posttest,Multiple Choice vs. Fill-In,1721,0.4974,False,0.3701,0.0516,gain_risk_a_20,-0.01134,0.05175,-0.1069,0.09607
+6,PSA55VC,posttest,Multiple Choice vs. Fill-In,1721,0.4974,False,0.3701,0.0516,gain_risk_a_30,-0.0233,0.04342,-0.10309,0.06086
+6,PSA55VC,posttest,Multiple Choice vs. Fill-In,1721,0.4974,False,0.3701,0.0516,autoc_risk_a,-0.02675,0.02948,-0.08173,0.03016
+6,PSA55VC,posttest,Multiple Choice vs. Fill-In,1721,0.4974,False,0.3701,0.0516,gain_risk_b_10,-0.05235,0.06416,-0.17883,0.06784
+6,PSA55VC,posttest,Multiple Choice vs. Fill-In,1721,0.4974,False,0.3701,0.0516,gain_risk_b_20,-0.00685,0.04907,-0.09418,0.09128
+6,PSA55VC,posttest,Multiple Choice vs. Fill-In,1721,0.4974,False,0.3701,0.0516,gain_risk_b_30,-0.02547,0.04134,-0.10128,0.05574
+6,PSA55VC,posttest,Multiple Choice vs. Fill-In,1721,0.4974,False,0.3701,0.0516,autoc_risk_b,-0.04011,0.03166,-0.10121,0.02125
+6,PSA55VC,posttest,Multiple Choice vs. Fill-In,1721,0.4974,False,0.3701,0.0516,gain_risk_a_white_10,0.01132,0.08188,-0.1502,0.1679
+6,PSA55VC,posttest,Multiple Choice vs. Fill-In,1721,0.4974,False,0.3701,0.0516,gain_risk_a_white_20,0.00535,0.05693,-0.10308,0.11509
+6,PSA55VC,posttest,Multiple Choice vs. Fill-In,1721,0.4974,False,0.3701,0.0516,gain_risk_a_white_30,-0.01246,0.04603,-0.10109,0.07374
+6,PSA55VC,posttest,Multiple Choice vs. Fill-In,1721,0.4974,False,0.3701,0.0516,autoc_risk_a_white,-0.02609,0.03232,-0.08638,0.03529
+6,PSA55VC,posttest,Multiple Choice vs. Fill-In,1721,0.4974,False,0.3701,0.0516,gain_response_10,0.01103,0.08461,-0.165,0.15928
+6,PSA55VC,posttest,Multiple Choice vs. Fill-In,1721,0.4974,False,0.3701,0.0516,gain_response_20,-0.01091,0.05589,-0.11568,0.09847
+6,PSA55VC,posttest,Multiple Choice vs. Fill-In,1721,0.4974,False,0.3701,0.0516,gain_response_30,-0.01502,0.04065,-0.09582,0.06196
+6,PSA55VC,posttest,Multiple Choice vs. Fill-In,1721,0.4974,False,0.3701,0.0516,autoc_response,-0.02035,0.03276,-0.08637,0.04416
+6,PSA55VC,posttest,Multiple Choice vs. Fill-In,1721,0.4974,False,0.3701,0.0516,gain_response_minus_risk_a_10,-0.00216,0.10772,-0.23214,0.20746
+6,PSA55VC,posttest,Multiple Choice vs. Fill-In,1721,0.4974,False,0.3701,0.0516,gain_risk_b_minus_risk_a_10,-0.06554,0.04942,-0.16357,0.03006
+6,PSA55VC,posttest,Multiple Choice vs. Fill-In,1721,0.4974,False,0.3701,0.0516,gain_risk_a_white_minus_risk_a_10,-0.00187,0.06496,-0.13479,0.12632
+6,PSA55VC,posttest,Multiple Choice vs. Fill-In,1721,0.4974,False,0.3701,0.0516,gain_response_minus_risk_a_20,0.00043,0.07606,-0.15284,0.15012
+6,PSA55VC,posttest,Multiple Choice vs. Fill-In,1721,0.4974,False,0.3701,0.0516,gain_risk_b_minus_risk_a_20,0.00449,0.03599,-0.06967,0.07669
+6,PSA55VC,posttest,Multiple Choice vs. Fill-In,1721,0.4974,False,0.3701,0.0516,gain_risk_a_white_minus_risk_a_20,0.01669,0.04757,-0.08486,0.10102
+6,PSA55VC,posttest,Multiple Choice vs. Fill-In,1721,0.4974,False,0.3701,0.0516,gain_response_minus_risk_a_30,0.00828,0.05856,-0.10561,0.12039
+6,PSA55VC,posttest,Multiple Choice vs. Fill-In,1721,0.4974,False,0.3701,0.0516,gain_risk_b_minus_risk_a_30,-0.00218,0.02678,-0.05363,0.0509
+6,PSA55VC,posttest,Multiple Choice vs. Fill-In,1721,0.4974,False,0.3701,0.0516,gain_risk_a_white_minus_risk_a_30,0.01084,0.03886,-0.06867,0.08045
+6,PSA55VC,posttest,Multiple Choice vs. Fill-In,1721,0.4974,False,0.3701,0.0516,autoc_response_minus_risk_a,0.0064,0.04521,-0.07992,0.09753
+6,PSA55VC,posttest,Multiple Choice vs. Fill-In,1721,0.4974,False,0.3701,0.0516,autoc_risk_b_minus_risk_a,-0.01336,0.01604,-0.04581,0.01775
+6,PSA55VC,posttest,Multiple Choice vs. Fill-In,1721,0.4974,False,0.3701,0.0516,autoc_risk_a_white_minus_risk_a,0.00065,0.02244,-0.04187,0.04525
+7,PSA59TP,posttest,3 PTM vs. 4 PTM,897,0.4972,False,0.557,0.2329,gain_risk_a_10,0.11505,0.13086,-0.12746,0.3822
+7,PSA59TP,posttest,3 PTM vs. 4 PTM,897,0.4972,False,0.557,0.2329,gain_risk_a_20,0.14795,0.0911,-0.02382,0.32274
+7,PSA59TP,posttest,3 PTM vs. 4 PTM,897,0.4972,False,0.557,0.2329,gain_risk_a_30,0.09205,0.06929,-0.04107,0.22854
+7,PSA59TP,posttest,3 PTM vs. 4 PTM,897,0.4972,False,0.557,0.2329,autoc_risk_a,0.06396,0.05119,-0.03334,0.16446
+7,PSA59TP,posttest,3 PTM vs. 4 PTM,897,0.4972,False,0.557,0.2329,gain_risk_b_10,0.1653,0.13847,-0.0742,0.47318
+7,PSA59TP,posttest,3 PTM vs. 4 PTM,897,0.4972,False,0.557,0.2329,gain_risk_b_20,0.14405,0.09725,-0.03354,0.33993
+7,PSA59TP,posttest,3 PTM vs. 4 PTM,897,0.4972,False,0.557,0.2329,gain_risk_b_30,0.09661,0.07358,-0.03559,0.24555
+7,PSA59TP,posttest,3 PTM vs. 4 PTM,897,0.4972,False,0.557,0.2329,autoc_risk_b,0.06419,0.05386,-0.03548,0.17293
+7,PSA59TP,posttest,3 PTM vs. 4 PTM,897,0.4972,False,0.557,0.2329,gain_risk_a_white_10,0.18584,0.14873,-0.10482,0.48342
+7,PSA59TP,posttest,3 PTM vs. 4 PTM,897,0.4972,False,0.557,0.2329,gain_risk_a_white_20,0.11311,0.10648,-0.08626,0.32121
+7,PSA59TP,posttest,3 PTM vs. 4 PTM,897,0.4972,False,0.557,0.2329,gain_risk_a_white_30,0.0976,0.08233,-0.0656,0.26012
+7,PSA59TP,posttest,3 PTM vs. 4 PTM,897,0.4972,False,0.557,0.2329,autoc_risk_a_white,0.05185,0.05718,-0.05472,0.17279
+7,PSA59TP,posttest,3 PTM vs. 4 PTM,897,0.4972,False,0.557,0.2329,gain_response_10,0.08647,0.09539,-0.10189,0.27595
+7,PSA59TP,posttest,3 PTM vs. 4 PTM,897,0.4972,False,0.557,0.2329,gain_response_20,0.07937,0.06917,-0.06377,0.20359
+7,PSA59TP,posttest,3 PTM vs. 4 PTM,897,0.4972,False,0.557,0.2329,gain_response_30,0.03695,0.05511,-0.07552,0.14152
+7,PSA59TP,posttest,3 PTM vs. 4 PTM,897,0.4972,False,0.557,0.2329,autoc_response,0.03269,0.03956,-0.04639,0.11047
+7,PSA59TP,posttest,3 PTM vs. 4 PTM,897,0.4972,False,0.557,0.2329,gain_response_minus_risk_a_10,-0.02859,0.13707,-0.28575,0.24152
+7,PSA59TP,posttest,3 PTM vs. 4 PTM,897,0.4972,False,0.557,0.2329,gain_risk_b_minus_risk_a_10,0.05025,0.0934,-0.12181,0.26091
+7,PSA59TP,posttest,3 PTM vs. 4 PTM,897,0.4972,False,0.557,0.2329,gain_risk_a_white_minus_risk_a_10,0.07078,0.12501,-0.19013,0.29765
+7,PSA59TP,posttest,3 PTM vs. 4 PTM,897,0.4972,False,0.557,0.2329,gain_response_minus_risk_a_20,-0.06858,0.09286,-0.25733,0.10854
+7,PSA59TP,posttest,3 PTM vs. 4 PTM,897,0.4972,False,0.557,0.2329,gain_risk_b_minus_risk_a_20,-0.00391,0.06681,-0.11575,0.14066
+7,PSA59TP,posttest,3 PTM vs. 4 PTM,897,0.4972,False,0.557,0.2329,gain_risk_a_white_minus_risk_a_20,-0.03484,0.07985,-0.18371,0.13549
+7,PSA59TP,posttest,3 PTM vs. 4 PTM,897,0.4972,False,0.557,0.2329,gain_response_minus_risk_a_30,-0.0551,0.07027,-0.19403,0.08077
+7,PSA59TP,posttest,3 PTM vs. 4 PTM,897,0.4972,False,0.557,0.2329,gain_risk_b_minus_risk_a_30,0.00456,0.04689,-0.07772,0.10172
+7,PSA59TP,posttest,3 PTM vs. 4 PTM,897,0.4972,False,0.557,0.2329,gain_risk_a_white_minus_risk_a_30,0.00555,0.06062,-0.11914,0.12024
+7,PSA59TP,posttest,3 PTM vs. 4 PTM,897,0.4972,False,0.557,0.2329,autoc_response_minus_risk_a,-0.03127,0.05084,-0.13062,0.06477
+7,PSA59TP,posttest,3 PTM vs. 4 PTM,897,0.4972,False,0.557,0.2329,autoc_risk_b_minus_risk_a,0.00023,0.02835,-0.05303,0.05747
+7,PSA59TP,posttest,3 PTM vs. 4 PTM,897,0.4972,False,0.557,0.2329,autoc_risk_a_white_minus_risk_a,-0.01211,0.04325,-0.09616,0.07176
+8,PSA59TP,posttest,3 PTM vs. 5 PTM,874,0.484,False,0.4425,0.1933,gain_risk_a_10,-0.12365,0.1443,-0.40987,0.13559
+8,PSA59TP,posttest,3 PTM vs. 5 PTM,874,0.484,False,0.4425,0.1933,gain_risk_a_20,-0.03142,0.09426,-0.21874,0.14828
+8,PSA59TP,posttest,3 PTM vs. 5 PTM,874,0.484,False,0.4425,0.1933,gain_risk_a_30,0.00614,0.07282,-0.14717,0.1397
+8,PSA59TP,posttest,3 PTM vs. 5 PTM,874,0.484,False,0.4425,0.1933,autoc_risk_a,-0.01123,0.05466,-0.12072,0.09517
+8,PSA59TP,posttest,3 PTM vs. 5 PTM,874,0.484,False,0.4425,0.1933,gain_risk_b_10,-0.22446,0.1571,-0.52121,0.09329
+8,PSA59TP,posttest,3 PTM vs. 5 PTM,874,0.484,False,0.4425,0.1933,gain_risk_b_20,-0.17675,0.10212,-0.35536,0.03
+8,PSA59TP,posttest,3 PTM vs. 5 PTM,874,0.484,False,0.4425,0.1933,gain_risk_b_30,-0.11407,0.07646,-0.26152,0.03495
+8,PSA59TP,posttest,3 PTM vs. 5 PTM,874,0.484,False,0.4425,0.1933,autoc_risk_b,-0.08143,0.05868,-0.1936,0.03166
+8,PSA59TP,posttest,3 PTM vs. 5 PTM,874,0.484,False,0.4425,0.1933,gain_risk_a_white_10,0.08598,0.15878,-0.22058,0.39741
+8,PSA59TP,posttest,3 PTM vs. 5 PTM,874,0.484,False,0.4425,0.1933,gain_risk_a_white_20,0.07032,0.10807,-0.16728,0.26238
+8,PSA59TP,posttest,3 PTM vs. 5 PTM,874,0.484,False,0.4425,0.1933,gain_risk_a_white_30,0.04355,0.0797,-0.12869,0.18962
+8,PSA59TP,posttest,3 PTM vs. 5 PTM,874,0.484,False,0.4425,0.1933,autoc_risk_a_white,0.01672,0.05549,-0.09233,0.12404
+8,PSA59TP,posttest,3 PTM vs. 5 PTM,874,0.484,False,0.4425,0.1933,gain_response_10,0.49834,0.12716,0.27729,0.76247
+8,PSA59TP,posttest,3 PTM vs. 5 PTM,874,0.484,False,0.4425,0.1933,gain_response_20,0.37592,0.08396,0.21135,0.53039
+8,PSA59TP,posttest,3 PTM vs. 5 PTM,874,0.484,False,0.4425,0.1933,gain_response_30,0.22838,0.06467,0.11212,0.35699
+8,PSA59TP,posttest,3 PTM vs. 5 PTM,874,0.484,False,0.4425,0.1933,autoc_response,0.21731,0.04792,0.12405,0.31024
+8,PSA59TP,posttest,3 PTM vs. 5 PTM,874,0.484,False,0.4425,0.1933,gain_response_minus_risk_a_10,0.62199,0.17813,0.29348,0.98863
+8,PSA59TP,posttest,3 PTM vs. 5 PTM,874,0.484,False,0.4425,0.1933,gain_risk_b_minus_risk_a_10,-0.10081,0.10581,-0.29794,0.10994
+8,PSA59TP,posttest,3 PTM vs. 5 PTM,874,0.484,False,0.4425,0.1933,gain_risk_a_white_minus_risk_a_10,0.20963,0.14965,-0.06332,0.51494
+8,PSA59TP,posttest,3 PTM vs. 5 PTM,874,0.484,False,0.4425,0.1933,gain_response_minus_risk_a_20,0.40733,0.11539,0.17145,0.62517
+8,PSA59TP,posttest,3 PTM vs. 5 PTM,874,0.484,False,0.4425,0.1933,gain_risk_b_minus_risk_a_20,-0.14534,0.07082,-0.27208,0.00465
+8,PSA59TP,posttest,3 PTM vs. 5 PTM,874,0.484,False,0.4425,0.1933,gain_risk_a_white_minus_risk_a_20,0.10173,0.08619,-0.07946,0.25512
+8,PSA59TP,posttest,3 PTM vs. 5 PTM,874,0.484,False,0.4425,0.1933,gain_response_minus_risk_a_30,0.22224,0.08704,0.0428,0.38662
+8,PSA59TP,posttest,3 PTM vs. 5 PTM,874,0.484,False,0.4425,0.1933,gain_risk_b_minus_risk_a_30,-0.12021,0.05502,-0.22841,-0.01334
+8,PSA59TP,posttest,3 PTM vs. 5 PTM,874,0.484,False,0.4425,0.1933,gain_risk_a_white_minus_risk_a_30,0.03741,0.06206,-0.08481,0.15555
+8,PSA59TP,posttest,3 PTM vs. 5 PTM,874,0.484,False,0.4425,0.1933,autoc_response_minus_risk_a,0.22854,0.06485,0.09762,0.3538
+8,PSA59TP,posttest,3 PTM vs. 5 PTM,874,0.484,False,0.4425,0.1933,autoc_risk_b_minus_risk_a,-0.0702,0.03269,-0.13414,-0.00671
+8,PSA59TP,posttest,3 PTM vs. 5 PTM,874,0.484,False,0.4425,0.1933,autoc_risk_a_white_minus_risk_a,0.02795,0.04589,-0.06113,0.11783
+9,PSA59TP,posttest,4 PTM vs. 5 PTM,869,0.4868,False,0.3382,0.1149,gain_risk_a_10,-0.21618,0.14449,-0.4937,0.06658
+9,PSA59TP,posttest,4 PTM vs. 5 PTM,869,0.4868,False,0.3382,0.1149,gain_risk_a_20,-0.21247,0.09606,-0.40095,-0.03333
+9,PSA59TP,posttest,4 PTM vs. 5 PTM,869,0.4868,False,0.3382,0.1149,gain_risk_a_30,-0.16493,0.07024,-0.29845,-0.02855
+9,PSA59TP,posttest,4 PTM vs. 5 PTM,869,0.4868,False,0.3382,0.1149,autoc_risk_a,-0.09693,0.05465,-0.20191,0.0022
+9,PSA59TP,posttest,4 PTM vs. 5 PTM,869,0.4868,False,0.3382,0.1149,gain_risk_b_10,-0.15383,0.16248,-0.45623,0.17296
+9,PSA59TP,posttest,4 PTM vs. 5 PTM,869,0.4868,False,0.3382,0.1149,gain_risk_b_20,-0.22038,0.10551,-0.41288,0.00854
+9,PSA59TP,posttest,4 PTM vs. 5 PTM,869,0.4868,False,0.3382,0.1149,gain_risk_b_30,-0.18302,0.07882,-0.33148,-0.02893
+9,PSA59TP,posttest,4 PTM vs. 5 PTM,869,0.4868,False,0.3382,0.1149,autoc_risk_b,-0.08426,0.0594,-0.20107,0.03214
+9,PSA59TP,posttest,4 PTM vs. 5 PTM,869,0.4868,False,0.3382,0.1149,gain_risk_a_white_10,-0.14421,0.15347,-0.42016,0.18164
+9,PSA59TP,posttest,4 PTM vs. 5 PTM,869,0.4868,False,0.3382,0.1149,gain_risk_a_white_20,-0.0647,0.09756,-0.24158,0.1267
+9,PSA59TP,posttest,4 PTM vs. 5 PTM,869,0.4868,False,0.3382,0.1149,gain_risk_a_white_30,-0.0767,0.072,-0.21629,0.06319
+9,PSA59TP,posttest,4 PTM vs. 5 PTM,869,0.4868,False,0.3382,0.1149,autoc_risk_a_white,-0.05592,0.05487,-0.1614,0.05492
+9,PSA59TP,posttest,4 PTM vs. 5 PTM,869,0.4868,False,0.3382,0.1149,gain_response_10,0.09077,0.10259,-0.10735,0.2943
+9,PSA59TP,posttest,4 PTM vs. 5 PTM,869,0.4868,False,0.3382,0.1149,gain_response_20,0.02821,0.0722,-0.10706,0.17524
+9,PSA59TP,posttest,4 PTM vs. 5 PTM,869,0.4868,False,0.3382,0.1149,gain_response_30,0.03167,0.05598,-0.081,0.12851
+9,PSA59TP,posttest,4 PTM vs. 5 PTM,869,0.4868,False,0.3382,0.1149,autoc_response,0.03178,0.04095,-0.04757,0.10405
+9,PSA59TP,posttest,4 PTM vs. 5 PTM,869,0.4868,False,0.3382,0.1149,gain_response_minus_risk_a_10,0.30695,0.16091,-0.00708,0.6133
+9,PSA59TP,posttest,4 PTM vs. 5 PTM,869,0.4868,False,0.3382,0.1149,gain_risk_b_minus_risk_a_10,0.06235,0.10219,-0.13431,0.27013
+9,PSA59TP,posttest,4 PTM vs. 5 PTM,869,0.4868,False,0.3382,0.1149,gain_risk_a_white_minus_risk_a_10,0.07197,0.13431,-0.20249,0.31612
+9,PSA59TP,posttest,4 PTM vs. 5 PTM,869,0.4868,False,0.3382,0.1149,gain_response_minus_risk_a_20,0.24068,0.10866,0.04631,0.46753
+9,PSA59TP,posttest,4 PTM vs. 5 PTM,869,0.4868,False,0.3382,0.1149,gain_risk_b_minus_risk_a_20,-0.00791,0.06966,-0.13643,0.12864
+9,PSA59TP,posttest,4 PTM vs. 5 PTM,869,0.4868,False,0.3382,0.1149,gain_risk_a_white_minus_risk_a_20,0.14777,0.08691,-0.01984,0.32295
+9,PSA59TP,posttest,4 PTM vs. 5 PTM,869,0.4868,False,0.3382,0.1149,gain_response_minus_risk_a_30,0.1966,0.08146,0.02715,0.34746
+9,PSA59TP,posttest,4 PTM vs. 5 PTM,869,0.4868,False,0.3382,0.1149,gain_risk_b_minus_risk_a_30,-0.01809,0.04982,-0.11629,0.07982
+9,PSA59TP,posttest,4 PTM vs. 5 PTM,869,0.4868,False,0.3382,0.1149,gain_risk_a_white_minus_risk_a_30,0.08823,0.06135,-0.04048,0.20256
+9,PSA59TP,posttest,4 PTM vs. 5 PTM,869,0.4868,False,0.3382,0.1149,autoc_response_minus_risk_a,0.12871,0.06158,0.01038,0.24825
+9,PSA59TP,posttest,4 PTM vs. 5 PTM,869,0.4868,False,0.3382,0.1149,autoc_risk_b_minus_risk_a,0.01267,0.03186,-0.04663,0.07439
+9,PSA59TP,posttest,4 PTM vs. 5 PTM,869,0.4868,False,0.3382,0.1149,autoc_risk_a_white_minus_risk_a,0.04101,0.04272,-0.04149,0.12432
+10,PSA59TP,posttest,No Choice vs. Choice,2563,0.485,False,0.5771,0.2666,gain_risk_a_10,0.20435,0.09345,0.01149,0.37689
+10,PSA59TP,posttest,No Choice vs. Choice,2563,0.485,False,0.5771,0.2666,gain_risk_a_20,0.13964,0.06131,0.01059,0.24851
+10,PSA59TP,posttest,No Choice vs. Choice,2563,0.485,False,0.5771,0.2666,gain_risk_a_30,0.10397,0.04546,0.01339,0.19019
+10,PSA59TP,posttest,No Choice vs. Choice,2563,0.485,False,0.5771,0.2666,autoc_risk_a,0.09898,0.03472,0.02731,0.16225
+10,PSA59TP,posttest,No Choice vs. Choice,2563,0.485,False,0.5771,0.2666,gain_risk_b_10,0.1662,0.10022,-0.02134,0.37471
+10,PSA59TP,posttest,No Choice vs. Choice,2563,0.485,False,0.5771,0.2666,gain_risk_b_20,0.15681,0.06487,0.02031,0.28087
+10,PSA59TP,posttest,No Choice vs. Choice,2563,0.485,False,0.5771,0.2666,gain_risk_b_30,0.11691,0.04768,0.02157,0.2033
+10,PSA59TP,posttest,No Choice vs. Choice,2563,0.485,False,0.5771,0.2666,autoc_risk_b,0.10274,0.03765,0.02849,0.17372
+10,PSA59TP,posttest,No Choice vs. Choice,2563,0.485,False,0.5771,0.2666,gain_risk_a_white_10,0.15581,0.10508,-0.04533,0.36178
+10,PSA59TP,posttest,No Choice vs. Choice,2563,0.485,False,0.5771,0.2666,gain_risk_a_white_20,0.06073,0.07077,-0.09239,0.19058
+10,PSA59TP,posttest,No Choice vs. Choice,2563,0.485,False,0.5771,0.2666,gain_risk_a_white_30,0.01501,0.05118,-0.0906,0.10821
+10,PSA59TP,posttest,No Choice vs. Choice,2563,0.485,False,0.5771,0.2666,autoc_risk_a_white,0.05869,0.03803,-0.01505,0.13259
+10,PSA59TP,posttest,No Choice vs. Choice,2563,0.485,False,0.5771,0.2666,gain_response_10,0.12407,0.06637,-0.01466,0.24879
+10,PSA59TP,posttest,No Choice vs. Choice,2563,0.485,False,0.5771,0.2666,gain_response_20,0.05634,0.0449,-0.03064,0.142
+10,PSA59TP,posttest,No Choice vs. Choice,2563,0.485,False,0.5771,0.2666,gain_response_30,0.05242,0.03436,-0.01663,0.1165
+10,PSA59TP,posttest,No Choice vs. Choice,2563,0.485,False,0.5771,0.2666,autoc_response,0.04352,0.02745,-0.00974,0.09799
+10,PSA59TP,posttest,No Choice vs. Choice,2563,0.485,False,0.5771,0.2666,gain_response_minus_risk_a_10,-0.08029,0.08369,-0.24103,0.07739
+10,PSA59TP,posttest,No Choice vs. Choice,2563,0.485,False,0.5771,0.2666,gain_risk_b_minus_risk_a_10,-0.03815,0.05616,-0.13237,0.08067
+10,PSA59TP,posttest,No Choice vs. Choice,2563,0.485,False,0.5771,0.2666,gain_risk_a_white_minus_risk_a_10,-0.04854,0.07778,-0.18966,0.11995
+10,PSA59TP,posttest,No Choice vs. Choice,2563,0.485,False,0.5771,0.2666,gain_response_minus_risk_a_20,-0.0833,0.05609,-0.19071,0.02427
+10,PSA59TP,posttest,No Choice vs. Choice,2563,0.485,False,0.5771,0.2666,gain_risk_b_minus_risk_a_20,0.01717,0.03334,-0.04421,0.08076
+10,PSA59TP,posttest,No Choice vs. Choice,2563,0.485,False,0.5771,0.2666,gain_risk_a_white_minus_risk_a_20,-0.07891,0.05299,-0.18917,0.02623
+10,PSA59TP,posttest,No Choice vs. Choice,2563,0.485,False,0.5771,0.2666,gain_response_minus_risk_a_30,-0.05154,0.04008,-0.13696,0.01909
+10,PSA59TP,posttest,No Choice vs. Choice,2563,0.485,False,0.5771,0.2666,gain_risk_b_minus_risk_a_30,0.01295,0.02466,-0.03584,0.05706
+10,PSA59TP,posttest,No Choice vs. Choice,2563,0.485,False,0.5771,0.2666,gain_risk_a_white_minus_risk_a_30,-0.08896,0.03876,-0.16741,-0.01783
+10,PSA59TP,posttest,No Choice vs. Choice,2563,0.485,False,0.5771,0.2666,autoc_response_minus_risk_a,-0.05546,0.02792,-0.10784,-0.00319
+10,PSA59TP,posttest,No Choice vs. Choice,2563,0.485,False,0.5771,0.2666,autoc_risk_b_minus_risk_a,0.00376,0.01628,-0.02822,0.03607
+10,PSA59TP,posttest,No Choice vs. Choice,2563,0.485,False,0.5771,0.2666,autoc_risk_a_white_minus_risk_a,-0.04028,0.02394,-0.08595,0.00625
+11,PSA59TQ,posttest,Non-Motivational vs. Motivational,1781,0.4969,False,0.4904,0.2078,gain_risk_a_10,0.08083,0.10843,-0.11728,0.30301
+11,PSA59TQ,posttest,Non-Motivational vs. Motivational,1781,0.4969,False,0.4904,0.2078,gain_risk_a_20,0.13086,0.07502,-0.02655,0.2766
+11,PSA59TQ,posttest,Non-Motivational vs. Motivational,1781,0.4969,False,0.4904,0.2078,gain_risk_a_30,0.08982,0.05787,-0.02231,0.20327
+11,PSA59TQ,posttest,Non-Motivational vs. Motivational,1781,0.4969,False,0.4904,0.2078,autoc_risk_a,0.03392,0.04142,-0.047,0.11768
+11,PSA59TQ,posttest,Non-Motivational vs. Motivational,1781,0.4969,False,0.4904,0.2078,gain_risk_b_10,0.21324,0.11085,-0.00675,0.42441
+11,PSA59TQ,posttest,Non-Motivational vs. Motivational,1781,0.4969,False,0.4904,0.2078,gain_risk_b_20,0.1293,0.07717,-0.02493,0.28621
+11,PSA59TQ,posttest,Non-Motivational vs. Motivational,1781,0.4969,False,0.4904,0.2078,gain_risk_b_30,0.0699,0.05967,-0.04575,0.18859
+11,PSA59TQ,posttest,Non-Motivational vs. Motivational,1781,0.4969,False,0.4904,0.2078,autoc_risk_b,0.04508,0.04262,-0.04074,0.13117
+11,PSA59TQ,posttest,Non-Motivational vs. Motivational,1781,0.4969,False,0.4904,0.2078,gain_risk_a_white_10,0.18535,0.11951,-0.05926,0.41899
+11,PSA59TQ,posttest,Non-Motivational vs. Motivational,1781,0.4969,False,0.4904,0.2078,gain_risk_a_white_20,0.12393,0.08175,-0.03377,0.27955
+11,PSA59TQ,posttest,Non-Motivational vs. Motivational,1781,0.4969,False,0.4904,0.2078,gain_risk_a_white_30,0.07402,0.0626,-0.04194,0.20232
+11,PSA59TQ,posttest,Non-Motivational vs. Motivational,1781,0.4969,False,0.4904,0.2078,autoc_risk_a_white,0.06145,0.04524,-0.02471,0.15379
+11,PSA59TQ,posttest,Non-Motivational vs. Motivational,1781,0.4969,False,0.4904,0.2078,gain_response_10,0.00114,0.07434,-0.14638,0.14507
+11,PSA59TQ,posttest,Non-Motivational vs. Motivational,1781,0.4969,False,0.4904,0.2078,gain_response_20,0.05737,0.05333,-0.05154,0.15439
+11,PSA59TQ,posttest,Non-Motivational vs. Motivational,1781,0.4969,False,0.4904,0.2078,gain_response_30,0.03368,0.04053,-0.04379,0.11168
+11,PSA59TQ,posttest,Non-Motivational vs. Motivational,1781,0.4969,False,0.4904,0.2078,autoc_response,0.02467,0.03014,-0.03735,0.08157
+11,PSA59TQ,posttest,Non-Motivational vs. Motivational,1781,0.4969,False,0.4904,0.2078,gain_response_minus_risk_a_10,-0.07969,0.10086,-0.30477,0.09817
+11,PSA59TQ,posttest,Non-Motivational vs. Motivational,1781,0.4969,False,0.4904,0.2078,gain_risk_b_minus_risk_a_10,0.13241,0.06559,-0.01106,0.24926
+11,PSA59TQ,posttest,Non-Motivational vs. Motivational,1781,0.4969,False,0.4904,0.2078,gain_risk_a_white_minus_risk_a_10,0.10452,0.09482,-0.10067,0.2681
+11,PSA59TQ,posttest,Non-Motivational vs. Motivational,1781,0.4969,False,0.4904,0.2078,gain_response_minus_risk_a_20,-0.07348,0.06802,-0.20048,0.065
+11,PSA59TQ,posttest,Non-Motivational vs. Motivational,1781,0.4969,False,0.4904,0.2078,gain_risk_b_minus_risk_a_20,-0.00156,0.03777,-0.07039,0.08186
+11,PSA59TQ,posttest,Non-Motivational vs. Motivational,1781,0.4969,False,0.4904,0.2078,gain_risk_a_white_minus_risk_a_20,-0.00693,0.05176,-0.10456,0.09661
+11,PSA59TQ,posttest,Non-Motivational vs. Motivational,1781,0.4969,False,0.4904,0.2078,gain_response_minus_risk_a_30,-0.05613,0.05368,-0.15708,0.0446
+11,PSA59TQ,posttest,Non-Motivational vs. Motivational,1781,0.4969,False,0.4904,0.2078,gain_risk_b_minus_risk_a_30,-0.01992,0.02825,-0.07711,0.03292
+11,PSA59TQ,posttest,Non-Motivational vs. Motivational,1781,0.4969,False,0.4904,0.2078,gain_risk_a_white_minus_risk_a_30,-0.01579,0.03687,-0.08414,0.06464
+11,PSA59TQ,posttest,Non-Motivational vs. Motivational,1781,0.4969,False,0.4904,0.2078,autoc_response_minus_risk_a,-0.00925,0.03584,-0.08478,0.05566
+11,PSA59TQ,posttest,Non-Motivational vs. Motivational,1781,0.4969,False,0.4904,0.2078,autoc_risk_b_minus_risk_a,0.01116,0.01826,-0.02444,0.04683
+11,PSA59TQ,posttest,Non-Motivational vs. Motivational,1781,0.4969,False,0.4904,0.2078,autoc_risk_a_white_minus_risk_a,0.02753,0.02664,-0.02867,0.07853
+12,PSA59VC,posttest,Non-Adaptive vs. Adaptive,2099,0.506,True,0.464,0.2045,gain_risk_a_10,-0.02708,0.08504,-0.19538,0.12652
+12,PSA59VC,posttest,Non-Adaptive vs. Adaptive,2099,0.506,True,0.464,0.2045,gain_risk_a_20,-0.07015,0.06037,-0.19066,0.04841
+12,PSA59VC,posttest,Non-Adaptive vs. Adaptive,2099,0.506,True,0.464,0.2045,gain_risk_a_30,-0.02376,0.04706,-0.11992,0.0657
+12,PSA59VC,posttest,Non-Adaptive vs. Adaptive,2099,0.506,True,0.464,0.2045,autoc_risk_a,-0.00285,0.0332,-0.06888,0.05923
+12,PSA59VC,posttest,Non-Adaptive vs. Adaptive,2099,0.506,True,0.464,0.2045,gain_risk_b_10,-0.05391,0.09713,-0.24456,0.13673
+12,PSA59VC,posttest,Non-Adaptive vs. Adaptive,2099,0.506,True,0.464,0.2045,gain_risk_b_20,-0.08084,0.06698,-0.2038,0.05428
+12,PSA59VC,posttest,Non-Adaptive vs. Adaptive,2099,0.506,True,0.464,0.2045,gain_risk_b_30,-0.04998,0.05101,-0.15001,0.05074
+12,PSA59VC,posttest,Non-Adaptive vs. Adaptive,2099,0.506,True,0.464,0.2045,autoc_risk_b,-0.00728,0.03603,-0.07756,0.06383
+12,PSA59VC,posttest,Non-Adaptive vs. Adaptive,2099,0.506,True,0.464,0.2045,gain_risk_a_white_10,-0.0639,0.09995,-0.25908,0.12918
+12,PSA59VC,posttest,Non-Adaptive vs. Adaptive,2099,0.506,True,0.464,0.2045,gain_risk_a_white_20,-0.08452,0.06834,-0.20923,0.04955
+12,PSA59VC,posttest,Non-Adaptive vs. Adaptive,2099,0.506,True,0.464,0.2045,gain_risk_a_white_30,-0.05251,0.05271,-0.15201,0.05021
+12,PSA59VC,posttest,Non-Adaptive vs. Adaptive,2099,0.506,True,0.464,0.2045,autoc_risk_a_white,-0.0183,0.03648,-0.08928,0.04889
+12,PSA59VC,posttest,Non-Adaptive vs. Adaptive,2099,0.506,True,0.464,0.2045,gain_response_10,0.03594,0.06,-0.09557,0.14069
+12,PSA59VC,posttest,Non-Adaptive vs. Adaptive,2099,0.506,True,0.464,0.2045,gain_response_20,0.01011,0.04449,-0.07014,0.1019
+12,PSA59VC,posttest,Non-Adaptive vs. Adaptive,2099,0.506,True,0.464,0.2045,gain_response_30,-0.00068,0.0346,-0.06444,0.07332
+12,PSA59VC,posttest,Non-Adaptive vs. Adaptive,2099,0.506,True,0.464,0.2045,autoc_response,0.0163,0.02562,-0.03175,0.06923
+12,PSA59VC,posttest,Non-Adaptive vs. Adaptive,2099,0.506,True,0.464,0.2045,gain_response_minus_risk_a_10,0.06302,0.09585,-0.13556,0.2378
+12,PSA59VC,posttest,Non-Adaptive vs. Adaptive,2099,0.506,True,0.464,0.2045,gain_risk_b_minus_risk_a_10,-0.02683,0.06011,-0.14041,0.09974
+12,PSA59VC,posttest,Non-Adaptive vs. Adaptive,2099,0.506,True,0.464,0.2045,gain_risk_a_white_minus_risk_a_10,-0.03682,0.08174,-0.19503,0.12862
+12,PSA59VC,posttest,Non-Adaptive vs. Adaptive,2099,0.506,True,0.464,0.2045,gain_response_minus_risk_a_20,0.08026,0.06751,-0.04523,0.21078
+12,PSA59VC,posttest,Non-Adaptive vs. Adaptive,2099,0.506,True,0.464,0.2045,gain_risk_b_minus_risk_a_20,-0.01069,0.03704,-0.08162,0.07002
+12,PSA59VC,posttest,Non-Adaptive vs. Adaptive,2099,0.506,True,0.464,0.2045,gain_risk_a_white_minus_risk_a_20,-0.01437,0.05686,-0.12148,0.1047
+12,PSA59VC,posttest,Non-Adaptive vs. Adaptive,2099,0.506,True,0.464,0.2045,gain_response_minus_risk_a_30,0.02309,0.05142,-0.07262,0.13364
+12,PSA59VC,posttest,Non-Adaptive vs. Adaptive,2099,0.506,True,0.464,0.2045,gain_risk_b_minus_risk_a_30,-0.02621,0.02758,-0.08509,0.02826
+12,PSA59VC,posttest,Non-Adaptive vs. Adaptive,2099,0.506,True,0.464,0.2045,gain_risk_a_white_minus_risk_a_30,-0.02874,0.0408,-0.10442,0.05686
+12,PSA59VC,posttest,Non-Adaptive vs. Adaptive,2099,0.506,True,0.464,0.2045,autoc_response_minus_risk_a,0.01915,0.03633,-0.05147,0.09043
+12,PSA59VC,posttest,Non-Adaptive vs. Adaptive,2099,0.506,True,0.464,0.2045,autoc_risk_b_minus_risk_a,-0.00443,0.01634,-0.03695,0.02667
+12,PSA59VC,posttest,Non-Adaptive vs. Adaptive,2099,0.506,True,0.464,0.2045,autoc_risk_a_white_minus_risk_a,-0.01544,0.02526,-0.06109,0.03873
+13,PSA7GUA,posttest,Non-Motivational vs. Motivational,1755,0.5117,False,0.3388,0.0466,gain_risk_a_10,0.03443,0.07413,-0.10944,0.17356
+13,PSA7GUA,posttest,Non-Motivational vs. Motivational,1755,0.5117,False,0.3388,0.0466,gain_risk_a_20,0.01081,0.0556,-0.09907,0.10757
+13,PSA7GUA,posttest,Non-Motivational vs. Motivational,1755,0.5117,False,0.3388,0.0466,gain_risk_a_30,0.00811,0.04661,-0.07862,0.09555
+13,PSA7GUA,posttest,Non-Motivational vs. Motivational,1755,0.5117,False,0.3388,0.0466,autoc_risk_a,0.00739,0.03103,-0.05033,0.06775
+13,PSA7GUA,posttest,Non-Motivational vs. Motivational,1755,0.5117,False,0.3388,0.0466,gain_risk_b_10,0.0816,0.08305,-0.08148,0.24271
+13,PSA7GUA,posttest,Non-Motivational vs. Motivational,1755,0.5117,False,0.3388,0.0466,gain_risk_b_20,0.02055,0.06035,-0.10312,0.134
+13,PSA7GUA,posttest,Non-Motivational vs. Motivational,1755,0.5117,False,0.3388,0.0466,gain_risk_b_30,-0.01823,0.04849,-0.10622,0.07736
+13,PSA7GUA,posttest,Non-Motivational vs. Motivational,1755,0.5117,False,0.3388,0.0466,autoc_risk_b,0.0077,0.03279,-0.0556,0.07069
+13,PSA7GUA,posttest,Non-Motivational vs. Motivational,1755,0.5117,False,0.3388,0.0466,gain_risk_a_white_10,-0.11392,0.08637,-0.2875,0.05163
+13,PSA7GUA,posttest,Non-Motivational vs. Motivational,1755,0.5117,False,0.3388,0.0466,gain_risk_a_white_20,-0.11224,0.06199,-0.23614,0.00222
+13,PSA7GUA,posttest,Non-Motivational vs. Motivational,1755,0.5117,False,0.3388,0.0466,gain_risk_a_white_30,-0.08051,0.04908,-0.17392,0.0104
+13,PSA7GUA,posttest,Non-Motivational vs. Motivational,1755,0.5117,False,0.3388,0.0466,autoc_risk_a_white,-0.05403,0.03184,-0.11631,0.00676
+13,PSA7GUA,posttest,Non-Motivational vs. Motivational,1755,0.5117,False,0.3388,0.0466,gain_response_10,0.10196,0.06313,-0.01777,0.24091
+13,PSA7GUA,posttest,Non-Motivational vs. Motivational,1755,0.5117,False,0.3388,0.0466,gain_response_20,0.0796,0.04565,-0.00951,0.17147
+13,PSA7GUA,posttest,Non-Motivational vs. Motivational,1755,0.5117,False,0.3388,0.0466,gain_response_30,0.06389,0.03582,-0.01314,0.13067
+13,PSA7GUA,posttest,Non-Motivational vs. Motivational,1755,0.5117,False,0.3388,0.0466,autoc_response,0.05418,0.02605,-6e-05,0.10237
+13,PSA7GUA,posttest,Non-Motivational vs. Motivational,1755,0.5117,False,0.3388,0.0466,gain_response_minus_risk_a_10,0.06753,0.09549,-0.10228,0.26355
+13,PSA7GUA,posttest,Non-Motivational vs. Motivational,1755,0.5117,False,0.3388,0.0466,gain_risk_b_minus_risk_a_10,0.04717,0.05118,-0.05578,0.14047
+13,PSA7GUA,posttest,Non-Motivational vs. Motivational,1755,0.5117,False,0.3388,0.0466,gain_risk_a_white_minus_risk_a_10,-0.14835,0.07189,-0.28129,-0.00589
+13,PSA7GUA,posttest,Non-Motivational vs. Motivational,1755,0.5117,False,0.3388,0.0466,gain_response_minus_risk_a_20,0.06879,0.06806,-0.05287,0.20911
+13,PSA7GUA,posttest,Non-Motivational vs. Motivational,1755,0.5117,False,0.3388,0.0466,gain_risk_b_minus_risk_a_20,0.00973,0.03485,-0.05921,0.07997
+13,PSA7GUA,posttest,Non-Motivational vs. Motivational,1755,0.5117,False,0.3388,0.0466,gain_risk_a_white_minus_risk_a_20,-0.12305,0.05021,-0.21813,-0.02282
+13,PSA7GUA,posttest,Non-Motivational vs. Motivational,1755,0.5117,False,0.3388,0.0466,gain_response_minus_risk_a_30,0.05578,0.05454,-0.04959,0.15633
+13,PSA7GUA,posttest,Non-Motivational vs. Motivational,1755,0.5117,False,0.3388,0.0466,gain_risk_b_minus_risk_a_30,-0.02634,0.02565,-0.07053,0.03076
+13,PSA7GUA,posttest,Non-Motivational vs. Motivational,1755,0.5117,False,0.3388,0.0466,gain_risk_a_white_minus_risk_a_30,-0.08862,0.03998,-0.16488,-0.00972
+13,PSA7GUA,posttest,Non-Motivational vs. Motivational,1755,0.5117,False,0.3388,0.0466,autoc_response_minus_risk_a,0.04679,0.03716,-0.02607,0.11646
+13,PSA7GUA,posttest,Non-Motivational vs. Motivational,1755,0.5117,False,0.3388,0.0466,autoc_risk_b_minus_risk_a,0.00031,0.01294,-0.02401,0.02889
+13,PSA7GUA,posttest,Non-Motivational vs. Motivational,1755,0.5117,False,0.3388,0.0466,autoc_risk_a_white_minus_risk_a,-0.06142,0.02312,-0.10485,-0.0112
+14,PSA98J7,posttest,No Choice vs. Choice,2484,0.502,False,0.4806,0.2691,gain_risk_a_10,0.00392,0.07128,-0.14787,0.14531
+14,PSA98J7,posttest,No Choice vs. Choice,2484,0.502,False,0.4806,0.2691,gain_risk_a_20,0.0273,0.05384,-0.08819,0.12725
+14,PSA98J7,posttest,No Choice vs. Choice,2484,0.502,False,0.4806,0.2691,gain_risk_a_30,0.02669,0.04179,-0.05533,0.1086
+14,PSA98J7,posttest,No Choice vs. Choice,2484,0.502,False,0.4806,0.2691,autoc_risk_a,0.02497,0.02901,-0.03501,0.08284
+14,PSA98J7,posttest,No Choice vs. Choice,2484,0.502,False,0.4806,0.2691,gain_risk_b_10,0.0415,0.0756,-0.10149,0.19376
+14,PSA98J7,posttest,No Choice vs. Choice,2484,0.502,False,0.4806,0.2691,gain_risk_b_20,0.02589,0.05434,-0.09124,0.13118
+14,PSA98J7,posttest,No Choice vs. Choice,2484,0.502,False,0.4806,0.2691,gain_risk_b_30,0.03936,0.04304,-0.05049,0.11925
+14,PSA98J7,posttest,No Choice vs. Choice,2484,0.502,False,0.4806,0.2691,autoc_risk_b,0.03799,0.0305,-0.02123,0.09746
+14,PSA98J7,posttest,No Choice vs. Choice,2484,0.502,False,0.4806,0.2691,gain_risk_a_white_10,0.05192,0.08333,-0.09882,0.21789
+14,PSA98J7,posttest,No Choice vs. Choice,2484,0.502,False,0.4806,0.2691,gain_risk_a_white_20,0.03588,0.05862,-0.08327,0.14659
+14,PSA98J7,posttest,No Choice vs. Choice,2484,0.502,False,0.4806,0.2691,gain_risk_a_white_30,0.02974,0.0471,-0.06744,0.11529
+14,PSA98J7,posttest,No Choice vs. Choice,2484,0.502,False,0.4806,0.2691,autoc_risk_a_white,0.05226,0.03219,-0.01063,0.11639
+14,PSA98J7,posttest,No Choice vs. Choice,2484,0.502,False,0.4806,0.2691,gain_response_10,-0.10274,0.05606,-0.21228,0.00507
+14,PSA98J7,posttest,No Choice vs. Choice,2484,0.502,False,0.4806,0.2691,gain_response_20,-0.05436,0.04008,-0.13863,0.01812
+14,PSA98J7,posttest,No Choice vs. Choice,2484,0.502,False,0.4806,0.2691,gain_response_30,-0.01912,0.03073,-0.08017,0.03868
+14,PSA98J7,posttest,No Choice vs. Choice,2484,0.502,False,0.4806,0.2691,autoc_response,-0.03475,0.02268,-0.07874,0.00852
+14,PSA98J7,posttest,No Choice vs. Choice,2484,0.502,False,0.4806,0.2691,gain_response_minus_risk_a_10,-0.10666,0.0718,-0.25532,0.03099
+14,PSA98J7,posttest,No Choice vs. Choice,2484,0.502,False,0.4806,0.2691,gain_risk_b_minus_risk_a_10,0.03758,0.04626,-0.05477,0.12926
+14,PSA98J7,posttest,No Choice vs. Choice,2484,0.502,False,0.4806,0.2691,gain_risk_a_white_minus_risk_a_10,0.048,0.06031,-0.07024,0.16746
+14,PSA98J7,posttest,No Choice vs. Choice,2484,0.502,False,0.4806,0.2691,gain_response_minus_risk_a_20,-0.08166,0.05202,-0.18544,0.0174
+14,PSA98J7,posttest,No Choice vs. Choice,2484,0.502,False,0.4806,0.2691,gain_risk_b_minus_risk_a_20,-0.00141,0.02823,-0.05574,0.05141
+14,PSA98J7,posttest,No Choice vs. Choice,2484,0.502,False,0.4806,0.2691,gain_risk_a_white_minus_risk_a_20,0.00859,0.03916,-0.06224,0.08411
+14,PSA98J7,posttest,No Choice vs. Choice,2484,0.502,False,0.4806,0.2691,gain_response_minus_risk_a_30,-0.0458,0.04131,-0.12981,0.03376
+14,PSA98J7,posttest,No Choice vs. Choice,2484,0.502,False,0.4806,0.2691,gain_risk_b_minus_risk_a_30,0.01267,0.02127,-0.0328,0.05133
+14,PSA98J7,posttest,No Choice vs. Choice,2484,0.502,False,0.4806,0.2691,gain_risk_a_white_minus_risk_a_30,0.00305,0.03248,-0.06352,0.06406
+14,PSA98J7,posttest,No Choice vs. Choice,2484,0.502,False,0.4806,0.2691,autoc_response_minus_risk_a,-0.05972,0.02799,-0.11367,-0.00545
+14,PSA98J7,posttest,No Choice vs. Choice,2484,0.502,False,0.4806,0.2691,autoc_risk_b_minus_risk_a,0.01303,0.01216,-0.01273,0.0354
+14,PSA98J7,posttest,No Choice vs. Choice,2484,0.502,False,0.4806,0.2691,autoc_risk_a_white_minus_risk_a,0.0273,0.01975,-0.01168,0.06473
+15,PSA9XWV,posttest,Non-Motivational vs. Motivational,531,0.6704,False,-0.0107,-0.1414,gain_risk_a_10,-0.1675,0.1166,-0.38854,0.06475
+15,PSA9XWV,posttest,Non-Motivational vs. Motivational,531,0.6704,False,-0.0107,-0.1414,gain_risk_a_20,-0.20021,0.09607,-0.37294,0.01192
+15,PSA9XWV,posttest,Non-Motivational vs. Motivational,531,0.6704,False,-0.0107,-0.1414,gain_risk_a_30,-0.18312,0.08146,-0.33255,-0.01574
+15,PSA9XWV,posttest,Non-Motivational vs. Motivational,531,0.6704,False,-0.0107,-0.1414,autoc_risk_a,-0.11482,0.05688,-0.21864,0.00036
+15,PSA9XWV,posttest,Non-Motivational vs. Motivational,531,0.6704,False,-0.0107,-0.1414,gain_risk_b_10,-0.149,0.13644,-0.39829,0.11933
+15,PSA9XWV,posttest,Non-Motivational vs. Motivational,531,0.6704,False,-0.0107,-0.1414,gain_risk_b_20,-0.13037,0.10463,-0.33247,0.07506
+15,PSA9XWV,posttest,Non-Motivational vs. Motivational,531,0.6704,False,-0.0107,-0.1414,gain_risk_b_30,-0.12711,0.09023,-0.29339,0.05645
+15,PSA9XWV,posttest,Non-Motivational vs. Motivational,531,0.6704,False,-0.0107,-0.1414,autoc_risk_b,-0.07249,0.06641,-0.19524,0.06429
+15,PSA9XWV,posttest,Non-Motivational vs. Motivational,531,0.6704,False,-0.0107,-0.1414,gain_risk_a_white_10,-0.05041,0.14133,-0.34288,0.20615
+15,PSA9XWV,posttest,Non-Motivational vs. Motivational,531,0.6704,False,-0.0107,-0.1414,gain_risk_a_white_20,-0.04647,0.09818,-0.23346,0.1557
+15,PSA9XWV,posttest,Non-Motivational vs. Motivational,531,0.6704,False,-0.0107,-0.1414,gain_risk_a_white_30,-0.08563,0.0801,-0.23875,0.07872
+15,PSA9XWV,posttest,Non-Motivational vs. Motivational,531,0.6704,False,-0.0107,-0.1414,autoc_risk_a_white,-0.06623,0.05702,-0.1715,0.05356
+15,PSA9XWV,posttest,Non-Motivational vs. Motivational,531,0.6704,False,-0.0107,-0.1414,gain_response_10,-0.18805,0.19222,-0.60893,0.16628
+15,PSA9XWV,posttest,Non-Motivational vs. Motivational,531,0.6704,False,-0.0107,-0.1414,gain_response_20,-0.0885,0.132,-0.37021,0.17545
+15,PSA9XWV,posttest,Non-Motivational vs. Motivational,531,0.6704,False,-0.0107,-0.1414,gain_response_30,-0.07338,0.09372,-0.26454,0.11037
+15,PSA9XWV,posttest,Non-Motivational vs. Motivational,531,0.6704,False,-0.0107,-0.1414,autoc_response,-0.07663,0.0703,-0.22587,0.0618
+15,PSA9XWV,posttest,Non-Motivational vs. Motivational,531,0.6704,False,-0.0107,-0.1414,gain_response_minus_risk_a_10,-0.02055,0.25515,-0.5639,0.43074
+15,PSA9XWV,posttest,Non-Motivational vs. Motivational,531,0.6704,False,-0.0107,-0.1414,gain_risk_b_minus_risk_a_10,0.01851,0.12419,-0.21688,0.2708
+15,PSA9XWV,posttest,Non-Motivational vs. Motivational,531,0.6704,False,-0.0107,-0.1414,gain_risk_a_white_minus_risk_a_10,0.11709,0.13305,-0.1577,0.367
+15,PSA9XWV,posttest,Non-Motivational vs. Motivational,531,0.6704,False,-0.0107,-0.1414,gain_response_minus_risk_a_20,0.11171,0.19607,-0.29117,0.47003
+15,PSA9XWV,posttest,Non-Motivational vs. Motivational,531,0.6704,False,-0.0107,-0.1414,gain_risk_b_minus_risk_a_20,0.06984,0.07704,-0.09181,0.21166
+15,PSA9XWV,posttest,Non-Motivational vs. Motivational,531,0.6704,False,-0.0107,-0.1414,gain_risk_a_white_minus_risk_a_20,0.15374,0.07799,0.00311,0.29982
+15,PSA9XWV,posttest,Non-Motivational vs. Motivational,531,0.6704,False,-0.0107,-0.1414,gain_response_minus_risk_a_30,0.10974,0.15547,-0.19917,0.40533
+15,PSA9XWV,posttest,Non-Motivational vs. Motivational,531,0.6704,False,-0.0107,-0.1414,gain_risk_b_minus_risk_a_30,0.05601,0.05301,-0.04769,0.15518
+15,PSA9XWV,posttest,Non-Motivational vs. Motivational,531,0.6704,False,-0.0107,-0.1414,gain_risk_a_white_minus_risk_a_30,0.0975,0.05762,-0.01502,0.21492
+15,PSA9XWV,posttest,Non-Motivational vs. Motivational,531,0.6704,False,-0.0107,-0.1414,autoc_response_minus_risk_a,0.03818,0.1116,-0.19201,0.24565
+15,PSA9XWV,posttest,Non-Motivational vs. Motivational,531,0.6704,False,-0.0107,-0.1414,autoc_risk_b_minus_risk_a,0.04233,0.03785,-0.02962,0.11891
+15,PSA9XWV,posttest,Non-Motivational vs. Motivational,531,0.6704,False,-0.0107,-0.1414,autoc_risk_a_white_minus_risk_a,0.04858,0.04103,-0.02998,0.12522
+16,PSAGF4,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,1758,0.4829,True,0.6228,0.3289,gain_risk_a_10,0.00873,0.07514,-0.15081,0.1331
+16,PSAGF4,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,1758,0.4829,True,0.6228,0.3289,gain_risk_a_20,0.01397,0.05521,-0.09459,0.12143
+16,PSAGF4,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,1758,0.4829,True,0.6228,0.3289,gain_risk_a_30,0.01198,0.04363,-0.07595,0.09566
+16,PSAGF4,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,1758,0.4829,True,0.6228,0.3289,autoc_risk_a,0.00536,0.03287,-0.05939,0.06601
+16,PSAGF4,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,1758,0.4829,True,0.6228,0.3289,gain_risk_b_10,-0.00166,0.08394,-0.16321,0.16659
+16,PSAGF4,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,1758,0.4829,True,0.6228,0.3289,gain_risk_b_20,0.02168,0.06033,-0.10424,0.1354
+16,PSAGF4,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,1758,0.4829,True,0.6228,0.3289,gain_risk_b_30,0.00425,0.04889,-0.09032,0.09494
+16,PSAGF4,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,1758,0.4829,True,0.6228,0.3289,autoc_risk_b,-0.00179,0.03533,-0.07087,0.07208
+16,PSAGF4,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,1758,0.4829,True,0.6228,0.3289,gain_risk_a_white_10,0.10171,0.09365,-0.08024,0.28028
+16,PSAGF4,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,1758,0.4829,True,0.6228,0.3289,gain_risk_a_white_20,0.07943,0.06207,-0.04084,0.19661
+16,PSAGF4,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,1758,0.4829,True,0.6228,0.3289,gain_risk_a_white_30,0.06733,0.04758,-0.02649,0.15704
+16,PSAGF4,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,1758,0.4829,True,0.6228,0.3289,autoc_risk_a_white,0.04657,0.03553,-0.02321,0.11284
+16,PSAGF4,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,1758,0.4829,True,0.6228,0.3289,gain_response_10,0.105,0.08697,-0.07569,0.27396
+16,PSAGF4,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,1758,0.4829,True,0.6228,0.3289,gain_response_20,0.06996,0.05655,-0.03593,0.18187
+16,PSAGF4,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,1758,0.4829,True,0.6228,0.3289,gain_response_30,0.05159,0.04137,-0.03349,0.13012
+16,PSAGF4,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,1758,0.4829,True,0.6228,0.3289,autoc_response,0.02095,0.03331,-0.04119,0.08543
+16,PSAGF4,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,1758,0.4829,True,0.6228,0.3289,gain_response_minus_risk_a_10,0.09627,0.0896,-0.06098,0.28779
+16,PSAGF4,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,1758,0.4829,True,0.6228,0.3289,gain_risk_b_minus_risk_a_10,-0.01039,0.06928,-0.13315,0.13677
+16,PSAGF4,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,1758,0.4829,True,0.6228,0.3289,gain_risk_a_white_minus_risk_a_10,0.09298,0.092,-0.06899,0.2908
+16,PSAGF4,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,1758,0.4829,True,0.6228,0.3289,gain_response_minus_risk_a_20,0.05599,0.0611,-0.05595,0.18285
+16,PSAGF4,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,1758,0.4829,True,0.6228,0.3289,gain_risk_b_minus_risk_a_20,0.00771,0.04614,-0.09403,0.09112
+16,PSAGF4,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,1758,0.4829,True,0.6228,0.3289,gain_risk_a_white_minus_risk_a_20,0.06546,0.05826,-0.04786,0.17585
+16,PSAGF4,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,1758,0.4829,True,0.6228,0.3289,gain_response_minus_risk_a_30,0.03961,0.04538,-0.04673,0.13014
+16,PSAGF4,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,1758,0.4829,True,0.6228,0.3289,gain_risk_b_minus_risk_a_30,-0.00773,0.03456,-0.07948,0.06067
+16,PSAGF4,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,1758,0.4829,True,0.6228,0.3289,gain_risk_a_white_minus_risk_a_30,0.05535,0.04151,-0.0272,0.13602
+16,PSAGF4,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,1758,0.4829,True,0.6228,0.3289,autoc_response_minus_risk_a,0.01559,0.03155,-0.04689,0.07988
+16,PSAGF4,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,1758,0.4829,True,0.6228,0.3289,autoc_risk_b_minus_risk_a,-0.00715,0.02549,-0.0567,0.04184
+16,PSAGF4,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,1758,0.4829,True,0.6228,0.3289,autoc_risk_a_white_minus_risk_a,0.04121,0.03194,-0.01929,0.10718
+17,PSAHQV,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,5288,0.5021,True,0.5154,0.199,gain_risk_a_10,-0.04887,0.06611,-0.16774,0.08714
+17,PSAHQV,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,5288,0.5021,True,0.5154,0.199,gain_risk_a_20,0.00839,0.04436,-0.07775,0.09288
+17,PSAHQV,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,5288,0.5021,True,0.5154,0.199,gain_risk_a_30,0.01636,0.03281,-0.05096,0.07642
+17,PSAHQV,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,5288,0.5021,True,0.5154,0.199,autoc_risk_a,0.00234,0.0253,-0.04694,0.05054
+17,PSAHQV,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,5288,0.5021,True,0.5154,0.199,gain_risk_b_10,0.02498,0.07089,-0.11278,0.15558
+17,PSAHQV,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,5288,0.5021,True,0.5154,0.199,gain_risk_b_20,0.01297,0.0465,-0.08092,0.10169
+17,PSAHQV,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,5288,0.5021,True,0.5154,0.199,gain_risk_b_30,-0.00395,0.0335,-0.07025,0.06256
+17,PSAHQV,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,5288,0.5021,True,0.5154,0.199,autoc_risk_b,-0.00266,0.0269,-0.05548,0.04867
+17,PSAHQV,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,5288,0.5021,True,0.5154,0.199,gain_risk_a_white_10,0.01231,0.07997,-0.13906,0.16798
+17,PSAHQV,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,5288,0.5021,True,0.5154,0.199,gain_risk_a_white_20,0.00142,0.05067,-0.0966,0.1048
+17,PSAHQV,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,5288,0.5021,True,0.5154,0.199,gain_risk_a_white_30,0.00449,0.03661,-0.06988,0.06926
+17,PSAHQV,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,5288,0.5021,True,0.5154,0.199,autoc_risk_a_white,0.00727,0.03035,-0.05079,0.06716
+17,PSAHQV,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,5288,0.5021,True,0.5154,0.199,gain_response_10,0.02954,0.05655,-0.08529,0.13944
+17,PSAHQV,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,5288,0.5021,True,0.5154,0.199,gain_response_20,0.0243,0.03543,-0.04717,0.0931
+17,PSAHQV,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,5288,0.5021,True,0.5154,0.199,gain_response_30,0.01274,0.02534,-0.03905,0.06243
+17,PSAHQV,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,5288,0.5021,True,0.5154,0.199,autoc_response,0.01325,0.02112,-0.03045,0.05485
+17,PSAHQV,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,5288,0.5021,True,0.5154,0.199,gain_response_minus_risk_a_10,0.07841,0.06766,-0.05672,0.20265
+17,PSAHQV,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,5288,0.5021,True,0.5154,0.199,gain_risk_b_minus_risk_a_10,0.07385,0.04285,-0.01691,0.14815
+17,PSAHQV,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,5288,0.5021,True,0.5154,0.199,gain_risk_a_white_minus_risk_a_10,0.06119,0.06592,-0.06449,0.19073
+17,PSAHQV,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,5288,0.5021,True,0.5154,0.199,gain_response_minus_risk_a_20,0.01591,0.04306,-0.06741,0.10088
+17,PSAHQV,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,5288,0.5021,True,0.5154,0.199,gain_risk_b_minus_risk_a_20,0.00458,0.02682,-0.04514,0.05654
+17,PSAHQV,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,5288,0.5021,True,0.5154,0.199,gain_risk_a_white_minus_risk_a_20,-0.00696,0.04043,-0.08342,0.07353
+17,PSAHQV,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,5288,0.5021,True,0.5154,0.199,gain_response_minus_risk_a_30,-0.00362,0.03093,-0.06248,0.05748
+17,PSAHQV,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,5288,0.5021,True,0.5154,0.199,gain_risk_b_minus_risk_a_30,-0.02031,0.02021,-0.05662,0.02011
+17,PSAHQV,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,5288,0.5021,True,0.5154,0.199,gain_risk_a_white_minus_risk_a_30,-0.01186,0.02809,-0.06793,0.04131
+17,PSAHQV,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,5288,0.5021,True,0.5154,0.199,autoc_response_minus_risk_a,0.01091,0.02429,-0.03705,0.05996
+17,PSAHQV,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,5288,0.5021,True,0.5154,0.199,autoc_risk_b_minus_risk_a,-0.005,0.01404,-0.0337,0.02105
+17,PSAHQV,problems to mastery,No Feedback vs. Common Wrong Answer Feedback,5288,0.5021,True,0.5154,0.199,autoc_risk_a_white_minus_risk_a,0.00493,0.02317,-0.03962,0.05117
+18,PSAKUSU,problems to mastery,Non-Motivational vs. Motivational,990,0.6889,False,0.4688,0.2079,gain_risk_a_10,-0.14032,0.10824,-0.37651,0.05209
+18,PSAKUSU,problems to mastery,Non-Motivational vs. Motivational,990,0.6889,False,0.4688,0.2079,gain_risk_a_20,-0.11669,0.07138,-0.26824,0.01542
+18,PSAKUSU,problems to mastery,Non-Motivational vs. Motivational,990,0.6889,False,0.4688,0.2079,gain_risk_a_30,-0.10257,0.0541,-0.21718,-0.01454
+18,PSAKUSU,problems to mastery,Non-Motivational vs. Motivational,990,0.6889,False,0.4688,0.2079,autoc_risk_a,-0.11153,0.04529,-0.20115,-0.02474
+18,PSAKUSU,problems to mastery,Non-Motivational vs. Motivational,990,0.6889,False,0.4688,0.2079,gain_risk_b_10,-0.11062,0.11381,-0.34771,0.10662
+18,PSAKUSU,problems to mastery,Non-Motivational vs. Motivational,990,0.6889,False,0.4688,0.2079,gain_risk_b_20,-0.04541,0.07581,-0.18461,0.1071
+18,PSAKUSU,problems to mastery,Non-Motivational vs. Motivational,990,0.6889,False,0.4688,0.2079,gain_risk_b_30,-0.0267,0.05918,-0.1409,0.09241
+18,PSAKUSU,problems to mastery,Non-Motivational vs. Motivational,990,0.6889,False,0.4688,0.2079,autoc_risk_b,-0.03698,0.04499,-0.12148,0.05184
+18,PSAKUSU,problems to mastery,Non-Motivational vs. Motivational,990,0.6889,False,0.4688,0.2079,gain_risk_a_white_10,-0.07339,0.14071,-0.35022,0.1996
+18,PSAKUSU,problems to mastery,Non-Motivational vs. Motivational,990,0.6889,False,0.4688,0.2079,gain_risk_a_white_20,-0.08714,0.08372,-0.24824,0.08099
+18,PSAKUSU,problems to mastery,Non-Motivational vs. Motivational,990,0.6889,False,0.4688,0.2079,gain_risk_a_white_30,-0.03939,0.05818,-0.15527,0.07212
+18,PSAKUSU,problems to mastery,Non-Motivational vs. Motivational,990,0.6889,False,0.4688,0.2079,autoc_risk_a_white,-0.04019,0.05184,-0.14573,0.05813
+18,PSAKUSU,problems to mastery,Non-Motivational vs. Motivational,990,0.6889,False,0.4688,0.2079,gain_response_10,-0.29854,0.12541,-0.51421,-0.03731
+18,PSAKUSU,problems to mastery,Non-Motivational vs. Motivational,990,0.6889,False,0.4688,0.2079,gain_response_20,-0.18189,0.08429,-0.34824,-0.02275
+18,PSAKUSU,problems to mastery,Non-Motivational vs. Motivational,990,0.6889,False,0.4688,0.2079,gain_response_30,-0.11021,0.062,-0.22878,0.00497
+18,PSAKUSU,problems to mastery,Non-Motivational vs. Motivational,990,0.6889,False,0.4688,0.2079,autoc_response,-0.10117,0.048,-0.19161,-0.00705
+18,PSAKUSU,problems to mastery,Non-Motivational vs. Motivational,990,0.6889,False,0.4688,0.2079,gain_response_minus_risk_a_10,-0.15822,0.12589,-0.36671,0.11987
+18,PSAKUSU,problems to mastery,Non-Motivational vs. Motivational,990,0.6889,False,0.4688,0.2079,gain_risk_b_minus_risk_a_10,0.0297,0.12396,-0.19627,0.27957
+18,PSAKUSU,problems to mastery,Non-Motivational vs. Motivational,990,0.6889,False,0.4688,0.2079,gain_risk_a_white_minus_risk_a_10,0.06693,0.14455,-0.18448,0.38204
+18,PSAKUSU,problems to mastery,Non-Motivational vs. Motivational,990,0.6889,False,0.4688,0.2079,gain_response_minus_risk_a_20,-0.06521,0.08219,-0.2332,0.10567
+18,PSAKUSU,problems to mastery,Non-Motivational vs. Motivational,990,0.6889,False,0.4688,0.2079,gain_risk_b_minus_risk_a_20,0.07127,0.0848,-0.08385,0.23606
+18,PSAKUSU,problems to mastery,Non-Motivational vs. Motivational,990,0.6889,False,0.4688,0.2079,gain_risk_a_white_minus_risk_a_20,0.02954,0.08781,-0.13469,0.22484
+18,PSAKUSU,problems to mastery,Non-Motivational vs. Motivational,990,0.6889,False,0.4688,0.2079,gain_response_minus_risk_a_30,-0.00764,0.06404,-0.12565,0.12586
+18,PSAKUSU,problems to mastery,Non-Motivational vs. Motivational,990,0.6889,False,0.4688,0.2079,gain_risk_b_minus_risk_a_30,0.07587,0.06756,-0.04904,0.21466
+18,PSAKUSU,problems to mastery,Non-Motivational vs. Motivational,990,0.6889,False,0.4688,0.2079,gain_risk_a_white_minus_risk_a_30,0.06318,0.06123,-0.04378,0.20104
+18,PSAKUSU,problems to mastery,Non-Motivational vs. Motivational,990,0.6889,False,0.4688,0.2079,autoc_response_minus_risk_a,0.01036,0.048,-0.07991,0.10179
+18,PSAKUSU,problems to mastery,Non-Motivational vs. Motivational,990,0.6889,False,0.4688,0.2079,autoc_risk_b_minus_risk_a,0.07455,0.04781,-0.01949,0.163
+18,PSAKUSU,problems to mastery,Non-Motivational vs. Motivational,990,0.6889,False,0.4688,0.2079,autoc_risk_a_white_minus_risk_a,0.07134,0.0528,-0.03223,0.17292
+19,PSAR9Y9,problems to mastery,Non-Adaptive vs. Adaptive,1271,0.4972,True,0.4502,0.2104,gain_risk_a_10,-0.15231,0.13175,-0.42418,0.07895
+19,PSAR9Y9,problems to mastery,Non-Adaptive vs. Adaptive,1271,0.4972,True,0.4502,0.2104,gain_risk_a_20,-0.12827,0.09066,-0.30828,0.04502
+19,PSAR9Y9,problems to mastery,Non-Adaptive vs. Adaptive,1271,0.4972,True,0.4502,0.2104,gain_risk_a_30,-0.09213,0.0665,-0.22311,0.03147
+19,PSAR9Y9,problems to mastery,Non-Adaptive vs. Adaptive,1271,0.4972,True,0.4502,0.2104,autoc_risk_a,-0.07952,0.05163,-0.18059,0.01707
+19,PSAR9Y9,problems to mastery,Non-Adaptive vs. Adaptive,1271,0.4972,True,0.4502,0.2104,gain_risk_b_10,-0.2445,0.15834,-0.53243,0.07259
+19,PSAR9Y9,problems to mastery,Non-Adaptive vs. Adaptive,1271,0.4972,True,0.4502,0.2104,gain_risk_b_20,-0.12016,0.09918,-0.31547,0.07574
+19,PSAR9Y9,problems to mastery,Non-Adaptive vs. Adaptive,1271,0.4972,True,0.4502,0.2104,gain_risk_b_30,-0.06107,0.07148,-0.20475,0.06659
+19,PSAR9Y9,problems to mastery,Non-Adaptive vs. Adaptive,1271,0.4972,True,0.4502,0.2104,autoc_risk_b,-0.08191,0.05948,-0.20583,0.03334
+19,PSAR9Y9,problems to mastery,Non-Adaptive vs. Adaptive,1271,0.4972,True,0.4502,0.2104,gain_risk_a_white_10,0.00849,0.13699,-0.25928,0.26698
+19,PSAR9Y9,problems to mastery,Non-Adaptive vs. Adaptive,1271,0.4972,True,0.4502,0.2104,gain_risk_a_white_20,-0.07234,0.08973,-0.24782,0.10185
+19,PSAR9Y9,problems to mastery,Non-Adaptive vs. Adaptive,1271,0.4972,True,0.4502,0.2104,gain_risk_a_white_30,-0.0719,0.06543,-0.20245,0.04793
+19,PSAR9Y9,problems to mastery,Non-Adaptive vs. Adaptive,1271,0.4972,True,0.4502,0.2104,autoc_risk_a_white,-0.0041,0.04893,-0.09957,0.08941
+19,PSAR9Y9,problems to mastery,Non-Adaptive vs. Adaptive,1271,0.4972,True,0.4502,0.2104,gain_response_10,-0.11121,0.08502,-0.30126,0.03163
+19,PSAR9Y9,problems to mastery,Non-Adaptive vs. Adaptive,1271,0.4972,True,0.4502,0.2104,gain_response_20,-0.05097,0.0608,-0.17703,0.05973
+19,PSAR9Y9,problems to mastery,Non-Adaptive vs. Adaptive,1271,0.4972,True,0.4502,0.2104,gain_response_30,-0.04086,0.04941,-0.14462,0.04846
+19,PSAR9Y9,problems to mastery,Non-Adaptive vs. Adaptive,1271,0.4972,True,0.4502,0.2104,autoc_response,-0.03705,0.03521,-0.10622,0.02913
+19,PSAR9Y9,problems to mastery,Non-Adaptive vs. Adaptive,1271,0.4972,True,0.4502,0.2104,gain_response_minus_risk_a_10,0.0411,0.1336,-0.2293,0.29568
+19,PSAR9Y9,problems to mastery,Non-Adaptive vs. Adaptive,1271,0.4972,True,0.4502,0.2104,gain_risk_b_minus_risk_a_10,-0.09218,0.10632,-0.27557,0.13677
+19,PSAR9Y9,problems to mastery,Non-Adaptive vs. Adaptive,1271,0.4972,True,0.4502,0.2104,gain_risk_a_white_minus_risk_a_10,0.1608,0.11743,-0.06373,0.4009
+19,PSAR9Y9,problems to mastery,Non-Adaptive vs. Adaptive,1271,0.4972,True,0.4502,0.2104,gain_response_minus_risk_a_20,0.0773,0.08979,-0.1023,0.2537
+19,PSAR9Y9,problems to mastery,Non-Adaptive vs. Adaptive,1271,0.4972,True,0.4502,0.2104,gain_risk_b_minus_risk_a_20,0.00811,0.05845,-0.10755,0.11782
+19,PSAR9Y9,problems to mastery,Non-Adaptive vs. Adaptive,1271,0.4972,True,0.4502,0.2104,gain_risk_a_white_minus_risk_a_20,0.05593,0.07157,-0.0786,0.19266
+19,PSAR9Y9,problems to mastery,Non-Adaptive vs. Adaptive,1271,0.4972,True,0.4502,0.2104,gain_response_minus_risk_a_30,0.05127,0.07143,-0.08634,0.18257
+19,PSAR9Y9,problems to mastery,Non-Adaptive vs. Adaptive,1271,0.4972,True,0.4502,0.2104,gain_risk_b_minus_risk_a_30,0.03105,0.03864,-0.05131,0.10197
+19,PSAR9Y9,problems to mastery,Non-Adaptive vs. Adaptive,1271,0.4972,True,0.4502,0.2104,gain_risk_a_white_minus_risk_a_30,0.02022,0.05056,-0.08352,0.11128
+19,PSAR9Y9,problems to mastery,Non-Adaptive vs. Adaptive,1271,0.4972,True,0.4502,0.2104,autoc_response_minus_risk_a,0.04246,0.05336,-0.05952,0.14675
+19,PSAR9Y9,problems to mastery,Non-Adaptive vs. Adaptive,1271,0.4972,True,0.4502,0.2104,autoc_risk_b_minus_risk_a,-0.0024,0.03296,-0.06609,0.05923
+19,PSAR9Y9,problems to mastery,Non-Adaptive vs. Adaptive,1271,0.4972,True,0.4502,0.2104,autoc_risk_a_white_minus_risk_a,0.07542,0.03976,0.00063,0.15248
+20,PSATNB2,problems to mastery,Answer Only vs. Scaffolding,685,0.508,True,0.4944,0.2903,gain_risk_a_10,-0.04861,0.15447,-0.34802,0.2376
+20,PSATNB2,problems to mastery,Answer Only vs. Scaffolding,685,0.508,True,0.4944,0.2903,gain_risk_a_20,-0.03682,0.09741,-0.22356,0.15607
+20,PSATNB2,problems to mastery,Answer Only vs. Scaffolding,685,0.508,True,0.4944,0.2903,gain_risk_a_30,-0.00167,0.07643,-0.14529,0.15171
+20,PSATNB2,problems to mastery,Answer Only vs. Scaffolding,685,0.508,True,0.4944,0.2903,autoc_risk_a,-0.00821,0.06005,-0.12808,0.11256
+20,PSATNB2,problems to mastery,Answer Only vs. Scaffolding,685,0.508,True,0.4944,0.2903,gain_risk_b_10,0.09756,0.15371,-0.19944,0.4192
+20,PSATNB2,problems to mastery,Answer Only vs. Scaffolding,685,0.508,True,0.4944,0.2903,gain_risk_b_20,-0.00053,0.09648,-0.18284,0.18897
+20,PSATNB2,problems to mastery,Answer Only vs. Scaffolding,685,0.508,True,0.4944,0.2903,gain_risk_b_30,0.03036,0.07475,-0.1162,0.17647
+20,PSATNB2,problems to mastery,Answer Only vs. Scaffolding,685,0.508,True,0.4944,0.2903,autoc_risk_b,0.04547,0.06041,-0.0731,0.16504
+20,PSATNB2,problems to mastery,Answer Only vs. Scaffolding,685,0.508,True,0.4944,0.2903,gain_risk_a_white_10,0.09601,0.16442,-0.26396,0.39883
+20,PSATNB2,problems to mastery,Answer Only vs. Scaffolding,685,0.508,True,0.4944,0.2903,gain_risk_a_white_20,0.01442,0.10774,-0.20049,0.22569
+20,PSATNB2,problems to mastery,Answer Only vs. Scaffolding,685,0.508,True,0.4944,0.2903,gain_risk_a_white_30,0.00635,0.08426,-0.14707,0.18265
+20,PSATNB2,problems to mastery,Answer Only vs. Scaffolding,685,0.508,True,0.4944,0.2903,autoc_risk_a_white,0.0127,0.06526,-0.11719,0.1445
+20,PSATNB2,problems to mastery,Answer Only vs. Scaffolding,685,0.508,True,0.4944,0.2903,gain_response_10,-0.12624,0.09308,-0.31834,0.04229
+20,PSATNB2,problems to mastery,Answer Only vs. Scaffolding,685,0.508,True,0.4944,0.2903,gain_response_20,-0.14142,0.06669,-0.27395,-0.0073
+20,PSATNB2,problems to mastery,Answer Only vs. Scaffolding,685,0.508,True,0.4944,0.2903,gain_response_30,-0.12775,0.05133,-0.22909,-0.0315
+20,PSATNB2,problems to mastery,Answer Only vs. Scaffolding,685,0.508,True,0.4944,0.2903,autoc_response,-0.09074,0.03803,-0.16363,-0.01225
+20,PSATNB2,problems to mastery,Answer Only vs. Scaffolding,685,0.508,True,0.4944,0.2903,gain_response_minus_risk_a_10,-0.07763,0.15617,-0.40955,0.20919
+20,PSATNB2,problems to mastery,Answer Only vs. Scaffolding,685,0.508,True,0.4944,0.2903,gain_risk_b_minus_risk_a_10,0.14617,0.0965,-0.03003,0.33848
+20,PSATNB2,problems to mastery,Answer Only vs. Scaffolding,685,0.508,True,0.4944,0.2903,gain_risk_a_white_minus_risk_a_10,0.14462,0.12558,-0.11702,0.36914
+20,PSATNB2,problems to mastery,Answer Only vs. Scaffolding,685,0.508,True,0.4944,0.2903,gain_response_minus_risk_a_20,-0.1046,0.09293,-0.28573,0.08018
+20,PSATNB2,problems to mastery,Answer Only vs. Scaffolding,685,0.508,True,0.4944,0.2903,gain_risk_b_minus_risk_a_20,0.03629,0.06073,-0.083,0.15508
+20,PSATNB2,problems to mastery,Answer Only vs. Scaffolding,685,0.508,True,0.4944,0.2903,gain_risk_a_white_minus_risk_a_20,0.05124,0.0788,-0.10757,0.19294
+20,PSATNB2,problems to mastery,Answer Only vs. Scaffolding,685,0.508,True,0.4944,0.2903,gain_response_minus_risk_a_30,-0.12608,0.07236,-0.27008,0.00958
+20,PSATNB2,problems to mastery,Answer Only vs. Scaffolding,685,0.508,True,0.4944,0.2903,gain_risk_b_minus_risk_a_30,0.03203,0.04747,-0.06804,0.11559
+20,PSATNB2,problems to mastery,Answer Only vs. Scaffolding,685,0.508,True,0.4944,0.2903,gain_risk_a_white_minus_risk_a_30,0.00802,0.05911,-0.10476,0.12459
+20,PSATNB2,problems to mastery,Answer Only vs. Scaffolding,685,0.508,True,0.4944,0.2903,autoc_response_minus_risk_a,-0.08253,0.05581,-0.19739,0.02549
+20,PSATNB2,problems to mastery,Answer Only vs. Scaffolding,685,0.508,True,0.4944,0.2903,autoc_risk_b_minus_risk_a,0.05368,0.02929,-0.00663,0.11007
+20,PSATNB2,problems to mastery,Answer Only vs. Scaffolding,685,0.508,True,0.4944,0.2903,autoc_risk_a_white_minus_risk_a,0.02091,0.04481,-0.06198,0.10656
+21,PSATNB2,problems to mastery,Answer Only vs. Video Scaffolding,698,0.5172,True,0.5307,0.3075,gain_risk_a_10,0.2954,0.15081,-0.00356,0.58547
+21,PSATNB2,problems to mastery,Answer Only vs. Video Scaffolding,698,0.5172,True,0.5307,0.3075,gain_risk_a_20,0.21642,0.10089,0.028,0.40954
+21,PSATNB2,problems to mastery,Answer Only vs. Video Scaffolding,698,0.5172,True,0.5307,0.3075,gain_risk_a_30,0.15323,0.07795,0.0077,0.31707
+21,PSATNB2,problems to mastery,Answer Only vs. Video Scaffolding,698,0.5172,True,0.5307,0.3075,autoc_risk_a,0.13479,0.06059,0.01726,0.24926
+21,PSATNB2,problems to mastery,Answer Only vs. Video Scaffolding,698,0.5172,True,0.5307,0.3075,gain_risk_b_10,0.15642,0.12634,-0.10649,0.39556
+21,PSATNB2,problems to mastery,Answer Only vs. Video Scaffolding,698,0.5172,True,0.5307,0.3075,gain_risk_b_20,0.12089,0.09118,-0.05049,0.31109
+21,PSATNB2,problems to mastery,Answer Only vs. Video Scaffolding,698,0.5172,True,0.5307,0.3075,gain_risk_b_30,0.1104,0.07521,-0.04004,0.25285
+21,PSATNB2,problems to mastery,Answer Only vs. Video Scaffolding,698,0.5172,True,0.5307,0.3075,autoc_risk_b,0.06094,0.05325,-0.03872,0.16892
+21,PSATNB2,problems to mastery,Answer Only vs. Video Scaffolding,698,0.5172,True,0.5307,0.3075,gain_risk_a_white_10,0.48581,0.16436,0.16821,0.80754
+21,PSATNB2,problems to mastery,Answer Only vs. Video Scaffolding,698,0.5172,True,0.5307,0.3075,gain_risk_a_white_20,0.28274,0.1069,0.09645,0.50366
+21,PSATNB2,problems to mastery,Answer Only vs. Video Scaffolding,698,0.5172,True,0.5307,0.3075,gain_risk_a_white_30,0.18802,0.08201,0.04526,0.3658
+21,PSATNB2,problems to mastery,Answer Only vs. Video Scaffolding,698,0.5172,True,0.5307,0.3075,autoc_risk_a_white,0.16786,0.06334,0.05391,0.30442
+21,PSATNB2,problems to mastery,Answer Only vs. Video Scaffolding,698,0.5172,True,0.5307,0.3075,gain_response_10,0.48179,0.15244,0.15669,0.74825
+21,PSATNB2,problems to mastery,Answer Only vs. Video Scaffolding,698,0.5172,True,0.5307,0.3075,gain_response_20,0.25745,0.10798,0.03861,0.47076
+21,PSATNB2,problems to mastery,Answer Only vs. Video Scaffolding,698,0.5172,True,0.5307,0.3075,gain_response_30,0.1318,0.07823,-0.00798,0.30118
+21,PSATNB2,problems to mastery,Answer Only vs. Video Scaffolding,698,0.5172,True,0.5307,0.3075,autoc_response,0.15552,0.05752,0.0494,0.2726
+21,PSATNB2,problems to mastery,Answer Only vs. Video Scaffolding,698,0.5172,True,0.5307,0.3075,gain_response_minus_risk_a_10,0.18639,0.15024,-0.10674,0.48145
+21,PSATNB2,problems to mastery,Answer Only vs. Video Scaffolding,698,0.5172,True,0.5307,0.3075,gain_risk_b_minus_risk_a_10,-0.13898,0.12563,-0.41316,0.09917
+21,PSATNB2,problems to mastery,Answer Only vs. Video Scaffolding,698,0.5172,True,0.5307,0.3075,gain_risk_a_white_minus_risk_a_10,0.19041,0.11408,-0.01318,0.44423
+21,PSATNB2,problems to mastery,Answer Only vs. Video Scaffolding,698,0.5172,True,0.5307,0.3075,gain_response_minus_risk_a_20,0.04103,0.10491,-0.15326,0.24725
+21,PSATNB2,problems to mastery,Answer Only vs. Video Scaffolding,698,0.5172,True,0.5307,0.3075,gain_risk_b_minus_risk_a_20,-0.09553,0.0805,-0.24543,0.06328
+21,PSATNB2,problems to mastery,Answer Only vs. Video Scaffolding,698,0.5172,True,0.5307,0.3075,gain_risk_a_white_minus_risk_a_20,0.06632,0.07656,-0.07406,0.22693
+21,PSATNB2,problems to mastery,Answer Only vs. Video Scaffolding,698,0.5172,True,0.5307,0.3075,gain_response_minus_risk_a_30,-0.02143,0.07827,-0.17434,0.13737
+21,PSATNB2,problems to mastery,Answer Only vs. Video Scaffolding,698,0.5172,True,0.5307,0.3075,gain_risk_b_minus_risk_a_30,-0.04283,0.06341,-0.18511,0.06657
+21,PSATNB2,problems to mastery,Answer Only vs. Video Scaffolding,698,0.5172,True,0.5307,0.3075,gain_risk_a_white_minus_risk_a_30,0.0348,0.06265,-0.09022,0.15799
+21,PSATNB2,problems to mastery,Answer Only vs. Video Scaffolding,698,0.5172,True,0.5307,0.3075,autoc_response_minus_risk_a,0.02073,0.05401,-0.07782,0.13085
+21,PSATNB2,problems to mastery,Answer Only vs. Video Scaffolding,698,0.5172,True,0.5307,0.3075,autoc_risk_b_minus_risk_a,-0.07385,0.04544,-0.16764,0.00943
+21,PSATNB2,problems to mastery,Answer Only vs. Video Scaffolding,698,0.5172,True,0.5307,0.3075,autoc_risk_a_white_minus_risk_a,0.03306,0.03963,-0.04152,0.11556
+22,PSATNB2,problems to mastery,Scaffolding vs. Video Scaffolding,709,0.5092,True,0.5143,0.2856,gain_risk_a_10,0.01531,0.13868,-0.26061,0.29574
+22,PSATNB2,problems to mastery,Scaffolding vs. Video Scaffolding,709,0.5092,True,0.5143,0.2856,gain_risk_a_20,0.07077,0.09429,-0.10609,0.26002
+22,PSATNB2,problems to mastery,Scaffolding vs. Video Scaffolding,709,0.5092,True,0.5143,0.2856,gain_risk_a_30,0.08537,0.07364,-0.06864,0.21492
+22,PSATNB2,problems to mastery,Scaffolding vs. Video Scaffolding,709,0.5092,True,0.5143,0.2856,autoc_risk_a,0.03576,0.05703,-0.07992,0.1386
+22,PSATNB2,problems to mastery,Scaffolding vs. Video Scaffolding,709,0.5092,True,0.5143,0.2856,gain_risk_b_10,0.05332,0.12044,-0.17891,0.30237
+22,PSATNB2,problems to mastery,Scaffolding vs. Video Scaffolding,709,0.5092,True,0.5143,0.2856,gain_risk_b_20,0.01113,0.09315,-0.16645,0.1889
+22,PSATNB2,problems to mastery,Scaffolding vs. Video Scaffolding,709,0.5092,True,0.5143,0.2856,gain_risk_b_30,0.01399,0.07521,-0.13004,0.14906
+22,PSATNB2,problems to mastery,Scaffolding vs. Video Scaffolding,709,0.5092,True,0.5143,0.2856,autoc_risk_b,-0.00702,0.05441,-0.10736,0.09436
+22,PSATNB2,problems to mastery,Scaffolding vs. Video Scaffolding,709,0.5092,True,0.5143,0.2856,gain_risk_a_white_10,0.12452,0.1489,-0.15808,0.4187
+22,PSATNB2,problems to mastery,Scaffolding vs. Video Scaffolding,709,0.5092,True,0.5143,0.2856,gain_risk_a_white_20,0.13147,0.10261,-0.06848,0.33528
+22,PSATNB2,problems to mastery,Scaffolding vs. Video Scaffolding,709,0.5092,True,0.5143,0.2856,gain_risk_a_white_30,0.15853,0.07986,-0.00987,0.30197
+22,PSATNB2,problems to mastery,Scaffolding vs. Video Scaffolding,709,0.5092,True,0.5143,0.2856,autoc_risk_a_white,0.08157,0.05955,-0.04123,0.19579
+22,PSATNB2,problems to mastery,Scaffolding vs. Video Scaffolding,709,0.5092,True,0.5143,0.2856,gain_response_10,0.25496,0.14756,-0.04715,0.5351
+22,PSATNB2,problems to mastery,Scaffolding vs. Video Scaffolding,709,0.5092,True,0.5143,0.2856,gain_response_20,0.17918,0.0962,-0.02076,0.37318
+22,PSATNB2,problems to mastery,Scaffolding vs. Video Scaffolding,709,0.5092,True,0.5143,0.2856,gain_response_30,0.12815,0.07386,-0.0214,0.27241
+22,PSATNB2,problems to mastery,Scaffolding vs. Video Scaffolding,709,0.5092,True,0.5143,0.2856,autoc_response,0.0897,0.05414,-0.0253,0.19427
+22,PSATNB2,problems to mastery,Scaffolding vs. Video Scaffolding,709,0.5092,True,0.5143,0.2856,gain_response_minus_risk_a_10,0.23965,0.16092,-0.0849,0.54229
+22,PSATNB2,problems to mastery,Scaffolding vs. Video Scaffolding,709,0.5092,True,0.5143,0.2856,gain_risk_b_minus_risk_a_10,0.03801,0.10539,-0.18079,0.24567
+22,PSATNB2,problems to mastery,Scaffolding vs. Video Scaffolding,709,0.5092,True,0.5143,0.2856,gain_risk_a_white_minus_risk_a_10,0.10921,0.16839,-0.20065,0.44446
+22,PSATNB2,problems to mastery,Scaffolding vs. Video Scaffolding,709,0.5092,True,0.5143,0.2856,gain_response_minus_risk_a_20,0.10841,0.10611,-0.11187,0.28974
+22,PSATNB2,problems to mastery,Scaffolding vs. Video Scaffolding,709,0.5092,True,0.5143,0.2856,gain_risk_b_minus_risk_a_20,-0.05964,0.07355,-0.2044,0.0854
+22,PSATNB2,problems to mastery,Scaffolding vs. Video Scaffolding,709,0.5092,True,0.5143,0.2856,gain_risk_a_white_minus_risk_a_20,0.0607,0.09214,-0.11227,0.2419
+22,PSATNB2,problems to mastery,Scaffolding vs. Video Scaffolding,709,0.5092,True,0.5143,0.2856,gain_response_minus_risk_a_30,0.04278,0.08279,-0.1147,0.20768
+22,PSATNB2,problems to mastery,Scaffolding vs. Video Scaffolding,709,0.5092,True,0.5143,0.2856,gain_risk_b_minus_risk_a_30,-0.07138,0.05865,-0.19194,0.04487
+22,PSATNB2,problems to mastery,Scaffolding vs. Video Scaffolding,709,0.5092,True,0.5143,0.2856,gain_risk_a_white_minus_risk_a_30,0.07316,0.06749,-0.06573,0.19701
+22,PSATNB2,problems to mastery,Scaffolding vs. Video Scaffolding,709,0.5092,True,0.5143,0.2856,autoc_response_minus_risk_a,0.05394,0.05808,-0.06375,0.16726
+22,PSATNB2,problems to mastery,Scaffolding vs. Video Scaffolding,709,0.5092,True,0.5143,0.2856,autoc_risk_b_minus_risk_a,-0.04278,0.03957,-0.11915,0.04075
+22,PSATNB2,problems to mastery,Scaffolding vs. Video Scaffolding,709,0.5092,True,0.5143,0.2856,autoc_risk_a_white_minus_risk_a,0.04581,0.05275,-0.04931,0.1505
+23,PSATZEJ,problems to mastery,Hint vs. Video Hint,1056,0.5066,True,0.6299,0.3204,gain_risk_a_10,-0.00503,0.10494,-0.20021,0.21455
+23,PSATZEJ,problems to mastery,Hint vs. Video Hint,1056,0.5066,True,0.6299,0.3204,gain_risk_a_20,-0.04768,0.07435,-0.19919,0.08897
+23,PSATZEJ,problems to mastery,Hint vs. Video Hint,1056,0.5066,True,0.6299,0.3204,gain_risk_a_30,-0.03364,0.05738,-0.15799,0.071
+23,PSATZEJ,problems to mastery,Hint vs. Video Hint,1056,0.5066,True,0.6299,0.3204,autoc_risk_a,-0.01445,0.04015,-0.09445,0.06328
+23,PSATZEJ,problems to mastery,Hint vs. Video Hint,1056,0.5066,True,0.6299,0.3204,gain_risk_b_10,-0.03572,0.10433,-0.24459,0.16773
+23,PSATZEJ,problems to mastery,Hint vs. Video Hint,1056,0.5066,True,0.6299,0.3204,gain_risk_b_20,-0.02006,0.07464,-0.17516,0.11726
+23,PSATZEJ,problems to mastery,Hint vs. Video Hint,1056,0.5066,True,0.6299,0.3204,gain_risk_b_30,-0.029,0.06005,-0.15632,0.07752
+23,PSATZEJ,problems to mastery,Hint vs. Video Hint,1056,0.5066,True,0.6299,0.3204,autoc_risk_b,-0.03263,0.04177,-0.11455,0.04394
+23,PSATZEJ,problems to mastery,Hint vs. Video Hint,1056,0.5066,True,0.6299,0.3204,gain_risk_a_white_10,0.24994,0.13299,0.00039,0.53145
+23,PSATZEJ,problems to mastery,Hint vs. Video Hint,1056,0.5066,True,0.6299,0.3204,gain_risk_a_white_20,0.10945,0.08423,-0.06433,0.25932
+23,PSATZEJ,problems to mastery,Hint vs. Video Hint,1056,0.5066,True,0.6299,0.3204,gain_risk_a_white_30,0.02713,0.06278,-0.095,0.15298
+23,PSATZEJ,problems to mastery,Hint vs. Video Hint,1056,0.5066,True,0.6299,0.3204,autoc_risk_a_white,0.05505,0.04831,-0.0399,0.15028
+23,PSATZEJ,problems to mastery,Hint vs. Video Hint,1056,0.5066,True,0.6299,0.3204,gain_response_10,-0.04257,0.11139,-0.22838,0.20283
+23,PSATZEJ,problems to mastery,Hint vs. Video Hint,1056,0.5066,True,0.6299,0.3204,gain_response_20,-0.01692,0.07159,-0.13962,0.14169
+23,PSATZEJ,problems to mastery,Hint vs. Video Hint,1056,0.5066,True,0.6299,0.3204,gain_response_30,-0.00484,0.05364,-0.10967,0.09406
+23,PSATZEJ,problems to mastery,Hint vs. Video Hint,1056,0.5066,True,0.6299,0.3204,autoc_response,-0.01133,0.04061,-0.0872,0.07504
+23,PSATZEJ,problems to mastery,Hint vs. Video Hint,1056,0.5066,True,0.6299,0.3204,gain_response_minus_risk_a_10,-0.03754,0.10296,-0.2129,0.18312
+23,PSATZEJ,problems to mastery,Hint vs. Video Hint,1056,0.5066,True,0.6299,0.3204,gain_risk_b_minus_risk_a_10,-0.03069,0.10572,-0.23882,0.16661
+23,PSATZEJ,problems to mastery,Hint vs. Video Hint,1056,0.5066,True,0.6299,0.3204,gain_risk_a_white_minus_risk_a_10,0.25497,0.12524,0.03046,0.51447
+23,PSATZEJ,problems to mastery,Hint vs. Video Hint,1056,0.5066,True,0.6299,0.3204,gain_response_minus_risk_a_20,0.03076,0.06586,-0.07571,0.18387
+23,PSATZEJ,problems to mastery,Hint vs. Video Hint,1056,0.5066,True,0.6299,0.3204,gain_risk_b_minus_risk_a_20,0.02762,0.0697,-0.10414,0.15874
+23,PSATZEJ,problems to mastery,Hint vs. Video Hint,1056,0.5066,True,0.6299,0.3204,gain_risk_a_white_minus_risk_a_20,0.15713,0.0794,-0.00248,0.30034
+23,PSATZEJ,problems to mastery,Hint vs. Video Hint,1056,0.5066,True,0.6299,0.3204,gain_response_minus_risk_a_30,0.0288,0.05524,-0.07349,0.14322
+23,PSATZEJ,problems to mastery,Hint vs. Video Hint,1056,0.5066,True,0.6299,0.3204,gain_risk_b_minus_risk_a_30,0.00464,0.05136,-0.09432,0.1087
+23,PSATZEJ,problems to mastery,Hint vs. Video Hint,1056,0.5066,True,0.6299,0.3204,gain_risk_a_white_minus_risk_a_30,0.06078,0.06104,-0.04403,0.19342
+23,PSATZEJ,problems to mastery,Hint vs. Video Hint,1056,0.5066,True,0.6299,0.3204,autoc_response_minus_risk_a,0.00313,0.03431,-0.0624,0.07287
+23,PSATZEJ,problems to mastery,Hint vs. Video Hint,1056,0.5066,True,0.6299,0.3204,autoc_risk_b_minus_risk_a,-0.01817,0.03643,-0.08664,0.0554
+23,PSATZEJ,problems to mastery,Hint vs. Video Hint,1056,0.5066,True,0.6299,0.3204,autoc_risk_a_white_minus_risk_a,0.06951,0.04073,-0.00964,0.1451
+24,PSATZEJ,problems to mastery,No Choice vs. Choice,2113,0.5002,False,0.6386,0.3054,gain_risk_a_10,-0.01028,0.08603,-0.17912,0.15828
+24,PSATZEJ,problems to mastery,No Choice vs. Choice,2113,0.5002,False,0.6386,0.3054,gain_risk_a_20,0.01224,0.05349,-0.08934,0.11545
+24,PSATZEJ,problems to mastery,No Choice vs. Choice,2113,0.5002,False,0.6386,0.3054,gain_risk_a_30,-0.02836,0.04215,-0.10621,0.05942
+24,PSATZEJ,problems to mastery,No Choice vs. Choice,2113,0.5002,False,0.6386,0.3054,autoc_risk_a,-0.00398,0.03272,-0.0698,0.05877
+24,PSATZEJ,problems to mastery,No Choice vs. Choice,2113,0.5002,False,0.6386,0.3054,gain_risk_b_10,-0.15124,0.08328,-0.31534,0.01033
+24,PSATZEJ,problems to mastery,No Choice vs. Choice,2113,0.5002,False,0.6386,0.3054,gain_risk_b_20,-0.04167,0.05499,-0.15401,0.0611
+24,PSATZEJ,problems to mastery,No Choice vs. Choice,2113,0.5002,False,0.6386,0.3054,gain_risk_b_30,-0.03455,0.04254,-0.12038,0.05076
+24,PSATZEJ,problems to mastery,No Choice vs. Choice,2113,0.5002,False,0.6386,0.3054,autoc_risk_b,-0.04457,0.03582,-0.11591,0.02689
+24,PSATZEJ,problems to mastery,No Choice vs. Choice,2113,0.5002,False,0.6386,0.3054,gain_risk_a_white_10,0.16638,0.08377,0.00408,0.33352
+24,PSATZEJ,problems to mastery,No Choice vs. Choice,2113,0.5002,False,0.6386,0.3054,gain_risk_a_white_20,0.08686,0.05966,-0.02749,0.20124
+24,PSATZEJ,problems to mastery,No Choice vs. Choice,2113,0.5002,False,0.6386,0.3054,gain_risk_a_white_30,0.06788,0.04814,-0.02439,0.16054
+24,PSATZEJ,problems to mastery,No Choice vs. Choice,2113,0.5002,False,0.6386,0.3054,autoc_risk_a_white,0.06048,0.03289,-0.00278,0.12334
+24,PSATZEJ,problems to mastery,No Choice vs. Choice,2113,0.5002,False,0.6386,0.3054,gain_response_10,-0.11543,0.07729,-0.25502,0.04683
+24,PSATZEJ,problems to mastery,No Choice vs. Choice,2113,0.5002,False,0.6386,0.3054,gain_response_20,-0.0331,0.05307,-0.1465,0.06008
+24,PSATZEJ,problems to mastery,No Choice vs. Choice,2113,0.5002,False,0.6386,0.3054,gain_response_30,-0.03054,0.04027,-0.10866,0.04493
+24,PSATZEJ,problems to mastery,No Choice vs. Choice,2113,0.5002,False,0.6386,0.3054,autoc_response,-0.02466,0.03329,-0.08905,0.03527
+24,PSATZEJ,problems to mastery,No Choice vs. Choice,2113,0.5002,False,0.6386,0.3054,gain_response_minus_risk_a_10,-0.10515,0.08309,-0.24691,0.06764
+24,PSATZEJ,problems to mastery,No Choice vs. Choice,2113,0.5002,False,0.6386,0.3054,gain_risk_b_minus_risk_a_10,-0.14096,0.0837,-0.3027,0.0259
+24,PSATZEJ,problems to mastery,No Choice vs. Choice,2113,0.5002,False,0.6386,0.3054,gain_risk_a_white_minus_risk_a_10,0.17666,0.08782,0.00303,0.34538
+24,PSATZEJ,problems to mastery,No Choice vs. Choice,2113,0.5002,False,0.6386,0.3054,gain_response_minus_risk_a_20,-0.04534,0.04985,-0.15502,0.04777
+24,PSATZEJ,problems to mastery,No Choice vs. Choice,2113,0.5002,False,0.6386,0.3054,gain_risk_b_minus_risk_a_20,-0.05392,0.04799,-0.15282,0.03169
+24,PSATZEJ,problems to mastery,No Choice vs. Choice,2113,0.5002,False,0.6386,0.3054,gain_risk_a_white_minus_risk_a_20,0.07462,0.04929,-0.01959,0.1687
+24,PSATZEJ,problems to mastery,No Choice vs. Choice,2113,0.5002,False,0.6386,0.3054,gain_response_minus_risk_a_30,-0.00218,0.03721,-0.07979,0.06713
+24,PSATZEJ,problems to mastery,No Choice vs. Choice,2113,0.5002,False,0.6386,0.3054,gain_risk_b_minus_risk_a_30,-0.00619,0.03498,-0.07456,0.05729
+24,PSATZEJ,problems to mastery,No Choice vs. Choice,2113,0.5002,False,0.6386,0.3054,gain_risk_a_white_minus_risk_a_30,0.09624,0.03767,0.01994,0.16914
+24,PSATZEJ,problems to mastery,No Choice vs. Choice,2113,0.5002,False,0.6386,0.3054,autoc_response_minus_risk_a,-0.02069,0.02924,-0.07904,0.03586
+24,PSATZEJ,problems to mastery,No Choice vs. Choice,2113,0.5002,False,0.6386,0.3054,autoc_risk_b_minus_risk_a,-0.04059,0.03079,-0.0965,0.01853
+24,PSATZEJ,problems to mastery,No Choice vs. Choice,2113,0.5002,False,0.6386,0.3054,autoc_risk_a_white_minus_risk_a,0.06445,0.02669,0.01308,0.11429
+25,PSAU4JD,problem set correctness,No Choice vs. Choice,550,0.5055,False,0.494,0.2408,gain_risk_a_10,0.02221,0.16778,-0.30031,0.34691
+25,PSAU4JD,problem set correctness,No Choice vs. Choice,550,0.5055,False,0.494,0.2408,gain_risk_a_20,-0.00621,0.11637,-0.22241,0.22589
+25,PSAU4JD,problem set correctness,No Choice vs. Choice,550,0.5055,False,0.494,0.2408,gain_risk_a_30,-0.01834,0.0933,-0.19654,0.16222
+25,PSAU4JD,problem set correctness,No Choice vs. Choice,550,0.5055,False,0.494,0.2408,autoc_risk_a,0.02382,0.06628,-0.10471,0.14673
+25,PSAU4JD,problem set correctness,No Choice vs. Choice,550,0.5055,False,0.494,0.2408,gain_risk_b_10,0.05559,0.1583,-0.23476,0.39929
+25,PSAU4JD,problem set correctness,No Choice vs. Choice,550,0.5055,False,0.494,0.2408,gain_risk_b_20,0.0262,0.11211,-0.19359,0.24968
+25,PSAU4JD,problem set correctness,No Choice vs. Choice,550,0.5055,False,0.494,0.2408,gain_risk_b_30,0.04073,0.09192,-0.15514,0.22032
+25,PSAU4JD,problem set correctness,No Choice vs. Choice,550,0.5055,False,0.494,0.2408,autoc_risk_b,0.05415,0.06449,-0.07917,0.17754
+25,PSAU4JD,problem set correctness,No Choice vs. Choice,550,0.5055,False,0.494,0.2408,gain_risk_a_white_10,-0.05249,0.16451,-0.34438,0.27683
+25,PSAU4JD,problem set correctness,No Choice vs. Choice,550,0.5055,False,0.494,0.2408,gain_risk_a_white_20,-0.04792,0.10982,-0.27371,0.15533
+25,PSAU4JD,problem set correctness,No Choice vs. Choice,550,0.5055,False,0.494,0.2408,gain_risk_a_white_30,-0.04276,0.08921,-0.21721,0.13576
+25,PSAU4JD,problem set correctness,No Choice vs. Choice,550,0.5055,False,0.494,0.2408,autoc_risk_a_white,-0.02703,0.05895,-0.14658,0.08717
+25,PSAU4JD,problem set correctness,No Choice vs. Choice,550,0.5055,False,0.494,0.2408,gain_response_10,-0.08643,0.1226,-0.34211,0.12435
+25,PSAU4JD,problem set correctness,No Choice vs. Choice,550,0.5055,False,0.494,0.2408,gain_response_20,-0.0517,0.08627,-0.22242,0.10979
+25,PSAU4JD,problem set correctness,No Choice vs. Choice,550,0.5055,False,0.494,0.2408,gain_response_30,-0.03123,0.06712,-0.18,0.08873
+25,PSAU4JD,problem set correctness,No Choice vs. Choice,550,0.5055,False,0.494,0.2408,autoc_response,-0.05788,0.04857,-0.14992,0.03452
+25,PSAU4JD,problem set correctness,No Choice vs. Choice,550,0.5055,False,0.494,0.2408,gain_response_minus_risk_a_10,-0.10865,0.14976,-0.42061,0.1719
+25,PSAU4JD,problem set correctness,No Choice vs. Choice,550,0.5055,False,0.494,0.2408,gain_risk_b_minus_risk_a_10,0.03337,0.14005,-0.2046,0.34888
+25,PSAU4JD,problem set correctness,No Choice vs. Choice,550,0.5055,False,0.494,0.2408,gain_risk_a_white_minus_risk_a_10,-0.0747,0.15393,-0.37141,0.21639
+25,PSAU4JD,problem set correctness,No Choice vs. Choice,550,0.5055,False,0.494,0.2408,gain_response_minus_risk_a_20,-0.04549,0.10996,-0.27041,0.15944
+25,PSAU4JD,problem set correctness,No Choice vs. Choice,550,0.5055,False,0.494,0.2408,gain_risk_b_minus_risk_a_20,0.0324,0.08647,-0.12524,0.2096
+25,PSAU4JD,problem set correctness,No Choice vs. Choice,550,0.5055,False,0.494,0.2408,gain_risk_a_white_minus_risk_a_20,-0.04172,0.09829,-0.2606,0.12785
+25,PSAU4JD,problem set correctness,No Choice vs. Choice,550,0.5055,False,0.494,0.2408,gain_response_minus_risk_a_30,-0.01289,0.08749,-0.19356,0.15682
+25,PSAU4JD,problem set correctness,No Choice vs. Choice,550,0.5055,False,0.494,0.2408,gain_risk_b_minus_risk_a_30,0.05907,0.06004,-0.05651,0.17728
+25,PSAU4JD,problem set correctness,No Choice vs. Choice,550,0.5055,False,0.494,0.2408,gain_risk_a_white_minus_risk_a_30,-0.02442,0.06974,-0.16645,0.1161
+25,PSAU4JD,problem set correctness,No Choice vs. Choice,550,0.5055,False,0.494,0.2408,autoc_response_minus_risk_a,-0.0817,0.05657,-0.18455,0.03455
+25,PSAU4JD,problem set correctness,No Choice vs. Choice,550,0.5055,False,0.494,0.2408,autoc_risk_b_minus_risk_a,0.03033,0.03943,-0.04593,0.10614
+25,PSAU4JD,problem set correctness,No Choice vs. Choice,550,0.5055,False,0.494,0.2408,autoc_risk_a_white_minus_risk_a,-0.05085,0.04751,-0.14498,0.0445
+26,PSAUTWT,completion,No Choice vs. Choice,1013,0.5015,False,0.6748,0.4583,gain_risk_a_10,0.12095,0.17453,-0.20946,0.46548
+26,PSAUTWT,completion,No Choice vs. Choice,1013,0.5015,False,0.6748,0.4583,gain_risk_a_20,0.15395,0.11259,-0.06401,0.38037
+26,PSAUTWT,completion,No Choice vs. Choice,1013,0.5015,False,0.6748,0.4583,gain_risk_a_30,0.17189,0.08597,0.00913,0.35238
+26,PSAUTWT,completion,No Choice vs. Choice,1013,0.5015,False,0.6748,0.4583,autoc_risk_a,0.09426,0.0641,-0.02693,0.22156
+26,PSAUTWT,completion,No Choice vs. Choice,1013,0.5015,False,0.6748,0.4583,gain_risk_b_10,0.10694,0.20956,-0.28858,0.51623
+26,PSAUTWT,completion,No Choice vs. Choice,1013,0.5015,False,0.6748,0.4583,gain_risk_b_20,0.13389,0.12772,-0.12223,0.37221
+26,PSAUTWT,completion,No Choice vs. Choice,1013,0.5015,False,0.6748,0.4583,gain_risk_b_30,0.11994,0.08591,-0.0494,0.29379
+26,PSAUTWT,completion,No Choice vs. Choice,1013,0.5015,False,0.6748,0.4583,autoc_risk_b,0.0618,0.07271,-0.08114,0.21231
+26,PSAUTWT,completion,No Choice vs. Choice,1013,0.5015,False,0.6748,0.4583,gain_risk_a_white_10,0.06082,0.20195,-0.32367,0.47024
+26,PSAUTWT,completion,No Choice vs. Choice,1013,0.5015,False,0.6748,0.4583,gain_risk_a_white_20,0.14713,0.1297,-0.10625,0.40254
+26,PSAUTWT,completion,No Choice vs. Choice,1013,0.5015,False,0.6748,0.4583,gain_risk_a_white_30,0.19958,0.09137,0.02165,0.37409
+26,PSAUTWT,completion,No Choice vs. Choice,1013,0.5015,False,0.6748,0.4583,autoc_risk_a_white,0.08648,0.06669,-0.03812,0.2176
+26,PSAUTWT,completion,No Choice vs. Choice,1013,0.5015,False,0.6748,0.4583,gain_response_10,0.08342,0.1362,-0.17383,0.36108
+26,PSAUTWT,completion,No Choice vs. Choice,1013,0.5015,False,0.6748,0.4583,gain_response_20,0.14443,0.09163,-0.04377,0.31808
+26,PSAUTWT,completion,No Choice vs. Choice,1013,0.5015,False,0.6748,0.4583,gain_response_30,0.11194,0.06742,-0.01706,0.23936
+26,PSAUTWT,completion,No Choice vs. Choice,1013,0.5015,False,0.6748,0.4583,autoc_response,0.07904,0.05435,-0.02699,0.18822
+26,PSAUTWT,completion,No Choice vs. Choice,1013,0.5015,False,0.6748,0.4583,gain_response_minus_risk_a_10,-0.03753,0.12553,-0.27806,0.22432
+26,PSAUTWT,completion,No Choice vs. Choice,1013,0.5015,False,0.6748,0.4583,gain_risk_b_minus_risk_a_10,-0.01401,0.14835,-0.32279,0.26706
+26,PSAUTWT,completion,No Choice vs. Choice,1013,0.5015,False,0.6748,0.4583,gain_risk_a_white_minus_risk_a_10,-0.06013,0.14938,-0.33436,0.22636
+26,PSAUTWT,completion,No Choice vs. Choice,1013,0.5015,False,0.6748,0.4583,gain_response_minus_risk_a_20,-0.00952,0.07878,-0.16593,0.13858
+26,PSAUTWT,completion,No Choice vs. Choice,1013,0.5015,False,0.6748,0.4583,gain_risk_b_minus_risk_a_20,-0.02006,0.07843,-0.18604,0.112
+26,PSAUTWT,completion,No Choice vs. Choice,1013,0.5015,False,0.6748,0.4583,gain_risk_a_white_minus_risk_a_20,-0.00683,0.07548,-0.15231,0.13672
+26,PSAUTWT,completion,No Choice vs. Choice,1013,0.5015,False,0.6748,0.4583,gain_response_minus_risk_a_30,-0.05995,0.05815,-0.17543,0.04957
+26,PSAUTWT,completion,No Choice vs. Choice,1013,0.5015,False,0.6748,0.4583,gain_risk_b_minus_risk_a_30,-0.05196,0.05776,-0.16946,0.05493
+26,PSAUTWT,completion,No Choice vs. Choice,1013,0.5015,False,0.6748,0.4583,gain_risk_a_white_minus_risk_a_30,0.02769,0.04766,-0.08328,0.10996
+26,PSAUTWT,completion,No Choice vs. Choice,1013,0.5015,False,0.6748,0.4583,autoc_response_minus_risk_a,-0.01521,0.04294,-0.1016,0.06701
+26,PSAUTWT,completion,No Choice vs. Choice,1013,0.5015,False,0.6748,0.4583,autoc_risk_b_minus_risk_a,-0.03245,0.04228,-0.11358,0.05109
+26,PSAUTWT,completion,No Choice vs. Choice,1013,0.5015,False,0.6748,0.4583,autoc_risk_a_white_minus_risk_a,-0.00778,0.0383,-0.08113,0.06393
+27,PSAUTWU,problem set correctness,No Choice vs. Choice,1008,0.4861,False,0.5776,0.2889,gain_risk_a_10,-0.13521,0.09327,-0.30984,0.05092
+27,PSAUTWU,problem set correctness,No Choice vs. Choice,1008,0.4861,False,0.5776,0.2889,gain_risk_a_20,-0.05819,0.07095,-0.20239,0.06584
+27,PSAUTWU,problem set correctness,No Choice vs. Choice,1008,0.4861,False,0.5776,0.2889,gain_risk_a_30,-0.03905,0.05911,-0.16466,0.06155
+27,PSAUTWU,problem set correctness,No Choice vs. Choice,1008,0.4861,False,0.5776,0.2889,autoc_risk_a,-0.05229,0.04126,-0.13311,0.02869
+27,PSAUTWU,problem set correctness,No Choice vs. Choice,1008,0.4861,False,0.5776,0.2889,gain_risk_b_10,-0.0996,0.10188,-0.30338,0.10687
+27,PSAUTWU,problem set correctness,No Choice vs. Choice,1008,0.4861,False,0.5776,0.2889,gain_risk_b_20,-0.08486,0.07519,-0.22029,0.07198
+27,PSAUTWU,problem set correctness,No Choice vs. Choice,1008,0.4861,False,0.5776,0.2889,gain_risk_b_30,-0.04064,0.06121,-0.15297,0.08227
+27,PSAUTWU,problem set correctness,No Choice vs. Choice,1008,0.4861,False,0.5776,0.2889,autoc_risk_b,-0.03545,0.04355,-0.11865,0.04994
+27,PSAUTWU,problem set correctness,No Choice vs. Choice,1008,0.4861,False,0.5776,0.2889,gain_risk_a_white_10,0.0706,0.11893,-0.16747,0.29547
+27,PSAUTWU,problem set correctness,No Choice vs. Choice,1008,0.4861,False,0.5776,0.2889,gain_risk_a_white_20,0.06818,0.08541,-0.09066,0.24445
+27,PSAUTWU,problem set correctness,No Choice vs. Choice,1008,0.4861,False,0.5776,0.2889,gain_risk_a_white_30,0.07625,0.06925,-0.05842,0.21338
+27,PSAUTWU,problem set correctness,No Choice vs. Choice,1008,0.4861,False,0.5776,0.2889,autoc_risk_a_white,0.02749,0.04897,-0.0665,0.12093
+27,PSAUTWU,problem set correctness,No Choice vs. Choice,1008,0.4861,False,0.5776,0.2889,gain_response_10,0.05802,0.10037,-0.13102,0.24803
+27,PSAUTWU,problem set correctness,No Choice vs. Choice,1008,0.4861,False,0.5776,0.2889,gain_response_20,-0.026,0.07227,-0.16921,0.10742
+27,PSAUTWU,problem set correctness,No Choice vs. Choice,1008,0.4861,False,0.5776,0.2889,gain_response_30,-0.05503,0.05473,-0.15989,0.05017
+27,PSAUTWU,problem set correctness,No Choice vs. Choice,1008,0.4861,False,0.5776,0.2889,autoc_response,-0.01018,0.03824,-0.08552,0.06147
+27,PSAUTWU,problem set correctness,No Choice vs. Choice,1008,0.4861,False,0.5776,0.2889,gain_response_minus_risk_a_10,0.19323,0.11427,-0.0357,0.41453
+27,PSAUTWU,problem set correctness,No Choice vs. Choice,1008,0.4861,False,0.5776,0.2889,gain_risk_b_minus_risk_a_10,0.03561,0.08485,-0.13223,0.1911
+27,PSAUTWU,problem set correctness,No Choice vs. Choice,1008,0.4861,False,0.5776,0.2889,gain_risk_a_white_minus_risk_a_10,0.20581,0.11693,-0.02148,0.43424
+27,PSAUTWU,problem set correctness,No Choice vs. Choice,1008,0.4861,False,0.5776,0.2889,gain_response_minus_risk_a_20,0.03218,0.07977,-0.10857,0.20113
+27,PSAUTWU,problem set correctness,No Choice vs. Choice,1008,0.4861,False,0.5776,0.2889,gain_risk_b_minus_risk_a_20,-0.02667,0.05567,-0.11723,0.09493
+27,PSAUTWU,problem set correctness,No Choice vs. Choice,1008,0.4861,False,0.5776,0.2889,gain_risk_a_white_minus_risk_a_20,0.12636,0.07644,-0.00574,0.29348
+27,PSAUTWU,problem set correctness,No Choice vs. Choice,1008,0.4861,False,0.5776,0.2889,gain_response_minus_risk_a_30,-0.01598,0.06108,-0.11996,0.10926
+27,PSAUTWU,problem set correctness,No Choice vs. Choice,1008,0.4861,False,0.5776,0.2889,gain_risk_b_minus_risk_a_30,-0.00159,0.04519,-0.08166,0.09789
+27,PSAUTWU,problem set correctness,No Choice vs. Choice,1008,0.4861,False,0.5776,0.2889,gain_risk_a_white_minus_risk_a_30,0.1153,0.05924,0.00468,0.24333
+27,PSAUTWU,problem set correctness,No Choice vs. Choice,1008,0.4861,False,0.5776,0.2889,autoc_response_minus_risk_a,0.04211,0.03988,-0.03406,0.12243
+27,PSAUTWU,problem set correctness,No Choice vs. Choice,1008,0.4861,False,0.5776,0.2889,autoc_risk_b_minus_risk_a,0.01684,0.02717,-0.03517,0.0667
+27,PSAUTWU,problem set correctness,No Choice vs. Choice,1008,0.4861,False,0.5776,0.2889,autoc_risk_a_white_minus_risk_a,0.07978,0.04165,0.00267,0.16592
+28,PSAUUKY,problem set correctness,No Choice vs. Choice,1500,0.5253,False,0.6585,0.338,gain_risk_a_10,0.13096,0.08732,-0.0409,0.29494
+28,PSAUUKY,problem set correctness,No Choice vs. Choice,1500,0.5253,False,0.6585,0.338,gain_risk_a_20,0.13315,0.06263,0.00881,0.2484
+28,PSAUUKY,problem set correctness,No Choice vs. Choice,1500,0.5253,False,0.6585,0.338,gain_risk_a_30,0.12936,0.05071,0.03124,0.22708
+28,PSAUUKY,problem set correctness,No Choice vs. Choice,1500,0.5253,False,0.6585,0.338,autoc_risk_a,0.0832,0.03602,0.0111,0.15274
+28,PSAUUKY,problem set correctness,No Choice vs. Choice,1500,0.5253,False,0.6585,0.338,gain_risk_b_10,0.06318,0.08913,-0.11761,0.23296
+28,PSAUUKY,problem set correctness,No Choice vs. Choice,1500,0.5253,False,0.6585,0.338,gain_risk_b_20,0.02391,0.06273,-0.09049,0.15202
+28,PSAUUKY,problem set correctness,No Choice vs. Choice,1500,0.5253,False,0.6585,0.338,gain_risk_b_30,0.0488,0.05132,-0.05715,0.14512
+28,PSAUUKY,problem set correctness,No Choice vs. Choice,1500,0.5253,False,0.6585,0.338,autoc_risk_b,0.04055,0.03476,-0.02815,0.1091
+28,PSAUUKY,problem set correctness,No Choice vs. Choice,1500,0.5253,False,0.6585,0.338,gain_risk_a_white_10,0.08763,0.10816,-0.14552,0.28327
+28,PSAUUKY,problem set correctness,No Choice vs. Choice,1500,0.5253,False,0.6585,0.338,gain_risk_a_white_20,0.13692,0.07451,-0.02105,0.26824
+28,PSAUUKY,problem set correctness,No Choice vs. Choice,1500,0.5253,False,0.6585,0.338,gain_risk_a_white_30,0.09756,0.05801,-0.02636,0.21456
+28,PSAUUKY,problem set correctness,No Choice vs. Choice,1500,0.5253,False,0.6585,0.338,autoc_risk_a_white,0.04861,0.04169,-0.04091,0.12533
+28,PSAUUKY,problem set correctness,No Choice vs. Choice,1500,0.5253,False,0.6585,0.338,gain_response_10,0.14774,0.08629,-0.01696,0.31829
+28,PSAUUKY,problem set correctness,No Choice vs. Choice,1500,0.5253,False,0.6585,0.338,gain_response_20,0.14401,0.05966,0.02677,0.25791
+28,PSAUUKY,problem set correctness,No Choice vs. Choice,1500,0.5253,False,0.6585,0.338,gain_response_30,0.10732,0.04935,0.01574,0.19882
+28,PSAUUKY,problem set correctness,No Choice vs. Choice,1500,0.5253,False,0.6585,0.338,autoc_response,0.06012,0.03454,-0.00394,0.12858
+28,PSAUUKY,problem set correctness,No Choice vs. Choice,1500,0.5253,False,0.6585,0.338,gain_response_minus_risk_a_10,0.01678,0.07877,-0.13385,0.17028
+28,PSAUUKY,problem set correctness,No Choice vs. Choice,1500,0.5253,False,0.6585,0.338,gain_risk_b_minus_risk_a_10,-0.06778,0.086,-0.23966,0.10029
+28,PSAUUKY,problem set correctness,No Choice vs. Choice,1500,0.5253,False,0.6585,0.338,gain_risk_a_white_minus_risk_a_10,-0.04334,0.10593,-0.25794,0.14856
+28,PSAUUKY,problem set correctness,No Choice vs. Choice,1500,0.5253,False,0.6585,0.338,gain_response_minus_risk_a_20,0.01086,0.0561,-0.09519,0.1222
+28,PSAUUKY,problem set correctness,No Choice vs. Choice,1500,0.5253,False,0.6585,0.338,gain_risk_b_minus_risk_a_20,-0.10924,0.05844,-0.21752,0.00912
+28,PSAUUKY,problem set correctness,No Choice vs. Choice,1500,0.5253,False,0.6585,0.338,gain_risk_a_white_minus_risk_a_20,0.00376,0.07522,-0.13962,0.14308
+28,PSAUUKY,problem set correctness,No Choice vs. Choice,1500,0.5253,False,0.6585,0.338,gain_response_minus_risk_a_30,-0.02204,0.04461,-0.12022,0.06248
+28,PSAUUKY,problem set correctness,No Choice vs. Choice,1500,0.5253,False,0.6585,0.338,gain_risk_b_minus_risk_a_30,-0.08056,0.04659,-0.17758,-0.00084
+28,PSAUUKY,problem set correctness,No Choice vs. Choice,1500,0.5253,False,0.6585,0.338,gain_risk_a_white_minus_risk_a_30,-0.0318,0.05525,-0.13767,0.07853
+28,PSAUUKY,problem set correctness,No Choice vs. Choice,1500,0.5253,False,0.6585,0.338,autoc_response_minus_risk_a,-0.02308,0.02718,-0.07437,0.03178
+28,PSAUUKY,problem set correctness,No Choice vs. Choice,1500,0.5253,False,0.6585,0.338,autoc_risk_b_minus_risk_a,-0.04265,0.02881,-0.09854,0.01112
+28,PSAUUKY,problem set correctness,No Choice vs. Choice,1500,0.5253,False,0.6585,0.338,autoc_risk_a_white_minus_risk_a,-0.03459,0.03559,-0.10359,0.03374
+29,PSAV89B,problems to mastery,Non-Motivational vs. Motivational,1722,0.669,False,0.6004,0.2971,gain_risk_a_10,-0.03687,0.08769,-0.23202,0.12722
+29,PSAV89B,problems to mastery,Non-Motivational vs. Motivational,1722,0.669,False,0.6004,0.2971,gain_risk_a_20,0.0046,0.06364,-0.12664,0.1282
+29,PSAV89B,problems to mastery,Non-Motivational vs. Motivational,1722,0.669,False,0.6004,0.2971,gain_risk_a_30,0.01236,0.05014,-0.09733,0.09938
+29,PSAV89B,problems to mastery,Non-Motivational vs. Motivational,1722,0.669,False,0.6004,0.2971,autoc_risk_a,0.01108,0.03758,-0.07129,0.08012
+29,PSAV89B,problems to mastery,Non-Motivational vs. Motivational,1722,0.669,False,0.6004,0.2971,gain_risk_b_10,0.03297,0.08192,-0.12465,0.20936
+29,PSAV89B,problems to mastery,Non-Motivational vs. Motivational,1722,0.669,False,0.6004,0.2971,gain_risk_b_20,0.06163,0.06219,-0.0595,0.19378
+29,PSAV89B,problems to mastery,Non-Motivational vs. Motivational,1722,0.669,False,0.6004,0.2971,gain_risk_b_30,0.02155,0.05324,-0.07588,0.1388
+29,PSAV89B,problems to mastery,Non-Motivational vs. Motivational,1722,0.669,False,0.6004,0.2971,autoc_risk_b,0.01835,0.0364,-0.04945,0.09227
+29,PSAV89B,problems to mastery,Non-Motivational vs. Motivational,1722,0.669,False,0.6004,0.2971,gain_risk_a_white_10,0.09934,0.08797,-0.07285,0.26578
+29,PSAV89B,problems to mastery,Non-Motivational vs. Motivational,1722,0.669,False,0.6004,0.2971,gain_risk_a_white_20,0.07737,0.06498,-0.05583,0.19424
+29,PSAV89B,problems to mastery,Non-Motivational vs. Motivational,1722,0.669,False,0.6004,0.2971,gain_risk_a_white_30,0.05303,0.05459,-0.05043,0.15707
+29,PSAV89B,problems to mastery,Non-Motivational vs. Motivational,1722,0.669,False,0.6004,0.2971,autoc_risk_a_white,0.05516,0.03757,-0.01778,0.12501
+29,PSAV89B,problems to mastery,Non-Motivational vs. Motivational,1722,0.669,False,0.6004,0.2971,gain_response_10,0.03578,0.10018,-0.16129,0.23125
+29,PSAV89B,problems to mastery,Non-Motivational vs. Motivational,1722,0.669,False,0.6004,0.2971,gain_response_20,-0.002,0.06294,-0.11716,0.12315
+29,PSAV89B,problems to mastery,Non-Motivational vs. Motivational,1722,0.669,False,0.6004,0.2971,gain_response_30,0.01566,0.04703,-0.07573,0.10519
+29,PSAV89B,problems to mastery,Non-Motivational vs. Motivational,1722,0.669,False,0.6004,0.2971,autoc_response,0.01811,0.03733,-0.05287,0.08904
+29,PSAV89B,problems to mastery,Non-Motivational vs. Motivational,1722,0.669,False,0.6004,0.2971,gain_response_minus_risk_a_10,0.07266,0.09796,-0.11288,0.26766
+29,PSAV89B,problems to mastery,Non-Motivational vs. Motivational,1722,0.669,False,0.6004,0.2971,gain_risk_b_minus_risk_a_10,0.06984,0.0936,-0.10273,0.26879
+29,PSAV89B,problems to mastery,Non-Motivational vs. Motivational,1722,0.669,False,0.6004,0.2971,gain_risk_a_white_minus_risk_a_10,0.13621,0.09644,-0.05245,0.33717
+29,PSAV89B,problems to mastery,Non-Motivational vs. Motivational,1722,0.669,False,0.6004,0.2971,gain_response_minus_risk_a_20,-0.0066,0.06539,-0.12662,0.12734
+29,PSAV89B,problems to mastery,Non-Motivational vs. Motivational,1722,0.669,False,0.6004,0.2971,gain_risk_b_minus_risk_a_20,0.05703,0.05605,-0.05138,0.16795
+29,PSAV89B,problems to mastery,Non-Motivational vs. Motivational,1722,0.669,False,0.6004,0.2971,gain_risk_a_white_minus_risk_a_20,0.07277,0.06042,-0.04372,0.1935
+29,PSAV89B,problems to mastery,Non-Motivational vs. Motivational,1722,0.669,False,0.6004,0.2971,gain_response_minus_risk_a_30,0.0033,0.05156,-0.08852,0.11307
+29,PSAV89B,problems to mastery,Non-Motivational vs. Motivational,1722,0.669,False,0.6004,0.2971,gain_risk_b_minus_risk_a_30,0.00919,0.04109,-0.05896,0.09972
+29,PSAV89B,problems to mastery,Non-Motivational vs. Motivational,1722,0.669,False,0.6004,0.2971,gain_risk_a_white_minus_risk_a_30,0.04067,0.04342,-0.03861,0.13563
+29,PSAV89B,problems to mastery,Non-Motivational vs. Motivational,1722,0.669,False,0.6004,0.2971,autoc_response_minus_risk_a,0.00703,0.03682,-0.0642,0.0792
+29,PSAV89B,problems to mastery,Non-Motivational vs. Motivational,1722,0.669,False,0.6004,0.2971,autoc_risk_b_minus_risk_a,0.00728,0.02904,-0.04584,0.06624
+29,PSAV89B,problems to mastery,Non-Motivational vs. Motivational,1722,0.669,False,0.6004,0.2971,autoc_risk_a_white_minus_risk_a,0.04408,0.03206,-0.01431,0.10619
+30,PSAVTMK,posttest,2 PTM vs. 3 PTM,646,0.483,False,0.5552,0.2954,gain_risk_a_10,0.2032,0.12873,-0.05705,0.45994
+30,PSAVTMK,posttest,2 PTM vs. 3 PTM,646,0.483,False,0.5552,0.2954,gain_risk_a_20,0.16523,0.0975,-0.01691,0.35535
+30,PSAVTMK,posttest,2 PTM vs. 3 PTM,646,0.483,False,0.5552,0.2954,gain_risk_a_30,0.089,0.08094,-0.06859,0.25132
+30,PSAVTMK,posttest,2 PTM vs. 3 PTM,646,0.483,False,0.5552,0.2954,autoc_risk_a,0.05725,0.05237,-0.04195,0.15868
+30,PSAVTMK,posttest,2 PTM vs. 3 PTM,646,0.483,False,0.5552,0.2954,gain_risk_b_10,0.04906,0.13118,-0.21116,0.30111
+30,PSAVTMK,posttest,2 PTM vs. 3 PTM,646,0.483,False,0.5552,0.2954,gain_risk_b_20,-0.08076,0.10015,-0.27207,0.12131
+30,PSAVTMK,posttest,2 PTM vs. 3 PTM,646,0.483,False,0.5552,0.2954,gain_risk_b_30,-0.06733,0.07982,-0.21296,0.10002
+30,PSAVTMK,posttest,2 PTM vs. 3 PTM,646,0.483,False,0.5552,0.2954,autoc_risk_b,-0.03996,0.05443,-0.14395,0.07167
+30,PSAVTMK,posttest,2 PTM vs. 3 PTM,646,0.483,False,0.5552,0.2954,gain_risk_a_white_10,0.24347,0.12748,0.00345,0.50877
+30,PSAVTMK,posttest,2 PTM vs. 3 PTM,646,0.483,False,0.5552,0.2954,gain_risk_a_white_20,0.12519,0.09913,-0.03594,0.34151
+30,PSAVTMK,posttest,2 PTM vs. 3 PTM,646,0.483,False,0.5552,0.2954,gain_risk_a_white_30,0.12916,0.08313,-0.03205,0.30079
+30,PSAVTMK,posttest,2 PTM vs. 3 PTM,646,0.483,False,0.5552,0.2954,autoc_risk_a_white,0.09052,0.05296,-0.0119,0.1971
+30,PSAVTMK,posttest,2 PTM vs. 3 PTM,646,0.483,False,0.5552,0.2954,gain_response_10,0.50048,0.14503,0.23533,0.79092
+30,PSAVTMK,posttest,2 PTM vs. 3 PTM,646,0.483,False,0.5552,0.2954,gain_response_20,0.26305,0.106,0.07233,0.50051
+30,PSAVTMK,posttest,2 PTM vs. 3 PTM,646,0.483,False,0.5552,0.2954,gain_response_30,0.1456,0.08094,-0.0168,0.30693
+30,PSAVTMK,posttest,2 PTM vs. 3 PTM,646,0.483,False,0.5552,0.2954,autoc_response,0.17544,0.05882,0.0571,0.29048
+30,PSAVTMK,posttest,2 PTM vs. 3 PTM,646,0.483,False,0.5552,0.2954,gain_response_minus_risk_a_10,0.29728,0.15833,0.00964,0.62801
+30,PSAVTMK,posttest,2 PTM vs. 3 PTM,646,0.483,False,0.5552,0.2954,gain_risk_b_minus_risk_a_10,-0.15414,0.12492,-0.40828,0.0722
+30,PSAVTMK,posttest,2 PTM vs. 3 PTM,646,0.483,False,0.5552,0.2954,gain_risk_a_white_minus_risk_a_10,0.04027,0.12667,-0.20028,0.29127
+30,PSAVTMK,posttest,2 PTM vs. 3 PTM,646,0.483,False,0.5552,0.2954,gain_response_minus_risk_a_20,0.09782,0.11146,-0.12077,0.33031
+30,PSAVTMK,posttest,2 PTM vs. 3 PTM,646,0.483,False,0.5552,0.2954,gain_risk_b_minus_risk_a_20,-0.24599,0.08925,-0.43196,-0.07913
+30,PSAVTMK,posttest,2 PTM vs. 3 PTM,646,0.483,False,0.5552,0.2954,gain_risk_a_white_minus_risk_a_20,-0.04004,0.09473,-0.2087,0.15788
+30,PSAVTMK,posttest,2 PTM vs. 3 PTM,646,0.483,False,0.5552,0.2954,gain_response_minus_risk_a_30,0.0566,0.08945,-0.1199,0.22543
+30,PSAVTMK,posttest,2 PTM vs. 3 PTM,646,0.483,False,0.5552,0.2954,gain_risk_b_minus_risk_a_30,-0.15633,0.06789,-0.28355,-0.01943
+30,PSAVTMK,posttest,2 PTM vs. 3 PTM,646,0.483,False,0.5552,0.2954,gain_risk_a_white_minus_risk_a_30,0.04016,0.0729,-0.10086,0.17504
+30,PSAVTMK,posttest,2 PTM vs. 3 PTM,646,0.483,False,0.5552,0.2954,autoc_response_minus_risk_a,0.1182,0.05836,-0.00832,0.22411
+30,PSAVTMK,posttest,2 PTM vs. 3 PTM,646,0.483,False,0.5552,0.2954,autoc_risk_b_minus_risk_a,-0.09721,0.04227,-0.1787,-0.01675
+30,PSAVTMK,posttest,2 PTM vs. 3 PTM,646,0.483,False,0.5552,0.2954,autoc_risk_a_white_minus_risk_a,0.03327,0.04033,-0.04264,0.10956
+31,PSAVTMK,posttest,2 PTM vs. 4 PTM,642,0.4798,False,0.5293,0.2644,gain_risk_a_10,-0.00535,0.12869,-0.27461,0.24037
+31,PSAVTMK,posttest,2 PTM vs. 4 PTM,642,0.4798,False,0.5293,0.2644,gain_risk_a_20,-0.04355,0.09852,-0.23158,0.15182
+31,PSAVTMK,posttest,2 PTM vs. 4 PTM,642,0.4798,False,0.5293,0.2644,gain_risk_a_30,0.02115,0.07932,-0.14891,0.17114
+31,PSAVTMK,posttest,2 PTM vs. 4 PTM,642,0.4798,False,0.5293,0.2644,autoc_risk_a,0.00304,0.05181,-0.10531,0.10408
+31,PSAVTMK,posttest,2 PTM vs. 4 PTM,642,0.4798,False,0.5293,0.2644,gain_risk_b_10,-0.13753,0.10848,-0.33722,0.08871
+31,PSAVTMK,posttest,2 PTM vs. 4 PTM,642,0.4798,False,0.5293,0.2644,gain_risk_b_20,-0.08765,0.08755,-0.25048,0.09233
+31,PSAVTMK,posttest,2 PTM vs. 4 PTM,642,0.4798,False,0.5293,0.2644,gain_risk_b_30,-0.0256,0.07457,-0.17548,0.11979
+31,PSAVTMK,posttest,2 PTM vs. 4 PTM,642,0.4798,False,0.5293,0.2644,autoc_risk_b,-0.05036,0.04926,-0.14475,0.04719
+31,PSAVTMK,posttest,2 PTM vs. 4 PTM,642,0.4798,False,0.5293,0.2644,gain_risk_a_white_10,0.14043,0.1341,-0.13417,0.39804
+31,PSAVTMK,posttest,2 PTM vs. 4 PTM,642,0.4798,False,0.5293,0.2644,gain_risk_a_white_20,0.13541,0.10315,-0.04943,0.34202
+31,PSAVTMK,posttest,2 PTM vs. 4 PTM,642,0.4798,False,0.5293,0.2644,gain_risk_a_white_30,0.1376,0.08277,-0.025,0.29177
+31,PSAVTMK,posttest,2 PTM vs. 4 PTM,642,0.4798,False,0.5293,0.2644,autoc_risk_a_white,0.07773,0.05528,-0.034,0.17694
+31,PSAVTMK,posttest,2 PTM vs. 4 PTM,642,0.4798,False,0.5293,0.2644,gain_response_10,0.11236,0.11373,-0.14134,0.31056
+31,PSAVTMK,posttest,2 PTM vs. 4 PTM,642,0.4798,False,0.5293,0.2644,gain_response_20,0.08827,0.08417,-0.08692,0.24787
+31,PSAVTMK,posttest,2 PTM vs. 4 PTM,642,0.4798,False,0.5293,0.2644,gain_response_30,0.07459,0.06732,-0.07476,0.18946
+31,PSAVTMK,posttest,2 PTM vs. 4 PTM,642,0.4798,False,0.5293,0.2644,autoc_response,0.06433,0.04671,-0.03343,0.14969
+31,PSAVTMK,posttest,2 PTM vs. 4 PTM,642,0.4798,False,0.5293,0.2644,gain_response_minus_risk_a_10,0.11772,0.15906,-0.20234,0.41123
+31,PSAVTMK,posttest,2 PTM vs. 4 PTM,642,0.4798,False,0.5293,0.2644,gain_risk_b_minus_risk_a_10,-0.13217,0.11098,-0.33183,0.09724
+31,PSAVTMK,posttest,2 PTM vs. 4 PTM,642,0.4798,False,0.5293,0.2644,gain_risk_a_white_minus_risk_a_10,0.14578,0.11576,-0.06897,0.38412
+31,PSAVTMK,posttest,2 PTM vs. 4 PTM,642,0.4798,False,0.5293,0.2644,gain_response_minus_risk_a_20,0.13183,0.1118,-0.09954,0.3338
+31,PSAVTMK,posttest,2 PTM vs. 4 PTM,642,0.4798,False,0.5293,0.2644,gain_risk_b_minus_risk_a_20,-0.0441,0.07351,-0.18176,0.1035
+31,PSAVTMK,posttest,2 PTM vs. 4 PTM,642,0.4798,False,0.5293,0.2644,gain_risk_a_white_minus_risk_a_20,0.17897,0.07711,0.03533,0.32917
+31,PSAVTMK,posttest,2 PTM vs. 4 PTM,642,0.4798,False,0.5293,0.2644,gain_response_minus_risk_a_30,0.05344,0.08815,-0.11931,0.2213
+31,PSAVTMK,posttest,2 PTM vs. 4 PTM,642,0.4798,False,0.5293,0.2644,gain_risk_b_minus_risk_a_30,-0.04676,0.05722,-0.14702,0.07051
+31,PSAVTMK,posttest,2 PTM vs. 4 PTM,642,0.4798,False,0.5293,0.2644,gain_risk_a_white_minus_risk_a_30,0.11644,0.05815,0.01882,0.2459
+31,PSAVTMK,posttest,2 PTM vs. 4 PTM,642,0.4798,False,0.5293,0.2644,autoc_response_minus_risk_a,0.06129,0.05834,-0.05195,0.17307
+31,PSAVTMK,posttest,2 PTM vs. 4 PTM,642,0.4798,False,0.5293,0.2644,autoc_risk_b_minus_risk_a,-0.0534,0.03431,-0.11901,0.01325
+31,PSAVTMK,posttest,2 PTM vs. 4 PTM,642,0.4798,False,0.5293,0.2644,autoc_risk_a_white_minus_risk_a,0.07469,0.03694,0.00528,0.14694
+32,PSAVTMK,posttest,2 PTM vs. 5 PTM,655,0.4901,False,0.5698,0.2988,gain_risk_a_10,-0.03415,0.11145,-0.25724,0.16799
+32,PSAVTMK,posttest,2 PTM vs. 5 PTM,655,0.4901,False,0.5698,0.2988,gain_risk_a_20,-0.09002,0.08641,-0.2497,0.09335
+32,PSAVTMK,posttest,2 PTM vs. 5 PTM,655,0.4901,False,0.5698,0.2988,gain_risk_a_30,-0.061,0.06958,-0.18684,0.08168
+32,PSAVTMK,posttest,2 PTM vs. 5 PTM,655,0.4901,False,0.5698,0.2988,autoc_risk_a,-0.06461,0.04703,-0.15045,0.03056
+32,PSAVTMK,posttest,2 PTM vs. 5 PTM,655,0.4901,False,0.5698,0.2988,gain_risk_b_10,0.01287,0.11149,-0.18833,0.25195
+32,PSAVTMK,posttest,2 PTM vs. 5 PTM,655,0.4901,False,0.5698,0.2988,gain_risk_b_20,0.03166,0.08858,-0.14544,0.21191
+32,PSAVTMK,posttest,2 PTM vs. 5 PTM,655,0.4901,False,0.5698,0.2988,gain_risk_b_30,-0.00666,0.07406,-0.14535,0.15439
+32,PSAVTMK,posttest,2 PTM vs. 5 PTM,655,0.4901,False,0.5698,0.2988,autoc_risk_b,-0.0164,0.05138,-0.10859,0.09105
+32,PSAVTMK,posttest,2 PTM vs. 5 PTM,655,0.4901,False,0.5698,0.2988,gain_risk_a_white_10,0.12522,0.12313,-0.11059,0.3593
+32,PSAVTMK,posttest,2 PTM vs. 5 PTM,655,0.4901,False,0.5698,0.2988,gain_risk_a_white_20,0.04863,0.09583,-0.1306,0.23103
+32,PSAVTMK,posttest,2 PTM vs. 5 PTM,655,0.4901,False,0.5698,0.2988,gain_risk_a_white_30,-0.02831,0.07903,-0.17155,0.12447
+32,PSAVTMK,posttest,2 PTM vs. 5 PTM,655,0.4901,False,0.5698,0.2988,autoc_risk_a_white,-0.01101,0.05364,-0.10898,0.08926
+32,PSAVTMK,posttest,2 PTM vs. 5 PTM,655,0.4901,False,0.5698,0.2988,gain_response_10,-0.21654,0.12713,-0.43919,0.06226
+32,PSAVTMK,posttest,2 PTM vs. 5 PTM,655,0.4901,False,0.5698,0.2988,gain_response_20,-0.17039,0.07996,-0.31788,-0.00969
+32,PSAVTMK,posttest,2 PTM vs. 5 PTM,655,0.4901,False,0.5698,0.2988,gain_response_30,-0.12564,0.05976,-0.24128,-0.00694
+32,PSAVTMK,posttest,2 PTM vs. 5 PTM,655,0.4901,False,0.5698,0.2988,autoc_response,-0.11438,0.04703,-0.19864,-0.0157
+32,PSAVTMK,posttest,2 PTM vs. 5 PTM,655,0.4901,False,0.5698,0.2988,gain_response_minus_risk_a_10,-0.18239,0.14795,-0.43923,0.14504
+32,PSAVTMK,posttest,2 PTM vs. 5 PTM,655,0.4901,False,0.5698,0.2988,gain_risk_b_minus_risk_a_10,0.04702,0.09221,-0.12911,0.24278
+32,PSAVTMK,posttest,2 PTM vs. 5 PTM,655,0.4901,False,0.5698,0.2988,gain_risk_a_white_minus_risk_a_10,0.15937,0.10093,-0.02229,0.36436
+32,PSAVTMK,posttest,2 PTM vs. 5 PTM,655,0.4901,False,0.5698,0.2988,gain_response_minus_risk_a_20,-0.08037,0.10096,-0.29296,0.10132
+32,PSAVTMK,posttest,2 PTM vs. 5 PTM,655,0.4901,False,0.5698,0.2988,gain_risk_b_minus_risk_a_20,0.12168,0.0627,-0.01653,0.22663
+32,PSAVTMK,posttest,2 PTM vs. 5 PTM,655,0.4901,False,0.5698,0.2988,gain_risk_a_white_minus_risk_a_20,0.13865,0.07553,-0.01414,0.28341
+32,PSAVTMK,posttest,2 PTM vs. 5 PTM,655,0.4901,False,0.5698,0.2988,gain_response_minus_risk_a_30,-0.06464,0.07493,-0.22248,0.07082
+32,PSAVTMK,posttest,2 PTM vs. 5 PTM,655,0.4901,False,0.5698,0.2988,gain_risk_b_minus_risk_a_30,0.05434,0.05117,-0.04217,0.16051
+32,PSAVTMK,posttest,2 PTM vs. 5 PTM,655,0.4901,False,0.5698,0.2988,gain_risk_a_white_minus_risk_a_30,0.03269,0.05699,-0.07721,0.14294
+32,PSAVTMK,posttest,2 PTM vs. 5 PTM,655,0.4901,False,0.5698,0.2988,autoc_response_minus_risk_a,-0.04977,0.05253,-0.15449,0.04549
+32,PSAVTMK,posttest,2 PTM vs. 5 PTM,655,0.4901,False,0.5698,0.2988,autoc_risk_b_minus_risk_a,0.04821,0.03174,-0.01342,0.10827
+32,PSAVTMK,posttest,2 PTM vs. 5 PTM,655,0.4901,False,0.5698,0.2988,autoc_risk_a_white_minus_risk_a,0.0536,0.03506,-0.01507,0.1229
+33,PSAVTMK,posttest,3 PTM vs. 4 PTM,620,0.4968,False,0.618,0.3213,gain_risk_a_10,0.01574,0.12984,-0.24778,0.27387
+33,PSAVTMK,posttest,3 PTM vs. 4 PTM,620,0.4968,False,0.618,0.3213,gain_risk_a_20,0.0426,0.09717,-0.14785,0.23107
+33,PSAVTMK,posttest,3 PTM vs. 4 PTM,620,0.4968,False,0.618,0.3213,gain_risk_a_30,0.03922,0.07631,-0.10948,0.18254
+33,PSAVTMK,posttest,3 PTM vs. 4 PTM,620,0.4968,False,0.618,0.3213,autoc_risk_a,0.036,0.05534,-0.07768,0.1372
+33,PSAVTMK,posttest,3 PTM vs. 4 PTM,620,0.4968,False,0.618,0.3213,gain_risk_b_10,-0.10864,0.12918,-0.35211,0.1467
+33,PSAVTMK,posttest,3 PTM vs. 4 PTM,620,0.4968,False,0.618,0.3213,gain_risk_b_20,-0.03958,0.10169,-0.23642,0.15398
+33,PSAVTMK,posttest,3 PTM vs. 4 PTM,620,0.4968,False,0.618,0.3213,gain_risk_b_30,-0.02049,0.0823,-0.18378,0.12829
+33,PSAVTMK,posttest,3 PTM vs. 4 PTM,620,0.4968,False,0.618,0.3213,autoc_risk_b,-0.0382,0.05774,-0.15815,0.06763
+33,PSAVTMK,posttest,3 PTM vs. 4 PTM,620,0.4968,False,0.618,0.3213,gain_risk_a_white_10,-0.10766,0.15143,-0.41015,0.18306
+33,PSAVTMK,posttest,3 PTM vs. 4 PTM,620,0.4968,False,0.618,0.3213,gain_risk_a_white_20,-0.01218,0.10405,-0.21182,0.18217
+33,PSAVTMK,posttest,3 PTM vs. 4 PTM,620,0.4968,False,0.618,0.3213,gain_risk_a_white_30,-0.00715,0.07942,-0.16084,0.15014
+33,PSAVTMK,posttest,3 PTM vs. 4 PTM,620,0.4968,False,0.618,0.3213,autoc_risk_a_white,-0.01388,0.05471,-0.11701,0.09166
+33,PSAVTMK,posttest,3 PTM vs. 4 PTM,620,0.4968,False,0.618,0.3213,gain_response_10,0.2118,0.13841,-0.0602,0.46914
+33,PSAVTMK,posttest,3 PTM vs. 4 PTM,620,0.4968,False,0.618,0.3213,gain_response_20,0.18054,0.09909,-0.00744,0.37625
+33,PSAVTMK,posttest,3 PTM vs. 4 PTM,620,0.4968,False,0.618,0.3213,gain_response_30,0.17717,0.07563,0.03488,0.32926
+33,PSAVTMK,posttest,3 PTM vs. 4 PTM,620,0.4968,False,0.618,0.3213,autoc_response,0.13328,0.05456,0.02997,0.239
+33,PSAVTMK,posttest,3 PTM vs. 4 PTM,620,0.4968,False,0.618,0.3213,gain_response_minus_risk_a_10,0.19606,0.1829,-0.16173,0.55491
+33,PSAVTMK,posttest,3 PTM vs. 4 PTM,620,0.4968,False,0.618,0.3213,gain_risk_b_minus_risk_a_10,-0.12438,0.11023,-0.34323,0.1014
+33,PSAVTMK,posttest,3 PTM vs. 4 PTM,620,0.4968,False,0.618,0.3213,gain_risk_a_white_minus_risk_a_10,-0.1234,0.13156,-0.3769,0.13956
+33,PSAVTMK,posttest,3 PTM vs. 4 PTM,620,0.4968,False,0.618,0.3213,gain_response_minus_risk_a_20,0.13795,0.1177,-0.08707,0.37815
+33,PSAVTMK,posttest,3 PTM vs. 4 PTM,620,0.4968,False,0.618,0.3213,gain_risk_b_minus_risk_a_20,-0.08218,0.07065,-0.2094,0.05423
+33,PSAVTMK,posttest,3 PTM vs. 4 PTM,620,0.4968,False,0.618,0.3213,gain_risk_a_white_minus_risk_a_20,-0.05478,0.08076,-0.219,0.09673
+33,PSAVTMK,posttest,3 PTM vs. 4 PTM,620,0.4968,False,0.618,0.3213,gain_response_minus_risk_a_30,0.13795,0.08321,-0.02217,0.30987
+33,PSAVTMK,posttest,3 PTM vs. 4 PTM,620,0.4968,False,0.618,0.3213,gain_risk_b_minus_risk_a_30,-0.05971,0.05796,-0.17558,0.04485
+33,PSAVTMK,posttest,3 PTM vs. 4 PTM,620,0.4968,False,0.618,0.3213,gain_risk_a_white_minus_risk_a_30,-0.04637,0.058,-0.16574,0.06262
+33,PSAVTMK,posttest,3 PTM vs. 4 PTM,620,0.4968,False,0.618,0.3213,autoc_response_minus_risk_a,0.09727,0.06008,-0.01247,0.21858
+33,PSAVTMK,posttest,3 PTM vs. 4 PTM,620,0.4968,False,0.618,0.3213,autoc_risk_b_minus_risk_a,-0.0742,0.03927,-0.14935,0.00288
+33,PSAVTMK,posttest,3 PTM vs. 4 PTM,620,0.4968,False,0.618,0.3213,autoc_risk_a_white_minus_risk_a,-0.04988,0.03906,-0.12466,0.03093
+34,PSAVTMK,posttest,3 PTM vs. 5 PTM,633,0.5071,False,0.6125,0.3093,gain_risk_a_10,-0.00696,0.11871,-0.23869,0.23323
+34,PSAVTMK,posttest,3 PTM vs. 5 PTM,633,0.5071,False,0.6125,0.3093,gain_risk_a_20,0.00065,0.09541,-0.18043,0.18046
+34,PSAVTMK,posttest,3 PTM vs. 5 PTM,633,0.5071,False,0.6125,0.3093,gain_risk_a_30,0.02174,0.07552,-0.1201,0.16691
+34,PSAVTMK,posttest,3 PTM vs. 5 PTM,633,0.5071,False,0.6125,0.3093,autoc_risk_a,0.02309,0.0501,-0.07887,0.12005
+34,PSAVTMK,posttest,3 PTM vs. 5 PTM,633,0.5071,False,0.6125,0.3093,gain_risk_b_10,-0.12691,0.11865,-0.36513,0.09465
+34,PSAVTMK,posttest,3 PTM vs. 5 PTM,633,0.5071,False,0.6125,0.3093,gain_risk_b_20,-0.0573,0.08907,-0.22878,0.12035
+34,PSAVTMK,posttest,3 PTM vs. 5 PTM,633,0.5071,False,0.6125,0.3093,gain_risk_b_30,-0.01289,0.0731,-0.15936,0.12354
+34,PSAVTMK,posttest,3 PTM vs. 5 PTM,633,0.5071,False,0.6125,0.3093,autoc_risk_b,-0.02401,0.05058,-0.12344,0.06935
+34,PSAVTMK,posttest,3 PTM vs. 5 PTM,633,0.5071,False,0.6125,0.3093,gain_risk_a_white_10,-0.14396,0.13784,-0.4098,0.13105
+34,PSAVTMK,posttest,3 PTM vs. 5 PTM,633,0.5071,False,0.6125,0.3093,gain_risk_a_white_20,-0.07846,0.09303,-0.26243,0.10656
+34,PSAVTMK,posttest,3 PTM vs. 5 PTM,633,0.5071,False,0.6125,0.3093,gain_risk_a_white_30,-0.05273,0.07262,-0.1989,0.09007
+34,PSAVTMK,posttest,3 PTM vs. 5 PTM,633,0.5071,False,0.6125,0.3093,autoc_risk_a_white,-0.04619,0.05016,-0.14717,0.0514
+34,PSAVTMK,posttest,3 PTM vs. 5 PTM,633,0.5071,False,0.6125,0.3093,gain_response_10,0.06593,0.12106,-0.16486,0.28641
+34,PSAVTMK,posttest,3 PTM vs. 5 PTM,633,0.5071,False,0.6125,0.3093,gain_response_20,0.06685,0.08634,-0.10178,0.22861
+34,PSAVTMK,posttest,3 PTM vs. 5 PTM,633,0.5071,False,0.6125,0.3093,gain_response_30,0.05039,0.06519,-0.08018,0.16628
+34,PSAVTMK,posttest,3 PTM vs. 5 PTM,633,0.5071,False,0.6125,0.3093,autoc_response,0.02545,0.04852,-0.06831,0.1205
+34,PSAVTMK,posttest,3 PTM vs. 5 PTM,633,0.5071,False,0.6125,0.3093,gain_response_minus_risk_a_10,0.07289,0.13984,-0.20436,0.33604
+34,PSAVTMK,posttest,3 PTM vs. 5 PTM,633,0.5071,False,0.6125,0.3093,gain_risk_b_minus_risk_a_10,-0.11995,0.10135,-0.33861,0.05328
+34,PSAVTMK,posttest,3 PTM vs. 5 PTM,633,0.5071,False,0.6125,0.3093,gain_risk_a_white_minus_risk_a_10,-0.13699,0.1264,-0.36686,0.1218
+34,PSAVTMK,posttest,3 PTM vs. 5 PTM,633,0.5071,False,0.6125,0.3093,gain_response_minus_risk_a_20,0.0662,0.09822,-0.13038,0.26231
+34,PSAVTMK,posttest,3 PTM vs. 5 PTM,633,0.5071,False,0.6125,0.3093,gain_risk_b_minus_risk_a_20,-0.05795,0.07321,-0.1969,0.08434
+34,PSAVTMK,posttest,3 PTM vs. 5 PTM,633,0.5071,False,0.6125,0.3093,gain_risk_a_white_minus_risk_a_20,-0.07912,0.08797,-0.24496,0.09795
+34,PSAVTMK,posttest,3 PTM vs. 5 PTM,633,0.5071,False,0.6125,0.3093,gain_response_minus_risk_a_30,0.02865,0.07274,-0.12219,0.16676
+34,PSAVTMK,posttest,3 PTM vs. 5 PTM,633,0.5071,False,0.6125,0.3093,gain_risk_b_minus_risk_a_30,-0.03463,0.0602,-0.1553,0.08162
+34,PSAVTMK,posttest,3 PTM vs. 5 PTM,633,0.5071,False,0.6125,0.3093,gain_risk_a_white_minus_risk_a_30,-0.07447,0.06596,-0.20293,0.05172
+34,PSAVTMK,posttest,3 PTM vs. 5 PTM,633,0.5071,False,0.6125,0.3093,autoc_response_minus_risk_a,0.00236,0.04711,-0.0927,0.09459
+34,PSAVTMK,posttest,3 PTM vs. 5 PTM,633,0.5071,False,0.6125,0.3093,autoc_risk_b_minus_risk_a,-0.04709,0.03476,-0.11775,0.01735
+34,PSAVTMK,posttest,3 PTM vs. 5 PTM,633,0.5071,False,0.6125,0.3093,autoc_risk_a_white_minus_risk_a,-0.06928,0.03907,-0.14147,0.00833
+35,PSAVTMK,posttest,4 PTM vs. 5 PTM,629,0.5103,False,0.6398,0.3359,gain_risk_a_10,0.11052,0.11274,-0.10594,0.34041
+35,PSAVTMK,posttest,4 PTM vs. 5 PTM,629,0.5103,False,0.6398,0.3359,gain_risk_a_20,0.13829,0.08938,-0.04066,0.31228
+35,PSAVTMK,posttest,4 PTM vs. 5 PTM,629,0.5103,False,0.6398,0.3359,gain_risk_a_30,0.11154,0.07865,-0.03386,0.27126
+35,PSAVTMK,posttest,4 PTM vs. 5 PTM,629,0.5103,False,0.6398,0.3359,autoc_risk_a,0.10444,0.04945,0.00459,0.19965
+35,PSAVTMK,posttest,4 PTM vs. 5 PTM,629,0.5103,False,0.6398,0.3359,gain_risk_b_10,0.12967,0.10925,-0.07335,0.35117
+35,PSAVTMK,posttest,4 PTM vs. 5 PTM,629,0.5103,False,0.6398,0.3359,gain_risk_b_20,0.09196,0.09123,-0.08669,0.25781
+35,PSAVTMK,posttest,4 PTM vs. 5 PTM,629,0.5103,False,0.6398,0.3359,gain_risk_b_30,0.07175,0.07486,-0.08723,0.1999
+35,PSAVTMK,posttest,4 PTM vs. 5 PTM,629,0.5103,False,0.6398,0.3359,autoc_risk_b,0.05951,0.04953,-0.04182,0.15176
+35,PSAVTMK,posttest,4 PTM vs. 5 PTM,629,0.5103,False,0.6398,0.3359,gain_risk_a_white_10,0.12978,0.12177,-0.11906,0.36311
+35,PSAVTMK,posttest,4 PTM vs. 5 PTM,629,0.5103,False,0.6398,0.3359,gain_risk_a_white_20,0.03262,0.09299,-0.14608,0.21168
+35,PSAVTMK,posttest,4 PTM vs. 5 PTM,629,0.5103,False,0.6398,0.3359,gain_risk_a_white_30,0.06331,0.07703,-0.09577,0.20254
+35,PSAVTMK,posttest,4 PTM vs. 5 PTM,629,0.5103,False,0.6398,0.3359,autoc_risk_a_white,0.0707,0.04871,-0.0359,0.16382
+35,PSAVTMK,posttest,4 PTM vs. 5 PTM,629,0.5103,False,0.6398,0.3359,gain_response_10,0.20577,0.10707,0.01566,0.41886
+35,PSAVTMK,posttest,4 PTM vs. 5 PTM,629,0.5103,False,0.6398,0.3359,gain_response_20,0.18293,0.08011,0.0319,0.34614
+35,PSAVTMK,posttest,4 PTM vs. 5 PTM,629,0.5103,False,0.6398,0.3359,gain_response_30,0.14966,0.06892,0.02343,0.2843
+35,PSAVTMK,posttest,4 PTM vs. 5 PTM,629,0.5103,False,0.6398,0.3359,autoc_response,0.12662,0.04716,0.03535,0.21584
+35,PSAVTMK,posttest,4 PTM vs. 5 PTM,629,0.5103,False,0.6398,0.3359,gain_response_minus_risk_a_10,0.09525,0.13379,-0.15391,0.37276
+35,PSAVTMK,posttest,4 PTM vs. 5 PTM,629,0.5103,False,0.6398,0.3359,gain_risk_b_minus_risk_a_10,0.01915,0.09649,-0.17592,0.20801
+35,PSAVTMK,posttest,4 PTM vs. 5 PTM,629,0.5103,False,0.6398,0.3359,gain_risk_a_white_minus_risk_a_10,0.01926,0.13308,-0.25346,0.27046
+35,PSAVTMK,posttest,4 PTM vs. 5 PTM,629,0.5103,False,0.6398,0.3359,gain_response_minus_risk_a_20,0.04464,0.09096,-0.1144,0.2368
+35,PSAVTMK,posttest,4 PTM vs. 5 PTM,629,0.5103,False,0.6398,0.3359,gain_risk_b_minus_risk_a_20,-0.04633,0.07106,-0.18233,0.09845
+35,PSAVTMK,posttest,4 PTM vs. 5 PTM,629,0.5103,False,0.6398,0.3359,gain_risk_a_white_minus_risk_a_20,-0.10567,0.08722,-0.26718,0.07364
+35,PSAVTMK,posttest,4 PTM vs. 5 PTM,629,0.5103,False,0.6398,0.3359,gain_response_minus_risk_a_30,0.03812,0.0741,-0.10327,0.18265
+35,PSAVTMK,posttest,4 PTM vs. 5 PTM,629,0.5103,False,0.6398,0.3359,gain_risk_b_minus_risk_a_30,-0.03979,0.05088,-0.15225,0.04132
+35,PSAVTMK,posttest,4 PTM vs. 5 PTM,629,0.5103,False,0.6398,0.3359,gain_risk_a_white_minus_risk_a_30,-0.04823,0.06637,-0.19203,0.062
+35,PSAVTMK,posttest,4 PTM vs. 5 PTM,629,0.5103,False,0.6398,0.3359,autoc_response_minus_risk_a,0.02218,0.04484,-0.06775,0.11559
+35,PSAVTMK,posttest,4 PTM vs. 5 PTM,629,0.5103,False,0.6398,0.3359,autoc_risk_b_minus_risk_a,-0.04493,0.03153,-0.10148,0.0229
+35,PSAVTMK,posttest,4 PTM vs. 5 PTM,629,0.5103,False,0.6398,0.3359,autoc_risk_a_white_minus_risk_a,-0.03374,0.04153,-0.11962,0.0443
+36,PSAWHF4,problems to mastery,No Choice vs. Choice,1148,0.4817,False,0.5077,0.1578,gain_risk_a_10,-0.00332,0.12311,-0.2407,0.22934
+36,PSAWHF4,problems to mastery,No Choice vs. Choice,1148,0.4817,False,0.5077,0.1578,gain_risk_a_20,0.01663,0.08148,-0.15981,0.15942
+36,PSAWHF4,problems to mastery,No Choice vs. Choice,1148,0.4817,False,0.5077,0.1578,gain_risk_a_30,-0.00493,0.06281,-0.14256,0.09646
+36,PSAWHF4,problems to mastery,No Choice vs. Choice,1148,0.4817,False,0.5077,0.1578,autoc_risk_a,0.01394,0.04897,-0.08445,0.10209
+36,PSAWHF4,problems to mastery,No Choice vs. Choice,1148,0.4817,False,0.5077,0.1578,gain_risk_b_10,0.0255,0.12378,-0.22355,0.25187
+36,PSAWHF4,problems to mastery,No Choice vs. Choice,1148,0.4817,False,0.5077,0.1578,gain_risk_b_20,-0.03642,0.08297,-0.20146,0.11981
+36,PSAWHF4,problems to mastery,No Choice vs. Choice,1148,0.4817,False,0.5077,0.1578,gain_risk_b_30,-0.02135,0.06515,-0.15947,0.10106
+36,PSAWHF4,problems to mastery,No Choice vs. Choice,1148,0.4817,False,0.5077,0.1578,autoc_risk_b,-0.00131,0.04992,-0.10166,0.09133
+36,PSAWHF4,problems to mastery,No Choice vs. Choice,1148,0.4817,False,0.5077,0.1578,gain_risk_a_white_10,0.11224,0.12643,-0.14276,0.33757
+36,PSAWHF4,problems to mastery,No Choice vs. Choice,1148,0.4817,False,0.5077,0.1578,gain_risk_a_white_20,0.02665,0.08285,-0.14346,0.18
+36,PSAWHF4,problems to mastery,No Choice vs. Choice,1148,0.4817,False,0.5077,0.1578,gain_risk_a_white_30,-0.02453,0.06462,-0.15118,0.10981
+36,PSAWHF4,problems to mastery,No Choice vs. Choice,1148,0.4817,False,0.5077,0.1578,autoc_risk_a_white,0.02469,0.05134,-0.07628,0.12531
+36,PSAWHF4,problems to mastery,No Choice vs. Choice,1148,0.4817,False,0.5077,0.1578,gain_response_10,-0.00743,0.10479,-0.18842,0.22855
+36,PSAWHF4,problems to mastery,No Choice vs. Choice,1148,0.4817,False,0.5077,0.1578,gain_response_20,0.00793,0.0676,-0.12172,0.13231
+36,PSAWHF4,problems to mastery,No Choice vs. Choice,1148,0.4817,False,0.5077,0.1578,gain_response_30,-0.02659,0.05275,-0.12591,0.07732
+36,PSAWHF4,problems to mastery,No Choice vs. Choice,1148,0.4817,False,0.5077,0.1578,autoc_response,-0.00738,0.04129,-0.08401,0.07696
+36,PSAWHF4,problems to mastery,No Choice vs. Choice,1148,0.4817,False,0.5077,0.1578,gain_response_minus_risk_a_10,-0.00411,0.13045,-0.24307,0.27096
+36,PSAWHF4,problems to mastery,No Choice vs. Choice,1148,0.4817,False,0.5077,0.1578,gain_risk_b_minus_risk_a_10,0.02882,0.09079,-0.16824,0.19421
+36,PSAWHF4,problems to mastery,No Choice vs. Choice,1148,0.4817,False,0.5077,0.1578,gain_risk_a_white_minus_risk_a_10,0.11556,0.11074,-0.09787,0.3351
+36,PSAWHF4,problems to mastery,No Choice vs. Choice,1148,0.4817,False,0.5077,0.1578,gain_response_minus_risk_a_20,-0.0087,0.08553,-0.17283,0.15979
+36,PSAWHF4,problems to mastery,No Choice vs. Choice,1148,0.4817,False,0.5077,0.1578,gain_risk_b_minus_risk_a_20,-0.05304,0.05418,-0.15448,0.05474
+36,PSAWHF4,problems to mastery,No Choice vs. Choice,1148,0.4817,False,0.5077,0.1578,gain_risk_a_white_minus_risk_a_20,0.01002,0.06906,-0.11448,0.15688
+36,PSAWHF4,problems to mastery,No Choice vs. Choice,1148,0.4817,False,0.5077,0.1578,gain_response_minus_risk_a_30,-0.02165,0.06328,-0.13863,0.11357
+36,PSAWHF4,problems to mastery,No Choice vs. Choice,1148,0.4817,False,0.5077,0.1578,gain_risk_b_minus_risk_a_30,-0.01642,0.03992,-0.09197,0.06389
+36,PSAWHF4,problems to mastery,No Choice vs. Choice,1148,0.4817,False,0.5077,0.1578,gain_risk_a_white_minus_risk_a_30,-0.0196,0.04863,-0.09876,0.0927
+36,PSAWHF4,problems to mastery,No Choice vs. Choice,1148,0.4817,False,0.5077,0.1578,autoc_response_minus_risk_a,-0.02132,0.04913,-0.12057,0.07554
+36,PSAWHF4,problems to mastery,No Choice vs. Choice,1148,0.4817,False,0.5077,0.1578,autoc_risk_b_minus_risk_a,-0.01525,0.02709,-0.06991,0.03803
+36,PSAWHF4,problems to mastery,No Choice vs. Choice,1148,0.4817,False,0.5077,0.1578,autoc_risk_a_white_minus_risk_a,0.01075,0.03563,-0.05762,0.08557
+37,PSAWU6Z,problems to mastery,Non-Motivational vs. Motivational,956,0.6433,False,0.4962,0.2951,gain_risk_a_10,-0.00994,0.11726,-0.27394,0.20275
+37,PSAWU6Z,problems to mastery,Non-Motivational vs. Motivational,956,0.6433,False,0.4962,0.2951,gain_risk_a_20,-0.04777,0.08557,-0.20719,0.13626
+37,PSAWU6Z,problems to mastery,Non-Motivational vs. Motivational,956,0.6433,False,0.4962,0.2951,gain_risk_a_30,0.03573,0.067,-0.10654,0.15283
+37,PSAWU6Z,problems to mastery,Non-Motivational vs. Motivational,956,0.6433,False,0.4962,0.2951,autoc_risk_a,0.02777,0.05075,-0.07736,0.12154
+37,PSAWU6Z,problems to mastery,Non-Motivational vs. Motivational,956,0.6433,False,0.4962,0.2951,gain_risk_b_10,-0.05639,0.10797,-0.26669,0.14985
+37,PSAWU6Z,problems to mastery,Non-Motivational vs. Motivational,956,0.6433,False,0.4962,0.2951,gain_risk_b_20,-0.0516,0.08235,-0.21164,0.11296
+37,PSAWU6Z,problems to mastery,Non-Motivational vs. Motivational,956,0.6433,False,0.4962,0.2951,gain_risk_b_30,-0.01804,0.06493,-0.15646,0.10271
+37,PSAWU6Z,problems to mastery,Non-Motivational vs. Motivational,956,0.6433,False,0.4962,0.2951,autoc_risk_b,-0.01888,0.04796,-0.11534,0.07177
+37,PSAWU6Z,problems to mastery,Non-Motivational vs. Motivational,956,0.6433,False,0.4962,0.2951,gain_risk_a_white_10,0.08844,0.1398,-0.19526,0.33885
+37,PSAWU6Z,problems to mastery,Non-Motivational vs. Motivational,956,0.6433,False,0.4962,0.2951,gain_risk_a_white_20,0.11153,0.08759,-0.06591,0.27814
+37,PSAWU6Z,problems to mastery,Non-Motivational vs. Motivational,956,0.6433,False,0.4962,0.2951,gain_risk_a_white_30,0.10807,0.06786,-0.03043,0.23869
+37,PSAWU6Z,problems to mastery,Non-Motivational vs. Motivational,956,0.6433,False,0.4962,0.2951,autoc_risk_a_white,0.07011,0.05449,-0.0443,0.17552
+37,PSAWU6Z,problems to mastery,Non-Motivational vs. Motivational,956,0.6433,False,0.4962,0.2951,gain_response_10,0.14431,0.13064,-0.0965,0.41365
+37,PSAWU6Z,problems to mastery,Non-Motivational vs. Motivational,956,0.6433,False,0.4962,0.2951,gain_response_20,0.11085,0.08243,-0.05322,0.27591
+37,PSAWU6Z,problems to mastery,Non-Motivational vs. Motivational,956,0.6433,False,0.4962,0.2951,gain_response_30,0.08897,0.05959,-0.03343,0.20487
+37,PSAWU6Z,problems to mastery,Non-Motivational vs. Motivational,956,0.6433,False,0.4962,0.2951,autoc_response,0.10174,0.05126,-0.00158,0.19894
+37,PSAWU6Z,problems to mastery,Non-Motivational vs. Motivational,956,0.6433,False,0.4962,0.2951,gain_response_minus_risk_a_10,0.15425,0.14654,-0.10532,0.47226
+37,PSAWU6Z,problems to mastery,Non-Motivational vs. Motivational,956,0.6433,False,0.4962,0.2951,gain_risk_b_minus_risk_a_10,-0.04645,0.11699,-0.2582,0.19926
+37,PSAWU6Z,problems to mastery,Non-Motivational vs. Motivational,956,0.6433,False,0.4962,0.2951,gain_risk_a_white_minus_risk_a_10,0.09838,0.12355,-0.14199,0.34446
+37,PSAWU6Z,problems to mastery,Non-Motivational vs. Motivational,956,0.6433,False,0.4962,0.2951,gain_response_minus_risk_a_20,0.15862,0.09771,-0.05453,0.33913
+37,PSAWU6Z,problems to mastery,Non-Motivational vs. Motivational,956,0.6433,False,0.4962,0.2951,gain_risk_b_minus_risk_a_20,-0.00384,0.07565,-0.16132,0.13879
+37,PSAWU6Z,problems to mastery,Non-Motivational vs. Motivational,956,0.6433,False,0.4962,0.2951,gain_risk_a_white_minus_risk_a_20,0.15929,0.07059,0.00329,0.27874
+37,PSAWU6Z,problems to mastery,Non-Motivational vs. Motivational,956,0.6433,False,0.4962,0.2951,gain_response_minus_risk_a_30,0.05324,0.07521,-0.08315,0.2102
+37,PSAWU6Z,problems to mastery,Non-Motivational vs. Motivational,956,0.6433,False,0.4962,0.2951,gain_risk_b_minus_risk_a_30,-0.05377,0.05316,-0.14732,0.06028
+37,PSAWU6Z,problems to mastery,Non-Motivational vs. Motivational,956,0.6433,False,0.4962,0.2951,gain_risk_a_white_minus_risk_a_30,0.07234,0.05295,-0.02413,0.18169
+37,PSAWU6Z,problems to mastery,Non-Motivational vs. Motivational,956,0.6433,False,0.4962,0.2951,autoc_response_minus_risk_a,0.07397,0.0551,-0.03081,0.18557
+37,PSAWU6Z,problems to mastery,Non-Motivational vs. Motivational,956,0.6433,False,0.4962,0.2951,autoc_risk_b_minus_risk_a,-0.04665,0.03928,-0.12039,0.02978
+37,PSAWU6Z,problems to mastery,Non-Motivational vs. Motivational,956,0.6433,False,0.4962,0.2951,autoc_risk_a_white_minus_risk_a,0.04234,0.03852,-0.03219,0.11734

@@ -1,0 +1,26 @@
+[project]
+name = "explaining-risk-lak27"
+version = "1.0.0"
+description = "Code and frozen outputs for the LAK 2027 paper Explaining Risk Is Not Prescribing Support"
+readme = "README.md"
+license = "MIT"
+requires-python = "==3.12.*"
+dependencies = [
+    "numpy==2.4.6",
+    "pandas==3.0.3",
+    "scipy",
+    "scikit-learn==1.9.0",
+    "shap==0.51.0",
+    "econml==0.17.0",
+    "joblib",
+    "matplotlib",
+]
+
+[tool.uv]
+package = false
+# shap 0.51 limits numba on Intel Macs in a way that conflicts with numpy 2.4.6, so the lock covers these platforms.
+environments = [
+    "sys_platform == 'win32'",
+    "sys_platform == 'linux'",
+    "sys_platform == 'darwin' and platform_machine == 'arm64'",
+]

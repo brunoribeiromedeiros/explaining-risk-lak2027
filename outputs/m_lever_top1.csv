@@ -1,0 +1,10 @@
+anchor,family,worlds,risk_top_feature,risk_modal_student_top,risk_modal_student_share,risk,risk_chance,risk_main,risk_main_chance,risk_boost,risk_boost_chance,risk_boost_main,risk_boost_main_chance,response,response_chance,response_main,response_main_chance,list_risk,list_risk_chance,list_response,list_response_chance
+Cortez & Silva,F1 sparse,500,goout,goout,0.3922,0.0463,0.046,0.0562,0.0233,0.0462,0.046,0.0479,0.0233,0.0995,0.046,0.0767,0.0233,0.048,0.046,0.138,0.046
+Cortez & Silva,F2 threshold,500,goout,goout,0.3922,0.0539,0.049,0.0944,0.0233,0.0546,0.049,0.0742,0.0233,0.1098,0.049,0.1165,0.0233,0.056,0.049,0.132,0.049
+Cortez & Silva,F3 informed,500,goout,goout,0.3922,0.1138,0.07,0.0513,0.0233,0.1255,0.07,0.0508,0.0233,0.0944,0.07,0.0634,0.0233,0.038,0.07,0.1,0.07
+OULAD,F1 sparse,500,early_score,early_score,0.444,0.1185,0.1164,0.0549,0.0566,0.1094,0.1074,0.0512,0.0521,0.7714,0.1855,0.6171,0.0921,0.204,0.2012,0.968,0.1998
+OULAD,F2 threshold,500,early_score,early_score,0.444,0.1261,0.1115,0.1028,0.057,0.1175,0.103,0.0925,0.0528,0.7424,0.1781,0.667,0.0925,0.222,0.1928,0.914,0.1908
+OULAD,F3 informed,500,early_score,early_score,0.444,0.4713,0.1614,0.1223,0.0618,0.4285,0.149,0.1109,0.0566,0.9003,0.2609,0.411,0.0942,1.0,0.279,0.996,0.2786
+E-TRIALS,F1 sparse,500,student_prior_skill_builder_percent_completed,student_prior_skill_builder_percent_completed,0.555,0.1869,0.178,0.0892,0.0906,0.191,0.1815,0.096,0.0921,0.6026,0.1617,0.45,0.0814,0.208,0.1972,0.766,0.1848
+E-TRIALS,F2 threshold,500,student_prior_skill_builder_percent_completed,student_prior_skill_builder_percent_completed,0.555,0.1772,0.1738,0.0766,0.0905,0.1811,0.1773,0.0749,0.092,0.6104,0.1567,0.4146,0.0804,0.194,0.1926,0.766,0.178
+E-TRIALS,F3 informed,500,student_prior_skill_builder_percent_completed,student_prior_skill_builder_percent_completed,0.555,0.2556,0.254,0.096,0.0907,0.2191,0.259,0.0906,0.0929,0.7588,0.2547,0.3638,0.0915,0.198,0.2814,0.928,0.2806

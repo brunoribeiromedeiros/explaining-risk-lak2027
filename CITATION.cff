@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this code or these outputs, please cite the paper."
+title: "Explaining Risk Is Not Prescribing Support: code and outputs"
+type: software
+license: MIT
+version: 1.0.0
+repository-code: "https://github.com/brunoribeiromedeiros/explaining-risk-lak2027"
+authors:
+  - family-names: Medeiros
+    given-names: Bruno Ribeiro
+    affiliation: "Pontifícia Universidade Católica do Paraná"
+    orcid: "https://orcid.org/0009-0000-5407-1064"
+  - family-names: Paraiso
+    given-names: Emerson Cabrera
+    affiliation: "Pontifícia Universidade Católica do Paraná"
+    orcid: "https://orcid.org/0000-0002-6740-7855"
+preferred-citation:
+  type: article
+  title: "Explaining Risk Is Not Prescribing Support: What an Explained Early Warning Model Cannot Tell Educators"
+  journal: "Journal of Learning Analytics"
+  year: 2027
+  authors:
+    - family-names: Medeiros
+      given-names: Bruno Ribeiro
+    - family-names: Paraiso
+      given-names: Emerson Cabrera
