@@ -1,5 +1,7 @@
 # Explaining Risk Is Not Prescribing Support
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24893892.svg)](https://doi.org/10.5281/zenodo.24893892)
+
 Code and frozen outputs for the paper
 
 > Medeiros, B. R., & Paraiso, E. C. (2027). Explaining Risk Is Not Prescribing Support: What an Explained Early
@@ -152,6 +154,10 @@ The code uses the working names of the study. The paper uses plainer ones.
 - `src/audit.py` and `src/run_audit.py` run the audit on the E-TRIALS experiments; `src/pool_random_effects.py`
   pools the experiments with random-effects weights.
 - The other scripts summarize outputs, draw the figures and write the tables.
+
+## Archive
+
+Version 1.0.0, the version the paper reports, is archived on Zenodo at https://doi.org/10.5281/zenodo.24893892. The DOI https://doi.org/10.5281/zenodo.24893891 always points to the latest version.
 
 ## License
 

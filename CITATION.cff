@@ -4,6 +4,7 @@ title: "Explaining Risk Is Not Prescribing Support: code and outputs"
 type: software
 license: MIT
 version: 1.0.0
+doi: "10.5281/zenodo.24893892"
 repository-code: "https://github.com/brunoribeiromedeiros/explaining-risk-lak2027"
 authors:
   - family-names: Medeiros
